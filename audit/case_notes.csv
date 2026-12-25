@@ -1,0 +1,11 @@
+case_id,fault_family,persistent,noisy,tau,break_mm,initial_angle_rad,initial_top_px,first_decision,first_reason,pre_lift_top_px,post_lift_top_px,rise_px,blind_verdict,blind_verified,blind_supported,blind_bond,blind_seconds,return_verdict,return_verified,return_supported,return_bond,return_seconds
+5,park,False,False,0.01,,0.5499983127971066,231.0,done,footprint and resting height agree,231.0,231.0,0.0,done,True,True,False,3.9,done,True,True,False,2.1
+53,jaw,False,False,0.01,6.0,0.55,227.0,review,uncertain height,,,,done,True,True,False,3.9,review,False,False,False,0.0
+79,jaw,False,True,0.1,6.0,0.5453366209928049,227.0,review,uncertain height,,,,done,True,True,False,3.9,review,False,False,False,0.0
+81,jaw,False,False,0.16,6.0,0.55,227.0,review,uncertain height,,,,done,True,True,False,3.9,review,False,False,False,0.0
+91,jaw,False,True,0.22,6.0,0.5648628036333426,227.0,review,uncertain height,,,,done,True,True,False,3.9,review,False,False,False,0.0
+182,adhesion,True,False,0.16,,0.5499983126099596,231.0,done,footprint and resting height agree,231.0,212.0,19.0,miss,False,False,True,3.9,review,False,True,True,3.3
+218,adhesion,True,True,0.1,6.0,0.559828300611922,231.0,done,footprint and resting height agree,231.0,202.0,29.0,done,True,True,False,3.9,review,False,True,True,3.3
+220,adhesion,True,True,0.1,6.0,0.5356788964459296,231.0,done,footprint and resting height agree,231.0,203.0,28.0,done,True,True,False,3.9,review,False,True,True,3.3
+222,adhesion,True,True,0.1,6.0,0.5454923212565842,231.0,done,footprint and resting height agree,231.0,202.0,29.0,done,True,True,False,3.9,review,False,True,True,3.3
+224,adhesion,True,True,0.1,6.0,0.5426380442608479,231.0,done,footprint and resting height agree,231.0,202.0,29.0,done,True,True,False,3.9,review,False,True,True,3.3

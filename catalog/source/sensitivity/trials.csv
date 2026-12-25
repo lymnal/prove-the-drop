@@ -1,0 +1,265 @@
+suite,id,condition,target,step,status,success,camera,encoder,combined,angle_rad,action,reason
+shift,1,none,red_tray,1,ok,True,done,done,done,0.5473431923749686,,footprint and resting height agree
+shift,2,none,red_tray,1,ok,True,done,done,done,0.5272989015532102,,footprint and resting height agree
+shift,3,none,red_tray,1,ok,True,done,done,done,0.5505142502518389,,footprint and resting height agree
+shift,4,none,red_tray,1,ok,True,done,done,done,0.5523969596529663,,footprint and resting height agree
+shift,5,none,red_tray,1,ok,True,done,done,done,0.547505645695048,,footprint and resting height agree
+shift,6,none,red_tray,1,ok,True,done,done,done,0.5210959931747023,,footprint and resting height agree
+shift,7,none,red_tray,1,ok,True,done,done,done,0.5434129969725545,,footprint and resting height agree
+shift,8,none,red_tray,1,ok,True,done,done,done,0.5619678420725944,,footprint and resting height agree
+shift,9,none,red_tray,1,ok,True,done,done,done,0.5496516130558791,,footprint and resting height agree
+shift,10,none,red_tray,1,ok,True,done,done,done,0.5174341663846466,,footprint and resting height agree
+shift,11,none,red_tray,1,ok,True,done,done,done,0.5839937706751865,,footprint and resting height agree
+shift,12,none,red_tray,1,ok,True,done,done,done,0.5303852017819958,,footprint and resting height agree
+shift,13,none,green_tray,1,ok,True,done,done,done,0.559031663180654,,footprint and resting height agree
+shift,14,none,green_tray,1,ok,True,done,done,done,0.5391465840145425,,footprint and resting height agree
+shift,15,none,green_tray,1,ok,True,done,done,done,0.576135029801051,,footprint and resting height agree
+shift,16,none,green_tray,1,ok,True,done,done,done,0.5514890790555051,,footprint and resting height agree
+shift,17,none,green_tray,1,ok,True,done,done,done,0.5395033146892895,,footprint and resting height agree
+shift,18,none,green_tray,1,ok,True,done,done,done,0.5527220226885902,,footprint and resting height agree
+shift,19,none,green_tray,1,ok,True,done,done,done,0.5647863068350121,,footprint and resting height agree
+shift,20,none,green_tray,1,ok,True,done,done,done,0.5553168815337934,,footprint and resting height agree
+shift,21,none,green_tray,1,ok,True,done,done,done,0.5417181493291139,,footprint and resting height agree
+shift,22,none,green_tray,1,ok,True,done,done,done,0.542439298385954,,footprint and resting height agree
+shift,23,none,green_tray,1,ok,True,done,done,done,0.5417381103701692,,footprint and resting height agree
+shift,24,none,green_tray,1,ok,True,done,done,done,0.5297791436357933,,footprint and resting height agree
+shift,25,held_low,red_tray,1,ok,False,miss,miss,miss,0.08415395161256185,open,release not confirmed by gripper
+shift,25,held_low,red_tray,2,ok,True,done,done,done,0.5485905078469291,,footprint and resting height agree
+shift,26,held_low,red_tray,1,ok,False,miss,miss,miss,0.09790961819884292,open,release not confirmed by gripper
+shift,26,held_low,red_tray,2,ok,True,done,done,done,0.5379417957953896,,footprint and resting height agree
+shift,27,held_low,red_tray,1,ok,False,review,miss,miss,0.10062537170574846,open,release not confirmed by gripper
+shift,27,held_low,red_tray,2,ok,True,done,done,done,0.5468684920244922,,footprint and resting height agree
+shift,28,held_low,red_tray,1,ok,False,miss,miss,miss,0.09106295468772711,open,release not confirmed by gripper
+shift,28,held_low,red_tray,2,ok,True,done,done,done,0.5455872165480146,,footprint and resting height agree
+shift,29,held_low,red_tray,1,ok,False,miss,miss,miss,0.09679847286071787,open,release not confirmed by gripper
+shift,29,held_low,red_tray,2,ok,True,done,done,done,0.5487652094270771,,footprint and resting height agree
+shift,30,held_low,red_tray,1,ok,False,review,miss,miss,0.1028337173326871,open,release not confirmed by gripper
+shift,30,held_low,red_tray,2,ok,True,done,done,done,0.5527075022925106,,footprint and resting height agree
+shift,31,held_low,red_tray,1,ok,False,miss,miss,miss,0.1862539253592576,open,release not confirmed by gripper
+shift,31,held_low,red_tray,2,ok,True,done,done,done,0.5462143767896358,,footprint and resting height agree
+shift,32,held_low,red_tray,1,ok,False,miss,miss,miss,0.1928195207490847,open,release not confirmed by gripper
+shift,32,held_low,red_tray,2,ok,True,done,done,done,0.5389888760575964,,footprint and resting height agree
+shift,33,held_low,red_tray,1,ok,False,miss,miss,miss,0.1990944913693803,open,release not confirmed by gripper
+shift,33,held_low,red_tray,2,ok,True,done,done,done,0.5706380193957248,,footprint and resting height agree
+shift,34,held_low,red_tray,1,ok,False,miss,miss,miss,0.20821280083660273,open,release not confirmed by gripper
+shift,34,held_low,red_tray,2,ok,True,done,done,done,0.5581022148267379,,footprint and resting height agree
+shift,35,held_low,red_tray,1,ok,False,miss,miss,miss,0.23548618456189624,open,release not confirmed by gripper
+shift,35,held_low,red_tray,2,ok,True,done,done,done,0.5402260107026838,,footprint and resting height agree
+shift,36,held_low,red_tray,1,ok,False,miss,miss,miss,0.23314867492188254,open,release not confirmed by gripper
+shift,36,held_low,red_tray,2,ok,True,done,done,done,0.5587305897612699,,footprint and resting height agree
+shift,37,held_low,green_tray,1,ok,False,miss,miss,miss,0.08918265265718875,open,release not confirmed by gripper
+shift,37,held_low,green_tray,2,ok,True,done,done,done,0.5594576713914758,,footprint and resting height agree
+shift,38,held_low,green_tray,1,ok,False,miss,miss,miss,0.08683624614368302,open,release not confirmed by gripper
+shift,38,held_low,green_tray,2,ok,True,done,done,done,0.5481603213064077,,footprint and resting height agree
+shift,39,held_low,green_tray,1,ok,False,miss,miss,miss,0.0737465292720623,open,release not confirmed by gripper
+shift,39,held_low,green_tray,2,ok,True,done,done,done,0.5446563689529631,,footprint and resting height agree
+shift,40,held_low,green_tray,1,ok,False,review,miss,miss,0.09794353025771248,open,release not confirmed by gripper
+shift,40,held_low,green_tray,2,ok,True,done,done,done,0.51999690524814,,footprint and resting height agree
+shift,41,held_low,green_tray,1,ok,False,miss,miss,miss,0.07462178412125539,open,release not confirmed by gripper
+shift,41,held_low,green_tray,2,ok,True,done,done,done,0.564643233576887,,footprint and resting height agree
+shift,42,held_low,green_tray,1,ok,False,miss,miss,miss,0.09947120953179853,open,release not confirmed by gripper
+shift,42,held_low,green_tray,2,ok,True,done,done,done,0.5459860425935996,,footprint and resting height agree
+shift,43,held_low,green_tray,1,ok,False,done,miss,miss,0.2293722493849985,open,release not confirmed by gripper
+shift,43,held_low,green_tray,2,ok,True,done,done,done,0.5615006229360938,,footprint and resting height agree
+shift,44,held_low,green_tray,1,ok,False,miss,miss,miss,0.21202667104117562,open,release not confirmed by gripper
+shift,44,held_low,green_tray,2,ok,True,done,done,done,0.5476385875372012,,footprint and resting height agree
+shift,45,held_low,green_tray,1,ok,False,done,miss,miss,0.2147623016910921,open,release not confirmed by gripper
+shift,45,held_low,green_tray,2,ok,True,done,done,done,0.5484083909496563,,footprint and resting height agree
+shift,46,held_low,green_tray,1,ok,False,review,miss,miss,0.1909606291840519,open,release not confirmed by gripper
+shift,46,held_low,green_tray,2,ok,True,done,done,done,0.5368667186575581,,footprint and resting height agree
+shift,47,held_low,green_tray,1,ok,False,review,miss,miss,0.20263404706021915,open,release not confirmed by gripper
+shift,47,held_low,green_tray,2,ok,True,done,done,done,0.5618636682090654,,footprint and resting height agree
+shift,48,held_low,green_tray,1,ok,False,miss,miss,miss,0.2375549978981205,open,release not confirmed by gripper
+shift,48,held_low,green_tray,2,ok,True,done,done,done,0.5323584734966517,,footprint and resting height agree
+shift,49,parked_low,red_tray,1,ok,True,done,done,done,0.5478985976729079,,footprint and resting height agree
+shift,50,parked_low,red_tray,1,ok,True,done,done,done,0.5472890089821333,,footprint and resting height agree
+shift,51,parked_low,red_tray,1,ok,True,done,done,done,0.5180867856036339,,footprint and resting height agree
+shift,52,parked_low,red_tray,1,ok,True,done,done,done,0.5316914734299112,,footprint and resting height agree
+shift,53,parked_low,red_tray,1,ok,True,done,done,done,0.5625901318321852,,footprint and resting height agree
+shift,54,parked_low,red_tray,1,ok,True,done,done,done,0.5541133194077946,,footprint and resting height agree
+shift,55,parked_low,red_tray,1,ok,True,done,done,done,0.5575485679098812,,footprint and resting height agree
+shift,56,parked_low,red_tray,1,ok,True,done,done,done,0.5515433412719859,,footprint and resting height agree
+shift,57,parked_low,red_tray,1,ok,True,done,done,done,0.5366660129154962,,footprint and resting height agree
+shift,58,parked_low,red_tray,1,ok,True,done,done,done,0.5748607191483963,,footprint and resting height agree
+shift,59,parked_low,red_tray,1,ok,True,done,done,done,0.5402959877445467,,footprint and resting height agree
+shift,60,parked_low,red_tray,1,ok,True,done,done,done,0.5537494878994192,,footprint and resting height agree
+shift,61,parked_low,green_tray,1,ok,True,done,done,done,0.5604122745079758,,footprint and resting height agree
+shift,62,parked_low,green_tray,1,ok,True,done,done,done,0.5634533410954375,,footprint and resting height agree
+shift,63,parked_low,green_tray,1,ok,True,done,done,done,0.5541695410056182,,footprint and resting height agree
+shift,64,parked_low,green_tray,1,ok,True,done,done,done,0.5506616915963081,,footprint and resting height agree
+shift,65,parked_low,green_tray,1,ok,True,done,done,done,0.5548490208711635,,footprint and resting height agree
+shift,66,parked_low,green_tray,1,ok,True,done,done,done,0.5397347447261934,,footprint and resting height agree
+shift,67,parked_low,green_tray,1,ok,True,done,done,done,0.5580027690574253,,footprint and resting height agree
+shift,68,parked_low,green_tray,1,ok,True,done,done,done,0.5752286849945817,,footprint and resting height agree
+shift,69,parked_low,green_tray,1,ok,True,done,done,done,0.5410430222620648,,footprint and resting height agree
+shift,70,parked_low,green_tray,1,ok,True,done,done,done,0.5313470841456264,,footprint and resting height agree
+shift,71,parked_low,green_tray,1,ok,True,done,done,done,0.5421179071684831,,footprint and resting height agree
+shift,72,parked_low,green_tray,1,ok,True,done,done,done,0.5202798887582497,,footprint and resting height agree
+shift,73,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5579754018140701,other_tray,outside target footprint
+shift,73,wrong_tray,red_tray,2,ok,True,done,done,done,0.5335517450973838,,footprint and resting height agree
+shift,74,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5534664375622146,other_tray,outside target footprint
+shift,74,wrong_tray,red_tray,2,ok,True,done,done,done,0.5323076060500269,,footprint and resting height agree
+shift,75,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5492296674002434,other_tray,outside target footprint
+shift,75,wrong_tray,red_tray,2,ok,True,done,done,done,0.5467256331439057,,footprint and resting height agree
+shift,76,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5389776976325092,other_tray,outside target footprint
+shift,76,wrong_tray,red_tray,2,ok,True,done,done,done,0.5464232436221809,,footprint and resting height agree
+shift,77,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.542867165949144,other_tray,outside target footprint
+shift,77,wrong_tray,red_tray,2,ok,True,done,done,done,0.550749109465236,,footprint and resting height agree
+shift,78,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5641500219253359,other_tray,outside target footprint
+shift,78,wrong_tray,red_tray,2,ok,True,done,done,done,0.5472248329032122,,footprint and resting height agree
+shift,79,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5792013900478469,other_tray,outside target footprint
+shift,79,wrong_tray,red_tray,2,ok,True,done,done,done,0.552671341562547,,footprint and resting height agree
+shift,80,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5449440116852269,other_tray,outside target footprint
+shift,80,wrong_tray,red_tray,2,ok,True,done,done,done,0.5496916290808549,,footprint and resting height agree
+shift,81,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5678230555484526,other_tray,outside target footprint
+shift,81,wrong_tray,red_tray,2,ok,True,done,done,done,0.5085727675878231,,footprint and resting height agree
+shift,82,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5261425084127647,other_tray,outside target footprint
+shift,82,wrong_tray,red_tray,2,ok,True,done,done,done,0.5511891095286167,,footprint and resting height agree
+shift,83,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5617373638458849,other_tray,outside target footprint
+shift,83,wrong_tray,red_tray,2,ok,True,done,done,done,0.5501514015208461,,footprint and resting height agree
+shift,84,wrong_tray,red_tray,1,ok,False,miss,done,miss,0.5225882833214084,other_tray,outside target footprint
+shift,84,wrong_tray,red_tray,2,ok,True,done,done,done,0.5768140274796558,,footprint and resting height agree
+shift,85,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.5530874310452041,other_tray,outside target footprint
+shift,85,wrong_tray,green_tray,2,ok,True,done,done,done,0.575509994017536,,footprint and resting height agree
+shift,86,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.556122772427003,other_tray,outside target footprint
+shift,86,wrong_tray,green_tray,2,ok,True,done,done,done,0.5516732739235958,,footprint and resting height agree
+shift,87,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.5638289469220888,other_tray,outside target footprint
+shift,87,wrong_tray,green_tray,2,ok,True,done,done,done,0.5697160479219474,,footprint and resting height agree
+shift,88,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.5556509171980484,other_tray,outside target footprint
+shift,88,wrong_tray,green_tray,2,ok,True,done,done,done,0.586555488061598,,footprint and resting height agree
+shift,89,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.5543260254390042,other_tray,outside target footprint
+shift,89,wrong_tray,green_tray,2,ok,True,done,done,done,0.5549107930821342,,footprint and resting height agree
+shift,90,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.546747331960559,other_tray,outside target footprint
+shift,90,wrong_tray,green_tray,2,ok,True,done,done,done,0.559934409032352,,footprint and resting height agree
+shift,91,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.545770662535285,other_tray,outside target footprint
+shift,91,wrong_tray,green_tray,2,ok,True,done,done,done,0.5560587231445865,,footprint and resting height agree
+shift,92,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.574174140427836,other_tray,outside target footprint
+shift,92,wrong_tray,green_tray,2,ok,True,done,done,done,0.5511807994095332,,footprint and resting height agree
+shift,93,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.5358578860746337,other_tray,outside target footprint
+shift,93,wrong_tray,green_tray,2,ok,True,done,done,done,0.5795210330172096,,footprint and resting height agree
+shift,94,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.5542621945552325,other_tray,outside target footprint
+shift,94,wrong_tray,green_tray,2,ok,True,done,done,done,0.5465758768410288,,footprint and resting height agree
+shift,95,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.5490203478688178,other_tray,outside target footprint
+shift,95,wrong_tray,green_tray,2,ok,True,done,done,done,0.53690631848233,,footprint and resting height agree
+shift,96,wrong_tray,green_tray,1,ok,False,miss,done,miss,0.5862361114117273,other_tray,outside target footprint
+shift,96,wrong_tray,green_tray,2,ok,True,done,done,done,0.5504067161966485,,footprint and resting height agree
+shift,97,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5513726633945926,pickup,outside target footprint
+shift,97,weak_grip,red_tray,2,ok,True,done,done,done,0.5436802409300326,,footprint and resting height agree
+shift,98,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5518633018781398,pickup,outside target footprint
+shift,98,weak_grip,red_tray,2,ok,True,done,done,done,0.5142052389384031,,footprint and resting height agree
+shift,99,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5158713691001882,pickup,outside target footprint
+shift,99,weak_grip,red_tray,2,ok,True,done,done,done,0.5325654324657281,,footprint and resting height agree
+shift,100,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5561890528139793,pickup,outside target footprint
+shift,100,weak_grip,red_tray,2,ok,True,done,done,done,0.562235668232778,,footprint and resting height agree
+shift,101,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5505156159919111,pickup,outside target footprint
+shift,101,weak_grip,red_tray,2,ok,True,done,done,done,0.5323206950040436,,footprint and resting height agree
+shift,102,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5259164464958335,pickup,outside target footprint
+shift,102,weak_grip,red_tray,2,ok,True,done,done,done,0.574268845935801,,footprint and resting height agree
+shift,103,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5428823131997272,pickup,outside target footprint
+shift,103,weak_grip,red_tray,2,ok,True,done,done,done,0.5402661078733431,,footprint and resting height agree
+shift,104,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5501033296884407,pickup,outside target footprint
+shift,104,weak_grip,red_tray,2,ok,True,done,done,done,0.5860812365530766,,footprint and resting height agree
+shift,105,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5451714404312072,pickup,outside target footprint
+shift,105,weak_grip,red_tray,2,ok,True,done,done,done,0.5179753229428531,,footprint and resting height agree
+shift,106,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5593070405329182,pickup,outside target footprint
+shift,106,weak_grip,red_tray,2,ok,True,done,done,done,0.5743475343540043,,footprint and resting height agree
+shift,107,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5677031914128875,pickup,outside target footprint
+shift,107,weak_grip,red_tray,2,ok,True,done,done,done,0.5678791180175556,,footprint and resting height agree
+shift,108,weak_grip,red_tray,1,ok,False,miss,done,miss,0.5763831062023924,pickup,outside target footprint
+shift,108,weak_grip,red_tray,2,ok,True,done,done,done,0.5427419167765661,,footprint and resting height agree
+shift,109,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5515285843490416,pickup,outside target footprint
+shift,109,weak_grip,green_tray,2,ok,True,done,done,done,0.5496384879609089,,footprint and resting height agree
+shift,110,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5528532191189559,pickup,outside target footprint
+shift,110,weak_grip,green_tray,2,ok,True,done,done,done,0.5455895600687598,,footprint and resting height agree
+shift,111,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5308688963315542,pickup,outside target footprint
+shift,111,weak_grip,green_tray,2,ok,True,done,done,done,0.5532447380401196,,footprint and resting height agree
+shift,112,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5643870116459695,pickup,outside target footprint
+shift,112,weak_grip,green_tray,2,ok,True,done,done,done,0.5554503270334731,,footprint and resting height agree
+shift,113,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5926914603431864,pickup,outside target footprint
+shift,113,weak_grip,green_tray,2,ok,True,done,done,done,0.5653516941001945,,footprint and resting height agree
+shift,114,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5461772949239964,pickup,outside target footprint
+shift,114,weak_grip,green_tray,2,ok,True,done,done,done,0.5328181958641658,,footprint and resting height agree
+shift,115,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5378400095438836,pickup,outside target footprint
+shift,115,weak_grip,green_tray,2,ok,True,done,done,done,0.5425377816471114,,footprint and resting height agree
+shift,116,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5362211377081244,pickup,outside target footprint
+shift,116,weak_grip,green_tray,2,ok,True,done,done,done,0.561765331173659,,footprint and resting height agree
+shift,117,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5759253302446318,pickup,outside target footprint
+shift,117,weak_grip,green_tray,2,ok,True,done,done,done,0.5537024142815303,,footprint and resting height agree
+shift,118,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5622930362718453,pickup,outside target footprint
+shift,118,weak_grip,green_tray,2,ok,True,done,done,done,0.561597067144061,,footprint and resting height agree
+shift,119,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5714180058823736,pickup,outside target footprint
+shift,119,weak_grip,green_tray,2,ok,True,done,done,done,0.5508320295637107,,footprint and resting height agree
+shift,120,weak_grip,green_tray,1,ok,False,miss,done,miss,0.5594165321763921,pickup,outside target footprint
+shift,120,weak_grip,green_tray,2,ok,True,done,done,done,0.5126722298583576,,footprint and resting height agree
+shift,121,offcentre,red_tray,1,ok,True,done,done,done,0.5533782996719674,,footprint and resting height agree
+shift,122,offcentre,red_tray,1,ok,True,done,done,done,0.5394619847910136,,footprint and resting height agree
+shift,123,offcentre,red_tray,1,ok,True,done,done,done,0.5411403295164849,,footprint and resting height agree
+shift,124,offcentre,red_tray,1,ok,True,done,done,done,0.5573617715853604,,footprint and resting height agree
+shift,125,offcentre,red_tray,1,ok,True,done,done,done,0.5093096945728868,,footprint and resting height agree
+shift,126,offcentre,red_tray,1,ok,True,done,done,done,0.5407345980348153,,footprint and resting height agree
+shift,127,offcentre,red_tray,1,ok,True,done,done,done,0.560455813070069,,footprint and resting height agree
+shift,128,offcentre,red_tray,1,ok,True,done,done,done,0.5582316335108235,,footprint and resting height agree
+shift,129,offcentre,red_tray,1,ok,True,done,done,done,0.5535212385278478,,footprint and resting height agree
+shift,130,offcentre,red_tray,1,ok,True,done,done,done,0.551044552607321,,footprint and resting height agree
+shift,131,offcentre,red_tray,1,ok,True,done,done,done,0.5509631616963498,,footprint and resting height agree
+shift,132,offcentre,red_tray,1,ok,True,done,done,done,0.5456659789779127,,footprint and resting height agree
+shift,133,offcentre,green_tray,1,ok,True,done,done,done,0.544455596655934,,footprint and resting height agree
+shift,134,offcentre,green_tray,1,ok,True,done,done,done,0.5382464568577687,,footprint and resting height agree
+shift,135,offcentre,green_tray,1,ok,True,done,done,done,0.5770704207362691,,footprint and resting height agree
+shift,136,offcentre,green_tray,1,ok,True,done,done,done,0.5647331983035829,,footprint and resting height agree
+shift,137,offcentre,green_tray,1,ok,True,done,done,done,0.5626799325390041,,footprint and resting height agree
+shift,138,offcentre,green_tray,1,ok,True,done,done,done,0.5468018821357117,,footprint and resting height agree
+shift,139,offcentre,green_tray,1,ok,True,done,done,done,0.5464602071621633,,footprint and resting height agree
+shift,140,offcentre,green_tray,1,ok,True,done,done,done,0.547054266301319,,footprint and resting height agree
+shift,141,offcentre,green_tray,1,ok,True,done,done,done,0.5447441030325739,,footprint and resting height agree
+shift,142,offcentre,green_tray,1,ok,True,done,done,done,0.558384483953551,,footprint and resting height agree
+shift,143,offcentre,green_tray,1,ok,True,done,done,done,0.5678412029777623,,footprint and resting height agree
+shift,144,offcentre,green_tray,1,ok,True,done,done,done,0.5294264586070291,,footprint and resting height agree
+shift,145,early_drop,red_tray,1,ok,False,miss,done,miss,0.5737004360661148,,outside target footprint
+shift,146,early_drop,red_tray,1,ok,False,miss,done,miss,0.5531937959731841,,outside target footprint
+shift,147,early_drop,red_tray,1,ok,False,miss,done,miss,0.513643981036357,,outside target footprint
+shift,148,early_drop,red_tray,1,ok,True,review,done,review,0.5486255565670869,,uncertain height
+shift,149,early_drop,red_tray,1,ok,True,review,done,review,0.5449564003199995,,uncertain height
+shift,150,early_drop,red_tray,1,ok,False,miss,done,miss,0.5570268234156042,,outside target footprint
+shift,151,early_drop,red_tray,1,ok,False,miss,done,miss,0.5341698309933264,,outside target footprint
+shift,152,early_drop,red_tray,1,ok,False,miss,done,miss,0.5375386886939004,,outside target footprint
+shift,153,early_drop,red_tray,1,ok,True,done,done,done,0.5710377333613678,,footprint and resting height agree
+shift,154,early_drop,red_tray,1,ok,True,done,done,done,0.5698138023308692,,footprint and resting height agree
+shift,155,early_drop,red_tray,1,ok,False,miss,done,miss,0.5438545181429192,,outside target footprint
+shift,156,early_drop,red_tray,1,ok,True,review,done,review,0.5759733173292625,,uncertain height
+shift,157,early_drop,green_tray,1,ok,False,miss,done,miss,0.5384921203969255,,outside target footprint
+shift,158,early_drop,green_tray,1,ok,True,review,done,review,0.554704412264834,,uncertain height
+shift,159,early_drop,green_tray,1,ok,False,miss,done,miss,0.5472229308025701,,outside target footprint
+shift,160,early_drop,green_tray,1,ok,False,miss,done,miss,0.5506561158920485,,outside target footprint
+shift,161,early_drop,green_tray,1,ok,False,miss,done,miss,0.554567256920862,,outside target footprint
+shift,162,early_drop,green_tray,1,ok,False,review,done,review,0.5438552333486454,,views disagree on tray
+shift,163,early_drop,green_tray,1,ok,False,miss,done,miss,0.5627481497092137,,outside target footprint
+shift,164,early_drop,green_tray,1,ok,False,review,done,review,0.5555147273631389,,views disagree on tray
+shift,165,early_drop,green_tray,1,ok,False,miss,done,miss,0.5760054777273015,,outside target footprint
+shift,166,early_drop,green_tray,1,ok,True,done,done,done,0.569752843122253,,footprint and resting height agree
+shift,167,early_drop,green_tray,1,ok,False,miss,done,miss,0.5187476902271129,,outside target footprint
+shift,168,early_drop,green_tray,1,ok,False,miss,done,miss,0.5514721853526445,,outside target footprint
+shift,169,short,red_tray,1,ok,False,miss,done,miss,0.5410641082676914,,outside target footprint
+shift,170,short,red_tray,1,ok,False,miss,done,miss,0.547510582478417,,outside target footprint
+shift,171,short,red_tray,1,ok,False,miss,done,miss,0.5418831201684995,,outside target footprint
+shift,172,short,red_tray,1,ok,False,miss,done,miss,0.5656483253716708,,outside target footprint
+shift,173,short,red_tray,1,ok,False,miss,done,miss,0.5621283934319478,,outside target footprint
+shift,174,short,red_tray,1,ok,False,miss,done,miss,0.532861018458757,,outside target footprint
+shift,175,short,red_tray,1,ok,False,miss,done,miss,0.5256809715867917,,outside target footprint
+shift,176,short,red_tray,1,ok,False,miss,done,miss,0.5662356191101187,,outside target footprint
+shift,177,short,red_tray,1,ok,False,miss,done,miss,0.551042479019001,,outside target footprint
+shift,178,short,red_tray,1,ok,False,miss,done,miss,0.5755258460871223,,outside target footprint
+shift,179,short,red_tray,1,ok,False,miss,done,miss,0.5552059997325173,,outside target footprint
+shift,180,short,red_tray,1,ok,False,miss,done,miss,0.5473337022333827,,outside target footprint
+shift,181,short,green_tray,1,ok,False,miss,done,miss,0.5546959565421906,,outside target footprint
+shift,182,short,green_tray,1,ok,False,miss,done,miss,0.5338042625040356,,outside target footprint
+shift,183,short,green_tray,1,ok,False,miss,done,miss,0.5613379267582029,,outside target footprint
+shift,184,short,green_tray,1,ok,False,miss,done,miss,0.5400468792054762,,outside target footprint
+shift,185,short,green_tray,1,ok,False,miss,done,miss,0.533094553173016,,outside target footprint
+shift,186,short,green_tray,1,ok,False,miss,done,miss,0.551080699697145,,outside target footprint
+shift,187,short,green_tray,1,ok,False,miss,done,miss,0.5591965126652911,,outside target footprint
+shift,188,short,green_tray,1,ok,False,miss,done,miss,0.5687724282623993,,outside target footprint
+shift,189,short,green_tray,1,ok,False,miss,done,miss,0.5613562748565173,,outside target footprint
+shift,190,short,green_tray,1,ok,False,miss,done,miss,0.5787695212412182,,outside target footprint
+shift,191,short,green_tray,1,ok,False,miss,done,miss,0.546492185481836,,outside target footprint
+shift,192,short,green_tray,1,ok,False,miss,done,miss,0.5586597685035557,,outside target footprint

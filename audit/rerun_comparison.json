@@ -1,0 +1,13 @@
+{
+ "fields": 30976,
+ "identical": 30976,
+ "missing_or_extra": 0,
+ "max_numeric_difference": {},
+ "categorical_differences": {},
+ "byte_identical_ledger": true,
+ "frozen_sha": "4a32aae38edfc8e7c5541b11d3e0567cd8e3db0bbbc5198bf8886a6ff362cc34",
+ "rerun_sha": "4a32aae38edfc8e7c5541b11d3e0567cd8e3db0bbbc5198bf8886a6ff362cc34",
+ "plan.json_equal": true,
+ "summary.json_equal": true,
+ "checks.json_equal": true
+}

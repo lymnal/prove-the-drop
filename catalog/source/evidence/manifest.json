@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "compare.py": "911fa1859112dc1111665f7582d91b46aa444bcf0bf2d3ca780761db06c3d68a",
+    "metrics.py": "1dfa112cabf55dfb0f8aafcecb86c220e93b789165433b2282ee8b99cb239435",
+    "recovery.py": "090de78b5ab2df9d91750c2d5df7ea13347730f28b7e7918c60980d4efd9963a",
+    "twin_input.py": "ed1a5b8be2e4cbb7625ff49b3af2a21d8898b75ba2fbc5d572ba89228c3db0ce",
+    "release_lab.py": "4e910ea555a196e0ea2633e18085b78e12333208adb3f752422bb12723692294",
+    "run_twin.py": "47b5735e4d97292e65546542f66d91ddab5f3cf06af7b244f931cfe331792cb6",
+    "release_check.py": "bebd87d2cd6cd7660e54b2ef699cd1956a3f31eb99824d755eb0d7aac215d6ad",
+    "score_release.py": "0f4b1e4424e59f83843cd99c36408546bc2cdacbbc42c3601013448ea8eb73e6",
+    "playground.py": "90d4e2f2759f71ecde7952d37fbb8508bdaf44a9f66897ea866e52ddd492578b",
+    "stress/pairs.json": "f7b8a44a2656685b0485a442867a3c2eeaabc9b3c4b9439e79e46bb45def8ebb",
+    "frozen.json": "f887808d804a2a52f321a7e0519e4656bea9e8630f4280c082643f1794046143"
+  },
+  "design_sha256": "4f3923b452141e5eb21571185dc42de54b2955cf932dd5aee4577073fe73e7ed"
+}

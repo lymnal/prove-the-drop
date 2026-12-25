@@ -1,0 +1,121 @@
+{
+ "states": 480,
+ "rule": "Pick the partial-retreat rival's settings on the SAME development states the lift test was tuned on (layouts B and C, old block).\n\nRule, fixed before running: fewest false approvals, then most verified, then most supported, then fastest.\n    python tune_rival.py OUT_DIR\n",
+ "results": {
+  "blind_retry": {
+   "false": 0,
+   "verified": 334,
+   "supported": 342,
+   "mean_s": 3.926,
+   "max_s": 4.0,
+   "refused": 0,
+   "reviews": 41
+  },
+  "candidate": {
+   "false": 0,
+   "verified": 332,
+   "supported": 384,
+   "mean_s": 2.354,
+   "max_s": 3.4,
+   "refused": 0,
+   "reviews": 148
+  },
+  "p47.5_calm": {
+   "false": 0,
+   "verified": 340,
+   "supported": 381,
+   "mean_s": 2.227,
+   "max_s": 3.15,
+   "refused": 0,
+   "reviews": 2
+  },
+  "p47.5_fast": {
+   "false": 1,
+   "verified": 339,
+   "supported": 381,
+   "mean_s": 1.926,
+   "max_s": 2.85,
+   "refused": 0,
+   "reviews": 2
+  },
+  "p47.5_pause": {
+   "false": 0,
+   "verified": 340,
+   "supported": 381,
+   "mean_s": 2.477,
+   "max_s": 3.4,
+   "refused": 0,
+   "reviews": 2
+  },
+  "p52_calm": {
+   "false": 0,
+   "verified": 340,
+   "supported": 384,
+   "mean_s": 2.228,
+   "max_s": 3.15,
+   "refused": 0,
+   "reviews": 2
+  },
+  "p52_fast": {
+   "false": 0,
+   "verified": 340,
+   "supported": 384,
+   "mean_s": 1.928,
+   "max_s": 2.85,
+   "refused": 0,
+   "reviews": 2
+  },
+  "p52_pause": {
+   "false": 0,
+   "verified": 340,
+   "supported": 384,
+   "mean_s": 2.478,
+   "max_s": 3.4,
+   "refused": 0,
+   "reviews": 2
+  },
+  "p60_calm": {
+   "false": 0,
+   "verified": 252,
+   "supported": 382,
+   "mean_s": 1.791,
+   "max_s": 3.15,
+   "refused": 130,
+   "reviews": 133
+  },
+  "p60_fast": {
+   "false": 0,
+   "verified": 251,
+   "supported": 382,
+   "mean_s": 1.574,
+   "max_s": 2.85,
+   "refused": 130,
+   "reviews": 133
+  },
+  "p60_pause": {
+   "false": 0,
+   "verified": 252,
+   "supported": 382,
+   "mean_s": 2.041,
+   "max_s": 3.4,
+   "refused": 130,
+   "reviews": 133
+  },
+  "p52_stay": {
+   "false": 0,
+   "verified": 340,
+   "supported": 342,
+   "mean_s": 1.878,
+   "max_s": 1.95,
+   "refused": 0,
+   "reviews": 2
+  }
+ },
+ "chosen": "p52_fast",
+ "settings": {
+  "mm": 52,
+  "seconds": 0.65,
+  "settle": 0.25,
+  "open_settle": 0.0
+ }
+}

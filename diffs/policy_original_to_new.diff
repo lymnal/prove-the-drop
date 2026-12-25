@@ -1,0 +1,68 @@
+--- original lift test (policies._probe)
++++ new lift test (policies.adaptive)
+@@ -1,16 +1,56 @@
+-def _probe(first, cal, center, back):
+-    if first.decision != 'done':
+-        return first.decision
+-    if not over_tray(first, center):
++def adaptive(first, cal, center, cfg=Config()):
++    spare = cfg.reacquire          # one repeat observation per trial
++    s = cal.scale
++
++    def look():
++        nonlocal spare
++        r = yield Observe()
++        if not r.valid and spare:
++            spare = False
++            yield Wait(cfg.reacquire_wait)
++            r = yield Observe()
++        return r
++
++    def ambiguous(r):
++        if not (r.valid and r.contained and r.gap is not None):
++            return False
++        if r.reason == 'release not confirmed by gripper':      # an honest closed jaw
++            return -3*s <= r.gap <= cfg.ambiguous_gap_px*s
++        return (r.reason in ('uncertain height', 'block above resting height')
++                and 3*s < r.gap <= cfg.ambiguous_gap_px*s)
++    now = first
++    if not now.valid and spare:
++        spare = False
++        yield Wait(cfg.reacquire_wait)
++        now = yield Observe()
++    if now.decision != 'done' and not ambiguous(now):
++        return now.decision
++    if not over_tray(now, center):
+         return 'review'
++
+     yield Open()
+-    low = yield Observe()
++    low = yield from look()
+     if low.decision != 'done':
+         return 'review'
+-    yield Lift(30., .65, .55)
++    yield Lift(cfg.probe_mm, cfg.probe_s, cfg.probe_settle)
++    high = yield from look()
++
++    def passes(a, b, mm):
++        return (separated(a, b, mm, cfg.edge_px*s, 1.45)
++                and (not cfg.alive_check or alive(a, b)))
++    if passes(low, high, cfg.probe_mm):
++        return 'done'
++    rise = rise_px(low, high)
++    follows = high.valid and rise is not None and rise > cfg.edge_px*s
++    yield Lower(.65, .20 if cfg.tug and follows else .55)
++    if not (cfg.tug and follows):
++        return 'review'
++    low = yield Observe()                       # no spare here: the clock is nearly used up
++    if low.decision != 'done' or not over_tray(low, center):
++        return 'review'
++    yield Lift(cfg.tug_mm, cfg.tug_s, cfg.tug_settle)
+     high = yield Observe()
+-    if separated(low, high, limit=4.*cal.scale):
++    if passes(low, high, cfg.tug_mm):
+         return 'done'
+-    if back:
+-        yield Lower()
++    yield Lower(.65, .45)
+     return 'review'

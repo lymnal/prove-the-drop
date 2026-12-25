@@ -1,0 +1,45 @@
+{
+  "source": "a7e2f178411f84b9b63f839afa9289500f1ef548",
+  "hosted": false,
+  "joint_count": 6,
+  "original_actuators": 0,
+  "verified_mesh_files": 13,
+  "trial_5_contact_configs": {
+    "native": {
+      "base_shoulder_contact_after": [
+        "reach",
+        "grasp",
+        "lift",
+        "move",
+        "release"
+      ],
+      "placed": false,
+      "block_xyz": [
+        0.22201,
+        -0.01009,
+        0.01478
+      ]
+    },
+    "mount": {
+      "base_shoulder_contact_after": [],
+      "placed": false,
+      "block_xyz": [
+        0.1733,
+        -0.09963,
+        0.01439
+      ]
+    },
+    "pads": {
+      "base_shoulder_contact_after": [],
+      "placed": true,
+      "block_xyz": [
+        0.20143,
+        -0.09468,
+        0.02078
+      ]
+    }
+  }
+}
+Case 5 matched all four policies. Lift-and-lower verdict = done
+Case 182 matched all four policies. Lift-and-lower verdict = review
+Case 222 matched all four policies. Lift-and-lower verdict = review

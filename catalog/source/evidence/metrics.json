@@ -1,0 +1,1797 @@
+{
+  "original": {
+    "attempts": 120,
+    "aborted": 0,
+    "scored": 120,
+    "failed": 60,
+    "placed": 60,
+    "camera": {
+      "false_done": 0,
+      "caught": 60,
+      "failed_review": 0,
+      "accepted": 60,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "encoder": {
+      "false_done": 40,
+      "caught": 20,
+      "failed_review": 0,
+      "accepted": 60,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "combined": {
+      "false_done": 0,
+      "caught": 60,
+      "failed_review": 0,
+      "accepted": 60,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "open": {
+      "attempted": 20,
+      "unnecessary": 0,
+      "recovered": 20,
+      "verified": 20
+    },
+    "pickup": {
+      "attempted": 20,
+      "unnecessary": 0,
+      "recovered": 20,
+      "verified": 20
+    },
+    "other_tray": {
+      "attempted": 20,
+      "unnecessary": 0,
+      "recovered": 20,
+      "verified": 20
+    },
+    "final_false_done": 0,
+    "final_placed": 120,
+    "by_condition": {
+      "held_low": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 20,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 20,
+          "unnecessary": 0,
+          "recovered": 20,
+          "verified": 20
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      },
+      "none": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 0,
+        "placed": 20,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      },
+      "offcentre": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 0,
+        "placed": 20,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      },
+      "parked_low": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 0,
+        "placed": 20,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      },
+      "weak_grip": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 20,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 20,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 20,
+          "unnecessary": 0,
+          "recovered": 20,
+          "verified": 20
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      },
+      "wrong_tray": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 20,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 20,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 20,
+          "unnecessary": 0,
+          "recovered": 20,
+          "verified": 20
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      }
+    }
+  },
+  "height": {
+    "attempts": 160,
+    "aborted": 0,
+    "scored": 160,
+    "failed": 80,
+    "placed": 80,
+    "camera": {
+      "false_done": 5,
+      "caught": 50,
+      "failed_review": 25,
+      "accepted": 80,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "encoder": {
+      "false_done": 0,
+      "caught": 80,
+      "failed_review": 0,
+      "accepted": 80,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "combined": {
+      "false_done": 0,
+      "caught": 80,
+      "failed_review": 0,
+      "accepted": 80,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "open": {
+      "attempted": 80,
+      "unnecessary": 0,
+      "recovered": 80,
+      "verified": 80
+    },
+    "pickup": {
+      "attempted": 0,
+      "unnecessary": 0,
+      "recovered": 0,
+      "verified": 0
+    },
+    "other_tray": {
+      "attempted": 0,
+      "unnecessary": 0,
+      "recovered": 0,
+      "verified": 0
+    },
+    "final_false_done": 0,
+    "final_placed": 160,
+    "by_condition": {
+      "held_low": {
+        "attempts": 80,
+        "aborted": 0,
+        "scored": 80,
+        "failed": 80,
+        "placed": 0,
+        "camera": {
+          "false_done": 5,
+          "caught": 50,
+          "failed_review": 25,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 80,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 80,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 80,
+          "unnecessary": 0,
+          "recovered": 80,
+          "verified": 80
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 80
+      },
+      "parked_low": {
+        "attempts": 80,
+        "aborted": 0,
+        "scored": 80,
+        "failed": 0,
+        "placed": 80,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 80,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 80,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 80,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 80
+      }
+    }
+  },
+  "shift": {
+    "attempts": 192,
+    "aborted": 0,
+    "scored": 192,
+    "failed": 107,
+    "placed": 85,
+    "camera": {
+      "false_done": 1,
+      "caught": 98,
+      "failed_review": 8,
+      "accepted": 77,
+      "false_miss": 0,
+      "placed_review": 8
+    },
+    "encoder": {
+      "false_done": 83,
+      "caught": 24,
+      "failed_review": 0,
+      "accepted": 85,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "combined": {
+      "false_done": 0,
+      "caught": 107,
+      "failed_review": 0,
+      "accepted": 77,
+      "false_miss": 0,
+      "placed_review": 8
+    },
+    "open": {
+      "attempted": 24,
+      "unnecessary": 0,
+      "recovered": 24,
+      "verified": 24
+    },
+    "pickup": {
+      "attempted": 24,
+      "unnecessary": 0,
+      "recovered": 24,
+      "verified": 23
+    },
+    "other_tray": {
+      "attempted": 24,
+      "unnecessary": 0,
+      "recovered": 24,
+      "verified": 24
+    },
+    "final_false_done": 0,
+    "final_placed": 157,
+    "by_condition": {
+      "early_drop": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 11,
+        "placed": 13,
+        "camera": {
+          "false_done": 0,
+          "caught": 11,
+          "failed_review": 0,
+          "accepted": 5,
+          "false_miss": 0,
+          "placed_review": 8
+        },
+        "encoder": {
+          "false_done": 11,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 13,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 11,
+          "failed_review": 0,
+          "accepted": 5,
+          "false_miss": 0,
+          "placed_review": 8
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 1,
+          "unnecessary": 0,
+          "recovered": 1,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 14
+      },
+      "held_low": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 24,
+        "placed": 0,
+        "camera": {
+          "false_done": 1,
+          "caught": 15,
+          "failed_review": 8,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 24,
+          "unnecessary": 0,
+          "recovered": 24,
+          "verified": 24
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 24
+      },
+      "none": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 0,
+        "placed": 24,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 24,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 24,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 24,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 24
+      },
+      "offcentre": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 0,
+        "placed": 24,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 24,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 24,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 24,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 24
+      },
+      "parked_low": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 0,
+        "placed": 24,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 24,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 24,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 24,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 24
+      },
+      "short": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 24,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 24,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 0
+      },
+      "weak_grip": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 24,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 24,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 23,
+          "unnecessary": 0,
+          "recovered": 23,
+          "verified": 23
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 23
+      },
+      "wrong_tray": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 24,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 24,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 24,
+          "unnecessary": 0,
+          "recovered": 24,
+          "verified": 24
+        },
+        "final_false_done": 0,
+        "final_placed": 24
+      }
+    }
+  },
+  "standard": {
+    "attempts": 280,
+    "aborted": 0,
+    "scored": 280,
+    "failed": 140,
+    "placed": 140,
+    "camera": {
+      "false_done": 5,
+      "caught": 110,
+      "failed_review": 25,
+      "accepted": 140,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "encoder": {
+      "false_done": 40,
+      "caught": 100,
+      "failed_review": 0,
+      "accepted": 140,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "combined": {
+      "false_done": 0,
+      "caught": 140,
+      "failed_review": 0,
+      "accepted": 140,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "open": {
+      "attempted": 100,
+      "unnecessary": 0,
+      "recovered": 100,
+      "verified": 100
+    },
+    "pickup": {
+      "attempted": 20,
+      "unnecessary": 0,
+      "recovered": 20,
+      "verified": 20
+    },
+    "other_tray": {
+      "attempted": 20,
+      "unnecessary": 0,
+      "recovered": 20,
+      "verified": 20
+    },
+    "final_false_done": 0,
+    "final_placed": 280,
+    "by_condition": {
+      "held_low": {
+        "attempts": 100,
+        "aborted": 0,
+        "scored": 100,
+        "failed": 100,
+        "placed": 0,
+        "camera": {
+          "false_done": 5,
+          "caught": 70,
+          "failed_review": 25,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 100,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 100,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 100,
+          "unnecessary": 0,
+          "recovered": 100,
+          "verified": 100
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 100
+      },
+      "none": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 0,
+        "placed": 20,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      },
+      "offcentre": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 0,
+        "placed": 20,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 20,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      },
+      "parked_low": {
+        "attempts": 100,
+        "aborted": 0,
+        "scored": 100,
+        "failed": 0,
+        "placed": 100,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 100,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 100,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 100,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 100
+      },
+      "weak_grip": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 20,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 20,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 20,
+          "unnecessary": 0,
+          "recovered": 20,
+          "verified": 20
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      },
+      "wrong_tray": {
+        "attempts": 20,
+        "aborted": 0,
+        "scored": 20,
+        "failed": 20,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 20,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 20,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 20,
+          "unnecessary": 0,
+          "recovered": 20,
+          "verified": 20
+        },
+        "final_false_done": 0,
+        "final_placed": 20
+      }
+    }
+  },
+  "all": {
+    "attempts": 472,
+    "aborted": 0,
+    "scored": 472,
+    "failed": 247,
+    "placed": 225,
+    "camera": {
+      "false_done": 6,
+      "caught": 208,
+      "failed_review": 33,
+      "accepted": 217,
+      "false_miss": 0,
+      "placed_review": 8
+    },
+    "encoder": {
+      "false_done": 123,
+      "caught": 124,
+      "failed_review": 0,
+      "accepted": 225,
+      "false_miss": 0,
+      "placed_review": 0
+    },
+    "combined": {
+      "false_done": 0,
+      "caught": 247,
+      "failed_review": 0,
+      "accepted": 217,
+      "false_miss": 0,
+      "placed_review": 8
+    },
+    "open": {
+      "attempted": 124,
+      "unnecessary": 0,
+      "recovered": 124,
+      "verified": 124
+    },
+    "pickup": {
+      "attempted": 44,
+      "unnecessary": 0,
+      "recovered": 44,
+      "verified": 43
+    },
+    "other_tray": {
+      "attempted": 44,
+      "unnecessary": 0,
+      "recovered": 44,
+      "verified": 44
+    },
+    "final_false_done": 0,
+    "final_placed": 437,
+    "by_condition": {
+      "early_drop": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 11,
+        "placed": 13,
+        "camera": {
+          "false_done": 0,
+          "caught": 11,
+          "failed_review": 0,
+          "accepted": 5,
+          "false_miss": 0,
+          "placed_review": 8
+        },
+        "encoder": {
+          "false_done": 11,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 13,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 11,
+          "failed_review": 0,
+          "accepted": 5,
+          "false_miss": 0,
+          "placed_review": 8
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 1,
+          "unnecessary": 0,
+          "recovered": 1,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 14
+      },
+      "held_low": {
+        "attempts": 124,
+        "aborted": 0,
+        "scored": 124,
+        "failed": 124,
+        "placed": 0,
+        "camera": {
+          "false_done": 6,
+          "caught": 85,
+          "failed_review": 33,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 124,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 124,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 124,
+          "unnecessary": 0,
+          "recovered": 124,
+          "verified": 124
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 124
+      },
+      "none": {
+        "attempts": 44,
+        "aborted": 0,
+        "scored": 44,
+        "failed": 0,
+        "placed": 44,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 44,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 44,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 44,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 44
+      },
+      "offcentre": {
+        "attempts": 44,
+        "aborted": 0,
+        "scored": 44,
+        "failed": 0,
+        "placed": 44,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 44,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 44,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 44,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 44
+      },
+      "parked_low": {
+        "attempts": 124,
+        "aborted": 0,
+        "scored": 124,
+        "failed": 0,
+        "placed": 124,
+        "camera": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 124,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 124,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 124,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 124
+      },
+      "short": {
+        "attempts": 24,
+        "aborted": 0,
+        "scored": 24,
+        "failed": 24,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 24,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 24,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 0
+      },
+      "weak_grip": {
+        "attempts": 44,
+        "aborted": 0,
+        "scored": 44,
+        "failed": 44,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 44,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 44,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 44,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 43,
+          "unnecessary": 0,
+          "recovered": 43,
+          "verified": 43
+        },
+        "other_tray": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "final_false_done": 0,
+        "final_placed": 43
+      },
+      "wrong_tray": {
+        "attempts": 44,
+        "aborted": 0,
+        "scored": 44,
+        "failed": 44,
+        "placed": 0,
+        "camera": {
+          "false_done": 0,
+          "caught": 44,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "encoder": {
+          "false_done": 44,
+          "caught": 0,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "combined": {
+          "false_done": 0,
+          "caught": 44,
+          "failed_review": 0,
+          "accepted": 0,
+          "false_miss": 0,
+          "placed_review": 0
+        },
+        "open": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "pickup": {
+          "attempted": 0,
+          "unnecessary": 0,
+          "recovered": 0,
+          "verified": 0
+        },
+        "other_tray": {
+          "attempted": 44,
+          "unnecessary": 0,
+          "recovered": 44,
+          "verified": 44
+        },
+        "final_false_done": 0,
+        "final_placed": 44
+      }
+    }
+  }
+}

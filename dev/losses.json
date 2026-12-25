@@ -1,0 +1,2666 @@
+[
+ {
+  "id": 53,
+  "change": "as recorded",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 53,
+  "change": "noise off",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 53,
+  "change": "noise on",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 53,
+  "change": "release height 26.0 mm",
+  "first": [
+   228.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 53,
+  "change": "release height 26.4 mm",
+  "first": [
+   228.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 53,
+  "change": "release height 26.8 mm",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 53,
+  "change": "release height 27.2 mm",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 79,
+  "change": "as recorded",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 79,
+  "change": "noise off",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 79,
+  "change": "noise on",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 79,
+  "change": "release height 26.0 mm",
+  "first": [
+   228.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 79,
+  "change": "release height 26.4 mm",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 79,
+  "change": "release height 26.8 mm",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 79,
+  "change": "release height 27.2 mm",
+  "first": [
+   226.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 81,
+  "change": "as recorded",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 81,
+  "change": "noise off",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 81,
+  "change": "noise on",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 81,
+  "change": "release height 26.0 mm",
+  "first": [
+   228.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 81,
+  "change": "release height 26.4 mm",
+  "first": [
+   228.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 81,
+  "change": "release height 26.8 mm",
+  "first": [
+   228.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 81,
+  "change": "release height 27.2 mm",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 91,
+  "change": "as recorded",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 91,
+  "change": "noise off",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 91,
+  "change": "noise on",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 91,
+  "change": "release height 26.0 mm",
+  "first": [
+   228.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 91,
+  "change": "release height 26.4 mm",
+  "first": [
+   228.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 91,
+  "change": "release height 26.8 mm",
+  "first": [
+   228.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 91,
+  "change": "release height 27.2 mm",
+  "first": [
+   227.0,
+   "uncertain height"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 0.0,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 0.0,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "as recorded",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.006,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.017,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "noise off",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.006,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.017,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "tau 0.06",
+  "first": [
+   230.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 2.313,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 2.212,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 2.412,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "tau 0.08",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 4.009,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 3.83,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 4.172,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "tau 0.12",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.011,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.015,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.036,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "tau 0.14",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.046,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.079,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.031,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "break at 4.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.028,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.031,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.001,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "break at 5.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.003,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.021,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.008,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "break at 7.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.096,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.373,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "break at 8.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.096,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.373,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 218,
+  "change": "never breaks",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.096,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.373,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "as recorded",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.006,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.783,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.006,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "noise off",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.006,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.783,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.006,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "tau 0.06",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 2.283,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 2.192,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 2.376,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "tau 0.08",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 3.959,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 3.798,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 4.113,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "tau 0.12",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.015,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.013,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.041,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "tau 0.14",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.007,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.007,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.066,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "break at 4.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.01,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.001,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.015,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "break at 5.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.004,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.003,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.009,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "break at 7.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.022,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.783,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.29,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "break at 8.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.022,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.783,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.29,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 220,
+  "change": "never breaks",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.022,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.783,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.29,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "as recorded",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.01,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.016,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "noise off",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.01,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.016,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "tau 0.06",
+  "first": [
+   230.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 2.305,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 2.212,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 2.412,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "tau 0.08",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 3.996,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 3.83,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 4.171,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "tau 0.12",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.005,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.002,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.024,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "tau 0.14",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.034,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.049,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.002,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "break at 4.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.023,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.018,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.02,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "break at 5.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.022,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.017,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.004,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "break at 7.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.079,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.372,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "break at 8.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.079,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.372,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 222,
+  "change": "never breaks",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.079,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.821,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.372,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "as recorded",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.008,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.785,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.008,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "noise off",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.008,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.785,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.008,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "tau 0.06",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 2.283,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 2.193,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 2.377,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "tau 0.08",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 3.96,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 3.799,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 4.115,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "tau 0.12",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.038,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.041,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.021,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "tau 0.14",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.069,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.076,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 6.053,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "break at 4.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.003,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.032,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 4.009,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "break at 5.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.01,
+    "seconds": 3.9,
+    "verdict": "done"
+   },
+   "lift_return": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.012,
+    "seconds": 2.1,
+    "verdict": "done"
+   },
+   "candidate": {
+    "verified": true,
+    "wrong": false,
+    "supported": true,
+    "bond": false,
+    "stretch": 5.014,
+    "seconds": 2.1,
+    "verdict": "done"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "break at 7.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.025,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.785,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.292,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "break at 8.0 mm",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.025,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.785,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.292,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ },
+ {
+  "id": 224,
+  "change": "never breaks",
+  "first": [
+   231.0,
+   "footprint and resting height agree"
+  ],
+  "arms": {
+   "blind": {
+    "verified": false,
+    "wrong": false,
+    "supported": false,
+    "bond": true,
+    "stretch": 6.025,
+    "seconds": 3.9,
+    "verdict": "miss"
+   },
+   "lift_return": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 5.785,
+    "seconds": 3.3,
+    "verdict": "review"
+   },
+   "candidate": {
+    "verified": false,
+    "wrong": false,
+    "supported": true,
+    "bond": true,
+    "stretch": 6.292,
+    "seconds": 3.4,
+    "verdict": "review"
+   }
+  }
+ }
+]

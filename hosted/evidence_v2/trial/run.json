@@ -1,0 +1,32 @@
+{
+ "label": "Cyberwave hosted simulation",
+ "episode": {
+  "id": "trial",
+  "condition": "trial"
+ },
+ "status": "finished",
+ "verdict": null,
+ "stopped_by": null,
+ "simulation_id": "simulation-evidence_v2-trial",
+ "simulation_stopped": true,
+ "sdk": "0.7.6",
+ "python": "3.12.13",
+ "target": {
+  "environment_id": "environment_id",
+  "arm": "arm",
+  "block": "block",
+  "desk": "desk",
+  "side": "side"
+ },
+ "target_note": "workspace item ids replaced for publication",
+ "start": "2026-12-24T21:26:22-05:00",
+ "end": "2026-12-24T21:27:17-05:00",
+ "simulation_s": 52.7,
+ "calibration": null,
+ "plan": "7c2766b3add043623501ad2326a6ab8eed7687ee8187abde75ecaf9a4ab1b74e",
+ "driven": 1.009732746003108,
+ "rejected_joint_messages": 0,
+ "missing": [
+  "camera capture time"
+ ]
+}

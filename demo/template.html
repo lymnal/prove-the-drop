@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prove the Drop</title>
+<style>
+:root{--bg:#f5f4ef;--ink:#152632;--soft:#48606c;--line:#c8d1cd;--card:#fff;--deep:#142635;--go:#096750;--good:#006c10;--bad:#b3261e;--amber:#fbb315}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,main{width:min(1120px,100% - 32px);margin:auto}header{display:flex;justify-content:space-between;align-items:center;height:52px;border-bottom:1px solid var(--line);font-weight:700}
+header span{font-weight:500;color:var(--soft);font-size:13px}h1{font-size:clamp(26px,4vw,44px);line-height:1.08;letter-spacing:-.035em;margin:16px 0 6px}#sub{margin:0 0 12px;color:#36505e;font-size:17px;max-width:860px}
+button{font:600 15px/1.2 inherit;font-family:inherit;color:inherit;background:var(--card);border:1px solid #b4c1c0;border-radius:10px;padding:11px 15px;cursor:pointer;min-height:44px}button:hover{background:#e9eeea}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #2374d9;outline-offset:2px}button[aria-pressed=true]{background:#163343;color:#fff;border-color:#163343}
+.primary{background:var(--go);border-color:var(--go);color:#fff}.primary:hover{background:#004e3c}
+.tabs,.guess,.track,.views{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.bar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}.tabs button,.views button{padding:8px 12px;font-size:14px;min-height:40px}
+.panes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}article{background:var(--deep);color:#eef7fb;border-radius:14px;overflow:hidden;min-width:0;border:3px solid transparent}article.right{border-color:#8ff0b8}article.wrongpick{border-color:#ffb4a8}
+.head{padding:9px 12px;display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:650;font-size:15px}.head small{font-weight:500;color:#b5cad7;font-size:12.5px}
+figure{margin:0;position:relative;aspect-ratio:5/3;background:#1e3041}figure img,figure svg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.chip{display:flex;align-items:center;gap:8px;padding:10px 12px;font-weight:700;font-size:16px;min-height:46px;background:#22384a;color:#eef7fb}.chip i{font-style:normal;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:14px;background:#ffffff26}
+.chip.released{background:#0b7a3c;color:#fff}.chip.attached{color:#1d1500;background:repeating-linear-gradient(135deg,#fbb315 0 12px,#ffcb55 12px 24px)}.chip.attached i{border-radius:4px;background:#1d1500;color:#fbb315}.chip.gone{background:var(--bad);color:#fff}.chip.follow{background:#fbb315;color:#1d1500}
+dl{margin:0;display:grid;grid-template-columns:repeat(3,1fr);font-variant-numeric:tabular-nums}dl div{padding:8px 12px;border-top:1px solid #2d4557}dt{font-size:12px;color:#b5cad7}dd{margin:0;font-weight:650;font-size:16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:12px 0}.guess{margin-bottom:10px}.guess b{margin-right:4px}.track input{flex:1;min-width:120px;accent-color:var(--go)}.time{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#note{min-height:3em;margin-top:9px}.labels{font-size:13px;color:var(--soft);margin:6px 0 0}.after{display:flex;gap:8px;flex-wrap:wrap}
+section{border-top:1px solid var(--line);margin-top:26px;padding-top:18px}h2{font-size:26px;letter-spacing:-.02em;margin:0 0 6px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}th,td{text-align:right;padding:9px 10px;border-bottom:1px solid #d5ddd9;white-space:nowrap}th:first-child,td:first-child{text-align:left}thead th{color:var(--soft);font-size:13px}tr.new td{background:#e0f0e7;font-weight:650}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:650}.muted{color:var(--soft);font-size:14px}.two{display:grid;grid-template-columns:3fr 2fr;gap:24px;align-items:start}.two svg{width:100%;height:auto;display:block}.key{display:flex;gap:16px;font-size:14px;margin:4px 0}.key i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-2px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.shot,.shot img{position:static!important;height:auto!important;aspect-ratio:auto!important}.shot{background:var(--deep)!important;color:#eef7fb;border-radius:12px;overflow:hidden}.shot img{display:block;width:100%}.shot figcaption{padding:8px 12px;font-size:14.5px;line-height:1.35}@media(max-width:700px){.shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+footer{margin:26px 0 40px;color:var(--soft);font-size:14px}
+.controls{display:flex;gap:10px 18px;align-items:center}.controls .track{flex:1}.controls .guess{margin:0;flex-wrap:nowrap}.controls b{white-space:nowrap}
+@media(min-width:701px){figure{aspect-ratio:auto;height:clamp(200px,100vh - 530px,360px)}.close img{object-fit:cover;object-position:50% 100%}}@media(max-width:1000px){.controls{display:block}.controls .guess{margin-bottom:10px;flex-wrap:wrap}}
+@media(max-width:700px){header{height:42px}header span{font-size:10.5px}.by{display:none}#fresh th,#second th,#old th{white-space:normal;padding:7px 4px}#fresh td,#second td,#old td{padding:7px 4px}#fresh td:first-child,#second td:first-child,#old td:first-child{white-space:normal;min-width:92px}header,main{width:calc(100% - 24px)}h1{margin:9px 0 4px;font-size:24px}#sub{font-size:14.5px;line-height:1.35;margin-bottom:8px}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;width:100%}.tabs button{font-size:12px;padding:6px 3px}.bar{gap:6px;margin-bottom:7px}.views button{padding:5px 10px;font-size:12.5px;min-height:34px}.panes{gap:6px}.head{padding:6px 8px;font-size:13px;flex-direction:column;align-items:start;gap:0}.head small{font-size:11px}.chip{font-size:12.5px;padding:6px 7px;min-height:44px;line-height:1.15;gap:6px}.chip i{width:18px;height:18px;font-size:11px}dl{grid-template-columns:3fr 2fr}dl div{padding:4px 8px}dl div:nth-child(3){display:none}dt{font-size:10.5px}dd{font-size:12px}.panel{padding:9px 10px;margin:8px 0}.guess{gap:6px;margin-bottom:7px}.guess b{width:100%;font-size:14px}.guess button{flex:1;padding:8px}.track{gap:6px}.track input{order:5;min-width:55%}.track .time{order:6}.track button{font-size:13px;padding:8px 10px;min-height:42px}.track .primary{flex:1}#note{font-size:14px}.two{grid-template-columns:1fr}th,td{padding:7px 7px;font-size:13px}}
+</style></head><body>
+<header><div>Prove the Drop <span class="by">&nbsp;by Proof of Done</span></div><span>Offline replay · Local MuJoCo · Scripted faults</span></header>
+<main>
+<h1 id="title"></h1><p id="sub"></p>
+<div class="bar"><div class="tabs" role="group" aria-label="Choose a comparison"><button id="s0">1 · Test it</button><button id="s1">2 · Retreat</button><button id="s2">3 · Retreat wins</button><button id="s3">4 · Blind spot</button></div>
+<div class="views" role="group" aria-label="Camera"><button id="side">Close-up</button><button id="desk">Full arm</button></div></div>
+<div class="panes" id="panes"></div>
+<div class="panel">
+<div class="controls"><div class="guess" id="guess"><b>Which block is free?</b><button id="g0">Block A</button><button id="g1">Block B</button></div>
+<div class="track"><button class="primary" id="go"></button><button id="freeze">See the lift</button><button id="reset">Reset</button><label for="bar" hidden>Simulated time</label><input id="bar" type="range" min="0" step="1" value="0" aria-label="Simulated time"><span class="time" id="time"></span></div></div>
+<div id="note" role="status"></div>
+<p class="labels" id="labels"></p></div>
+<div class="after"><button id="next"></button><button id="evidence">Download the evidence (JSON)</button></div>
+
+<section id="hosted"><h2>The same test on Cyberwave</h2><p>Six scored runs in Cyberwave's own simulator, through its Python SDK, on December 24, 2026. <strong>Six right answers.</strong> Before the lift, the camera check said "done" all six times. In runs 2, 3 and 5 it was wrong: the block was still in the jaw.</p>
+<div class="shots">__HOSTED__</div>
+<p class="muted">Original Cyberwave pictures from the top of the 52 mm lift. The held runs are a scripted fault: the script withheld the open command and gave the check a false "jaw open" reading. One scene and one starting position, so this is not a success rate. Our first hosted trial failed, and it is on file with the rest in <b>hosted/</b>.</p></section>
+
+<section id="results"><h2 id="freshTitle"></h2><p id="freshText"></p><div class="scroll"><table id="fresh"></table></div><p class="muted" id="freshNote"></p>
+<button id="csvNew">Download these trials (CSV)</button></section>
+
+<section id="simpler"><h2 id="secondTitle"></h2><p id="secondText"></p><div class="scroll"><table id="second"></table></div><p class="muted" id="secondNote"></p></section>
+
+<section><h2>Where the test goes blind</h2><div class="two"><div><div class="key"><span><i style="background:#eb6834"></i>30 mm lift (original)</span><span><i style="background:#257de0"></i>52 mm lift (new)</span></div><div id="chart"></div></div>
+<div><p>A stretchy bond gives before the block moves. If it stretches further than the arm lifts, the block stays in the tray and the test sees nothing wrong.</p><p>The original grid stopped at bonds that stretch about 24 mm, so its zero false approvals never met this case. The taller lift takes the same time and moves the limit. It does not remove it.</p><p id="stress"></p><details><summary>Show the numbers</summary><div class="scroll"><table id="chartTable"></table></div></details></div></div></section>
+
+<section><h2>The original 240 trials</h2><p>Rerun from source for this version. The new ledger is byte-for-byte identical to the saved one.</p><div class="scroll"><table id="old"></table></div><p class="muted">Blind retreat verified eight more releases here than the original lift test, and still leaves 76 blocks off the tray. The original test left 24 more blocks supported and took 1.48 s less on average.</p><button id="csvOld">Download 960 outcomes (CSV)</button></section>
+
+<section><h2>How to read this</h2>
+<details><summary>What does the robot see, and what does only the scorer see?</summary><p>The policy gets two RGB frames, the jaw encoder, five arm encoders and their clocks. It never receives contact forces, block position, the bond, fault labels or case numbers. A test replays logged sensor packets in a process that cannot load the simulator and gets the same decisions.</p><p>The scorer runs a separate 100 ms physics check: block centred, tray load above 0.001 N, no finger load, nearly still. A release counts as verified only if the policy approved it, that check passed and no bond is active.</p></details>
+<details><summary>What is replayed and what was computed?</summary><p>Every clip replays recorded joint positions with clean rendering. The live numbers under each clip are measured on those clean frames. The decisions used the recorded sensor readings, which include noise in trial 222 and in clip 4. Nothing on this page runs physics or connects to a robot.</p></details>
+<details><summary>What comes from Cyberwave?</summary><p>The arm is Cyberwave's public SO-101 description at commit a7e2f178, with all 13 meshes hash-checked. Alignment, position control, damping, cameras, trays and finger contact shapes are local additions. The six hosted runs used the same arm from Cyberwave's catalog, inside Cyberwave's simulator. No hardware result is shown.</p></details>
+<details><summary>Keyboard</summary><p>Space plays or pauses. Left and right arrows step one frame. Keys 1 to 4 switch comparisons.</p></details></section>
+<footer>Ethan Sam · Cyberwave Builders · Simulation Track</footer>
+</main>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('payload').textContent),$=id=>document.getElementById(id)
+const calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches
+const HOLD=42,LOW=18
+const S=[
+ {t:'Did the robot actually let go?',s:'Both grippers read open. Both camera checks approve. One block is still attached.',k:['5_return','182_return'],n:['Block A','Block B'],go:'Test both lifts',next:'Now try a blind retreat →',view:'side'},
+ {t:'What if it just backs away?',s:'Block B again, from the same starting state. Left: open and retreat home. Right: lift, look, lower.',k:['182_blind','182_return'],n:['Blind retreat','Lift test'],go:'Run both',next:'See retreat win →',view:'desk'},
+ {t:'When does the blind retreat win?',s:'A weaker bond. The long retreat stretches it to its 6 mm breaking point. The 30 mm lift stops 0.2 mm short.',k:['222_blind','222_return'],n:['Blind retreat','Lift test'],go:'Run both',next:'See what fools the test →',view:'desk'},
+ {t:'What fools the lift test?',s:'A soft, stretchy bond. The original 30 mm lift approves it. The new 52 mm lift takes the same time and catches it.',k:['spot_lift_return','spot_candidate'],n:['30 mm lift','52 mm lift'],go:'Run both',next:'See all results ↓',view:'side'}]
+let scene=0,view='side',frame=0,end=0,playing=false,timer=0,pick=null,pair=[]
+$('panes').innerHTML=[0,1].map(i=>'<article id="p'+i+'"><div class="head"><span id="n'+i+'"></span><small id="id'+i+'"></small></div><figure><img id="img'+i+'" alt=""><svg id="ov'+i+'" viewBox="0 0 720 432" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></figure><div class="chip" id="c'+i+'"><i></i><span></span></div><dl><div><dt>Block edge</dt><dd id="e'+i+'"></dd></div><div><dt>Wrist height</dt><dd id="w'+i+'"></dd></div><div><dt>Jaw reading</dt><dd id="j'+i+'"></dd></div></dl></article>').join('')
+const probe=c=>c.policy!=='blind'
+const recorded=c=>{const o=c.a.observations;return probe(c)&&o.length>1?o[0].top-o[1].top:null}
+function state(c,k){
+ const a=c.a,last=c.readout.length-1
+ if(k===0)return['','?','Approved on sight']
+ if(k===last){
+  if(a.verified)return['released','✓','Released']
+  if(a.wrong)return['gone','✕','Approved, but still attached']
+  if(a.bond&&a.supported)return['attached','∞','Supported, still attached']
+  if(a.bond)return['gone','↑','Carried away']
+  return['','?','Sent to review']}
+ if(!probe(c))return['','…',k<13?'Opening':'Retreating']
+ if(k<LOW)return['','…','Opening again']
+ if(k<HOLD)return['','…','Lifting']
+ return recorded(c)>4?['follow','!','It followed the hand']:['','…',k===HOLD?'Edge stayed put':'Lowering']}
+const px=v=>v==null?'hidden':Math.round(v)
+function draw(){
+ const small=innerWidth<700
+ pair.forEach((c,i)=>{
+  const k=Math.min(frame,c.readout.length-1),r=c.readout[k],r0=c.readout[0],[cls,icon,text]=state(c,k),move=r[0]==null||r0[0]==null?null:Math.round(r0[0]-r[0])
+  $('img'+i).src='data:image/webp;base64,'+D.images[c.views[view][k]]
+  $('img'+i).alt=S[scene].n[i]+', '+(view==='side'?'close-up of gripper and block':'full arm and trays')+'. '+text
+  $('c'+i).className='chip '+cls;$('c'+i).children[0].textContent=icon;$('c'+i).children[1].textContent=text
+  $('e'+i).textContent=move==null?'out of view':px(r0[0])+' → '+px(r[0])+' px'
+  $('w'+i).textContent=(r[1]-r0[1]>=.5?'+':'')+(Math.round(r[1]-r0[1])||0)+' mm'
+  $('j'+i).textContent=c.first.angle.toFixed(2)+' rad'
+  let o=''
+  if(view==='side'&&r0[0]!=null){const y=(r0[0]-127)*3
+   o='<path d="M400 '+y+'H712" stroke="#fff" stroke-width="'+(small?5:2.5)+'" stroke-dasharray="8 7"/>'+(small?'':'<text x="452" y="'+(y+26)+'" font-size="21" font-weight="600" fill="#fff" stroke="#142635" stroke-width="4" paint-order="stroke">start '+px(r0[0])+' px</text>')
+   if(frame&&move!=null&&Math.abs(move)>=1){const y1=(r[0]-127)*3,col=Math.abs(move)>4?'#fbb315':'#8ff0b8'
+    o+='<path d="M400 '+y1+'H480M468 '+y+'V'+y1+'" stroke="'+col+'" stroke-width="'+(small?8:5)+'" fill="none"/><text x="484" y="'+((y+y1)/2+(small?18:11))+'" font-size="'+(small?54:32)+'" font-weight="700" fill="'+col+'" stroke="#142635" stroke-width="5" paint-order="stroke">'+Math.abs(move)+' px</text>'}}
+  $('ov'+i).innerHTML=o
+  $('p'+i).className=scene===0&&frame===end&&pick!=null&&pick===i?(i===0?'right':'wrongpick'):''})
+ $('bar').value=frame;$('time').textContent=(frame/20).toFixed(2)+' / '+(end/20).toFixed(2)+' s'
+ $('go').textContent=playing?'Pause':frame===end?'Replay':frame?'Continue':S[scene].go
+ $('note').innerHTML=note()}
+function note(){
+ const q=pair[1].readout,m=q[LOW][0]-q[Math.min(HOLD,q.length-1)][0]
+ if(scene===0){
+  if(frame===0)return pick==null?'Make a call first. The jaw reading is the same for both: <strong>0.55 rad, open</strong>.':'You picked <strong>Block '+'AB'[pick]+'</strong>. Now lift both hands and watch the dashed line.'
+  if(frame<HOLD)return'The hands open once more, then rise 30 mm. A free block stays on the dashed line.'
+  if(frame===HOLD)return'<strong>A stayed at 231 px. B rose from 231 to 212 px.</strong> The jaw could not tell them apart. The lift could.'
+  if(frame<end)return'B followed the hand, so the arm lowers it back into the tray.'
+  return(pick==null?'':pick===0?'<strong>You called it.</strong> ':'<strong>B looked just as free as A.</strong> ')+'A is released. B rests on the tray but is still attached, so the robot asks for review instead of claiming success.'}
+ if(scene===1)return frame<end?'Watch where the block ends up.':'<strong>Neither hand let go.</strong> The retreat carried the block away from the tray. The lift test put it back and asked for review.'
+ if(scene===2)return frame<end?'Watch the bond on the left. It breaks during the retreat.':'<strong>Blind retreat wins this one.</strong> Its block came free. The original lift test left the block safe, still attached and unverified. The new 52 mm lift also breaks this bond, but it was designed after seeing this case.'
+ if(frame<HOLD)return'Same starting state, same bond. Only the lift height differs.'
+ if(frame<end)return'<strong>30 mm: the edge does not move, so the robot approves.</strong> 52 mm: the block rises '+Math.round(m)+' px.'
+ return'<strong>The original test was wrong here.</strong> It approved a block that is still attached. The taller lift caught it. An even softer bond would fool both.'}
+function stop(){clearTimeout(timer);playing=false}
+function go(f){frame=Math.max(0,Math.min(end,f));draw()}
+function step(){
+ if(!playing)return
+ if(calm)frame=frame<LOW?LOW:frame<HOLD?HOLD:end
+ else frame++
+ if(frame>=end){frame=end;stop();draw();return}
+ draw();timer=setTimeout(step,calm?1500:frame===HOLD?1600:70)}
+function play(){if(playing){stop();draw();return}if(frame>=end)frame=0;playing=true;step()}
+function setView(v){view=v;$('panes').className='panes'+(v==='side'?' close':'');for(const k of['side','desk'])$(k).setAttribute('aria-pressed',String(k===v));draw()}
+function choose(n){stop();scene=n;const s=S[n];pair=s.k.map(k=>D.clips[k]);end=Math.max(...pair.map(c=>c.readout.length))-1;frame=0
+ $('bar').max=end;$('title').textContent=s.t;$('sub').textContent=s.s;$('next').textContent=s.next;$('guess').hidden=n!==0;$('guess').style.display=n?'none':''
+ for(let i=0;i<4;i++)$('s'+i).setAttribute('aria-pressed',String(i===n))
+ pair.forEach((c,i)=>{$('n'+i).textContent=s.n[i];$('id'+i).textContent=(n===3?'new test, state ':'trial ')+c.trial})
+ $('labels').textContent='Replay of recorded motion, clean render. '+(n===0||n===1?'These trials had no added sensor noise.':'The robot decided from noisier images than these.')+' Slowed down, with a pause at the lift.'
+ setView(s.view)}
+function guess(i){pick=i;for(const k of[0,1])$('g'+k).setAttribute('aria-pressed',String(k===i));if(frame===0)draw()}
+function save(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+for(let i=0;i<4;i++)$('s'+i).onclick=()=>choose(i)
+$('g0').onclick=()=>guess(0);$('g1').onclick=()=>guess(1)
+$('go').onclick=play;$('freeze').onclick=()=>{stop();go(HOLD)};$('reset').onclick=()=>{stop();if(scene===0){pick=null;for(const k of[0,1])$('g'+k).setAttribute('aria-pressed','false')}go(0)}
+$('bar').oninput=e=>{stop();go(Number(e.target.value))}
+$('side').onclick=()=>setView('side');$('desk').onclick=()=>setView('desk')
+$('next').onclick=()=>{if(scene===3){$('results').scrollIntoView();return}choose(scene+1);window.scrollTo(0,0)}
+$('evidence').onclick=()=>save('prove-the-drop-evidence.json',JSON.stringify({about:D.about,comparison:scene+1,clips:Object.fromEntries(Object.entries(D.clips).map(([k,c])=>[k,{trial:c.trial,policy:c.policy,settings:c.settings,first:c.first,outcome:c.a,clean_render_readout:{columns:['edge_px','wrist_mm','jaw_rad'],per_second:20,rows:c.readout}}])),original_240:D.old,new_test:D.fresh,second_test:D.second,blind_spot:D.sweep,softer_bonds:D.stress},null,1),'application/json')
+$('csvOld').onclick=()=>save('original-240-trials.csv',D.csvOld,'text/csv');$('csvNew').onclick=()=>save('new-test-trials.csv',D.csvNew,'text/csv')
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey)return
+ const tag=e.target.tagName
+ if(e.key===' '&&!['BUTTON','SUMMARY','INPUT','A'].includes(tag)){e.preventDefault();play()}
+ else if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&tag!=='INPUT'){e.preventDefault();stop();go(frame+(e.key==='ArrowRight'?1:-1))}
+ else if('1234'.includes(e.key)&&e.key.length===1)choose(Number(e.key)-1)})
+const row=(cells,cls)=>'<tr'+(cls?' class="'+cls+'"':'')+'>'+cells.map(c=>'<td>'+c+'</td>').join('')+'</tr>',head=c=>'<thead><tr>'+c.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead>'
+const cols=['Method','Verified','False approvals','Supported','Review','Mean time']
+$('old').innerHTML=head(cols)+'<tbody>'+D.old.map(r=>row([r.name,r.verified,r.false_approvals,r.supported,r.review,r.mean_s.toFixed(2)+' s'])).join('')+'</tbody>'
+$('fresh').innerHTML=head(cols)+'<tbody>'+D.fresh.rows.map(r=>row([r.name,r.verified,r.false_approvals,r.supported,r.review,r.mean_s.toFixed(2)+' s'],r.key==='candidate'?'new':'')).join('')+'</tbody>'
+$('second').innerHTML=head(cols)+'<tbody>'+D.second.rows.map(r=>row([r.name,r.verified,r.false_approvals,r.supported,r.review,r.mean_s.toFixed(2)+' s'],r.key==='partial'?'new':'')).join('')+'</tbody>'
+$('secondTitle').textContent=D.second.title;$('secondText').innerHTML=D.second.text;$('secondNote').textContent=D.second.note
+$('stress').textContent=D.stress;$('freshTitle').textContent=D.fresh.title;$('freshText').innerHTML=D.fresh.text;$('freshNote').textContent=D.fresh.note
+;(()=>{const W=640,H=330,L=52,R=16,T=14,Bm=46,X=v=>L+v/75*(W-L-R),Y=v=>T+(50-v)/52*(H-T-Bm);let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Block rise during the lift against bond stretch. The 30 mm lift reads near zero beyond 26 mm of stretch, the 52 mm lift beyond 48 mm."><rect x="'+L+'" y="'+Y(4)+'" width="'+(W-L-R)+'" height="'+(Y(0)-Y(4))+'" fill="#f4d9d6"/>'
+ for(const v of[0,10,20,30,40,50])s+='<path d="M'+L+' '+Y(v)+'H'+(W-R)+'" stroke="#dde3e0"/><text x="'+(L-8)+'" y="'+(Y(v)+5)+'" text-anchor="end" font-size="14" fill="#48606c">'+v+'</text>'
+ for(const v of[0,15,30,45,60,75])s+='<text x="'+X(v)+'" y="'+(H-24)+'" text-anchor="middle" font-size="14" fill="#48606c">'+v+'</text>'
+ s+='<text x="'+((L+W-R)/2)+'" y="'+(H-5)+'" text-anchor="middle" font-size="14" fill="#48606c">Bond stretch under the block\'s own weight (mm)</text><text x="'+(L+6)+'" y="'+(T+12)+'" font-size="14" fill="#48606c">Block rise seen by the camera (px)</text><text x="'+(W-R-6)+'" y="'+(Y(4)-36)+'" text-anchor="end" font-size="14" fill="#8c1d18">Shaded: looks released, but is not</text>'
+ for(const[mm,c]of[[30,'#eb6834'],[52,'#257de0']]){const p=D.sweep.filter(r=>r.lift_mm===mm);s+='<path d="M'+p.map(r=>X(r.stretch_mm)+' '+Y(r.rise_px)).join('L')+'" fill="none" stroke="'+c+'" stroke-width="2"/>'+p.map(r=>'<g><circle cx="'+X(r.stretch_mm)+'" cy="'+Y(r.rise_px)+'" r="12" fill="transparent"/><circle cx="'+X(r.stretch_mm)+'" cy="'+Y(r.rise_px)+'" r="5" fill="'+c+'" stroke="#f5f4ef" stroke-width="2"/><title>'+mm+' mm lift, '+r.stretch_mm+' mm stretch: rises '+r.rise_px+' px</title></g>').join('')}
+ $('chart').innerHTML=s+'</svg>';const xs=[...new Set(D.sweep.map(r=>r.stretch_mm))];$('chartTable').innerHTML=head(['Stretch','30 mm lift','52 mm lift'])+'<tbody>'+xs.map(x=>row([x+' mm',...[30,52].map(m=>{const r=D.sweep.find(q=>q.stretch_mm===x&&q.lift_mm===m);return r?r.rise_px+' px':'edge hidden'})])).join('')+'</tbody>'})()
+choose(0)
+</script></body></html>

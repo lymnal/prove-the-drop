@@ -1,0 +1,33 @@
+{
+ "label": "local rehearsal: public arm model, stand-in Cyberwave client",
+ "episode": {
+  "id": 1,
+  "condition": "release",
+  "expect": "done"
+ },
+ "status": "finished",
+ "verdict": "done",
+ "stopped_by": null,
+ "simulation_id": "sim-1",
+ "simulation_stopped": true,
+ "sdk": "stand-in",
+ "python": "3.12.13",
+ "target": {
+  "environment_id": "env-1",
+  "arm": "arm-1",
+  "block": "block-1",
+  "desk": "desk-1",
+  "side": "side-1"
+ },
+ "target_note": "private: contains workspace item ids",
+ "start": "2001-09-08T21:46:40-04:00",
+ "end": "2001-09-08T21:47:18-04:00",
+ "simulation_s": 38.3,
+ "calibration": "8ada2b82cea16e4c30616c8a5a435c2b735829fb83cca5a91ee14b6ed8d52c69",
+ "plan": "b6344a5cf931afbe13842f5c283769ea8e682e8b1debdba64ed9e23d136b331f",
+ "driven": 1.1184322762626968,
+ "rejected_joint_messages": 258,
+ "missing": [
+  "camera capture time"
+ ]
+}

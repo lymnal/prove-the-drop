@@ -1,0 +1,45 @@
+{
+  "hosted": false,
+  "comparison": "Original public URDF vs adapted arm after rigid base registration. Kinematics only.",
+  "pose_count": 335,
+  "body_comparisons": 2010,
+  "frames": {
+    "182_blind.json": 79,
+    "182_return.json": 67,
+    "222_blind.json": 79,
+    "222_return.json": 67,
+    "5_return.json": 43
+  },
+  "translation_m": [
+    0.0157607236309156,
+    -0.0207905634653047,
+    -0.032481755169961
+  ],
+  "rotation": [
+    [
+      3.6732051030829993e-06,
+      -0.9999999999932536,
+      6.036841931564025e-16
+    ],
+    [
+      0.9999999999897329,
+      3.6732051030829993e-06,
+      -2.65358979335273e-06
+    ],
+    [
+      2.6535897933348262e-06,
+      9.747783254642135e-12,
+      0.9999999999964791
+    ]
+  ],
+  "max_position_mm": 0.000183107751844982,
+  "max_orientation_deg": 8.45451481704667e-05,
+  "numbered_joints": {
+    "1": "shoulder_pan",
+    "2": "shoulder_lift",
+    "3": "elbow_flex",
+    "4": "wrist_flex",
+    "5": "wrist_roll",
+    "6": "gripper"
+  }
+}

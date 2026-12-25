@@ -1,0 +1,28 @@
+{
+  "wheel": "cyberwave-0.7.6-py3-none-any.whl",
+  "sha256": "a4b9bd311f3a03fb27a445526389f573c9d243676d2ca8cbb50189add8a8db4d",
+  "frame_source_matches": true,
+  "methods": {
+    "export_mujoco_scene": [
+      "self",
+      "environment_id",
+      "output_path",
+      "timeout",
+      "poll_interval"
+    ],
+    "add_twin": [
+      "self",
+      "asset_key",
+      "name",
+      "pose",
+      "position",
+      "orientation",
+      "fixed_base",
+      "dock_to",
+      "dock_link",
+      "dock_offset",
+      "dock_rotation"
+    ]
+  },
+  "connected": false
+}

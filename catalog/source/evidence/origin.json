@@ -1,0 +1,12 @@
+{
+  "source": "local reference",
+  "cloud_execution": false,
+  "authenticated_origin": false,
+  "scene_sha256": "6d8a39a9819a4ded38296092e073459862a5cab7537e4e62903b93322a181fda",
+  "controls_passed": [
+    5,
+    17
+  ],
+  "engine": "local MuJoCo 3.3.7",
+  "frame_class": "sdk_frame"
+}

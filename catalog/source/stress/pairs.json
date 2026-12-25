@@ -1,0 +1,2242 @@
+[
+  {
+    "id": 1,
+    "kind": "held_low",
+    "seed": 87306672,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -7.2954,
+      8.7731,
+      -6.5309
+    ],
+    "interrupt": false,
+    "height_mm": 27
+  },
+  {
+    "id": 2,
+    "kind": "parked_low",
+    "seed": 87306672,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -7.2954,
+      8.7731,
+      -6.5309
+    ],
+    "interrupt": false,
+    "height_mm": 27
+  },
+  {
+    "id": 3,
+    "kind": "held_low",
+    "seed": 83974665,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -9.5938,
+      7.9392,
+      6.8267
+    ],
+    "interrupt": true,
+    "height_mm": 27
+  },
+  {
+    "id": 4,
+    "kind": "parked_low",
+    "seed": 83974665,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -9.5938,
+      7.9392,
+      6.8267
+    ],
+    "interrupt": true,
+    "height_mm": 27
+  },
+  {
+    "id": 5,
+    "kind": "held_low",
+    "seed": 76430075,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      8.7971,
+      -9.7214,
+      -0.7766
+    ],
+    "interrupt": false,
+    "height_mm": 27
+  },
+  {
+    "id": 6,
+    "kind": "parked_low",
+    "seed": 76430075,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      8.7971,
+      -9.7214,
+      -0.7766
+    ],
+    "interrupt": false,
+    "height_mm": 27
+  },
+  {
+    "id": 7,
+    "kind": "held_low",
+    "seed": 33674515,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -2.9444,
+      -5.3936,
+      0.0749
+    ],
+    "interrupt": true,
+    "height_mm": 27
+  },
+  {
+    "id": 8,
+    "kind": "parked_low",
+    "seed": 33674515,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -2.9444,
+      -5.3936,
+      0.0749
+    ],
+    "interrupt": true,
+    "height_mm": 27
+  },
+  {
+    "id": 9,
+    "kind": "held_low",
+    "seed": 89791337,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -9.5168,
+      12.1247,
+      7.6242
+    ],
+    "interrupt": false,
+    "height_mm": 27
+  },
+  {
+    "id": 10,
+    "kind": "parked_low",
+    "seed": 89791337,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -9.5168,
+      12.1247,
+      7.6242
+    ],
+    "interrupt": false,
+    "height_mm": 27
+  },
+  {
+    "id": 11,
+    "kind": "held_low",
+    "seed": 9631857,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -6.6646,
+      -1.0156,
+      0.693
+    ],
+    "interrupt": true,
+    "height_mm": 27
+  },
+  {
+    "id": 12,
+    "kind": "parked_low",
+    "seed": 9631857,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -6.6646,
+      -1.0156,
+      0.693
+    ],
+    "interrupt": true,
+    "height_mm": 27
+  },
+  {
+    "id": 13,
+    "kind": "held_low",
+    "seed": 56473166,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      6.7204,
+      11.0206,
+      -6.1257
+    ],
+    "interrupt": false,
+    "height_mm": 27
+  },
+  {
+    "id": 14,
+    "kind": "parked_low",
+    "seed": 56473166,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      6.7204,
+      11.0206,
+      -6.1257
+    ],
+    "interrupt": false,
+    "height_mm": 27
+  },
+  {
+    "id": 15,
+    "kind": "held_low",
+    "seed": 25914022,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -3.2898,
+      -7.5512,
+      -1.4961
+    ],
+    "interrupt": true,
+    "height_mm": 27
+  },
+  {
+    "id": 16,
+    "kind": "parked_low",
+    "seed": 25914022,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -3.2898,
+      -7.5512,
+      -1.4961
+    ],
+    "interrupt": true,
+    "height_mm": 27
+  },
+  {
+    "id": 17,
+    "kind": "held_low",
+    "seed": 84698541,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      1.0946,
+      -7.8646,
+      7.9968
+    ],
+    "interrupt": false,
+    "height_mm": 28
+  },
+  {
+    "id": 18,
+    "kind": "parked_low",
+    "seed": 84698541,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      1.0946,
+      -7.8646,
+      7.9968
+    ],
+    "interrupt": false,
+    "height_mm": 28
+  },
+  {
+    "id": 19,
+    "kind": "held_low",
+    "seed": 59691327,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -5.0434,
+      -15.8277,
+      -9.9016
+    ],
+    "interrupt": true,
+    "height_mm": 28
+  },
+  {
+    "id": 20,
+    "kind": "parked_low",
+    "seed": 59691327,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -5.0434,
+      -15.8277,
+      -9.9016
+    ],
+    "interrupt": true,
+    "height_mm": 28
+  },
+  {
+    "id": 21,
+    "kind": "held_low",
+    "seed": 60392844,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      8.7996,
+      2.2515,
+      -6.8053
+    ],
+    "interrupt": false,
+    "height_mm": 28
+  },
+  {
+    "id": 22,
+    "kind": "parked_low",
+    "seed": 60392844,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      8.7996,
+      2.2515,
+      -6.8053
+    ],
+    "interrupt": false,
+    "height_mm": 28
+  },
+  {
+    "id": 23,
+    "kind": "held_low",
+    "seed": 24680497,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -3.4174,
+      -4.0253,
+      -10.9478
+    ],
+    "interrupt": true,
+    "height_mm": 28
+  },
+  {
+    "id": 24,
+    "kind": "parked_low",
+    "seed": 24680497,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -3.4174,
+      -4.0253,
+      -10.9478
+    ],
+    "interrupt": true,
+    "height_mm": 28
+  },
+  {
+    "id": 25,
+    "kind": "held_low",
+    "seed": 26197767,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -7.8702,
+      7.4064,
+      -5.2284
+    ],
+    "interrupt": false,
+    "height_mm": 28
+  },
+  {
+    "id": 26,
+    "kind": "parked_low",
+    "seed": 26197767,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -7.8702,
+      7.4064,
+      -5.2284
+    ],
+    "interrupt": false,
+    "height_mm": 28
+  },
+  {
+    "id": 27,
+    "kind": "held_low",
+    "seed": 55851485,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -5.547,
+      -1.0625,
+      4.006
+    ],
+    "interrupt": true,
+    "height_mm": 28
+  },
+  {
+    "id": 28,
+    "kind": "parked_low",
+    "seed": 55851485,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -5.547,
+      -1.0625,
+      4.006
+    ],
+    "interrupt": true,
+    "height_mm": 28
+  },
+  {
+    "id": 29,
+    "kind": "held_low",
+    "seed": 5813937,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      5.7976,
+      14.1984,
+      8.9295
+    ],
+    "interrupt": false,
+    "height_mm": 28
+  },
+  {
+    "id": 30,
+    "kind": "parked_low",
+    "seed": 5813937,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      5.7976,
+      14.1984,
+      8.9295
+    ],
+    "interrupt": false,
+    "height_mm": 28
+  },
+  {
+    "id": 31,
+    "kind": "held_low",
+    "seed": 85757862,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -6.8203,
+      1.9134,
+      -9.0595
+    ],
+    "interrupt": true,
+    "height_mm": 28
+  },
+  {
+    "id": 32,
+    "kind": "parked_low",
+    "seed": 85757862,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -6.8203,
+      1.9134,
+      -9.0595
+    ],
+    "interrupt": true,
+    "height_mm": 28
+  },
+  {
+    "id": 33,
+    "kind": "held_low",
+    "seed": 13733261,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      7.2211,
+      4.3396,
+      4.0274
+    ],
+    "interrupt": false,
+    "height_mm": 29
+  },
+  {
+    "id": 34,
+    "kind": "parked_low",
+    "seed": 13733261,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      7.2211,
+      4.3396,
+      4.0274
+    ],
+    "interrupt": false,
+    "height_mm": 29
+  },
+  {
+    "id": 35,
+    "kind": "held_low",
+    "seed": 91080614,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      6.1444,
+      -11.0462,
+      9.6046
+    ],
+    "interrupt": true,
+    "height_mm": 29
+  },
+  {
+    "id": 36,
+    "kind": "parked_low",
+    "seed": 91080614,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      6.1444,
+      -11.0462,
+      9.6046
+    ],
+    "interrupt": true,
+    "height_mm": 29
+  },
+  {
+    "id": 37,
+    "kind": "held_low",
+    "seed": 61100609,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -5.8138,
+      -13.2046,
+      -1.2966
+    ],
+    "interrupt": false,
+    "height_mm": 29
+  },
+  {
+    "id": 38,
+    "kind": "parked_low",
+    "seed": 61100609,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -5.8138,
+      -13.2046,
+      -1.2966
+    ],
+    "interrupt": false,
+    "height_mm": 29
+  },
+  {
+    "id": 39,
+    "kind": "held_low",
+    "seed": 42746061,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -5.3002,
+      12.5528,
+      -6.0397
+    ],
+    "interrupt": true,
+    "height_mm": 29
+  },
+  {
+    "id": 40,
+    "kind": "parked_low",
+    "seed": 42746061,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -5.3002,
+      12.5528,
+      -6.0397
+    ],
+    "interrupt": true,
+    "height_mm": 29
+  },
+  {
+    "id": 41,
+    "kind": "held_low",
+    "seed": 73391116,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      2.3131,
+      -6.8382,
+      -6.8291
+    ],
+    "interrupt": false,
+    "height_mm": 29
+  },
+  {
+    "id": 42,
+    "kind": "parked_low",
+    "seed": 73391116,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      2.3131,
+      -6.8382,
+      -6.8291
+    ],
+    "interrupt": false,
+    "height_mm": 29
+  },
+  {
+    "id": 43,
+    "kind": "held_low",
+    "seed": 6607716,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -10.8766,
+      13.1235,
+      -6.2272
+    ],
+    "interrupt": true,
+    "height_mm": 29
+  },
+  {
+    "id": 44,
+    "kind": "parked_low",
+    "seed": 6607716,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -10.8766,
+      13.1235,
+      -6.2272
+    ],
+    "interrupt": true,
+    "height_mm": 29
+  },
+  {
+    "id": 45,
+    "kind": "held_low",
+    "seed": 29138801,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -3.7977,
+      11.1214,
+      -5.2485
+    ],
+    "interrupt": false,
+    "height_mm": 29
+  },
+  {
+    "id": 46,
+    "kind": "parked_low",
+    "seed": 29138801,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -3.7977,
+      11.1214,
+      -5.2485
+    ],
+    "interrupt": false,
+    "height_mm": 29
+  },
+  {
+    "id": 47,
+    "kind": "held_low",
+    "seed": 7928982,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      5.8418,
+      -9.8118,
+      2.4157
+    ],
+    "interrupt": true,
+    "height_mm": 29
+  },
+  {
+    "id": 48,
+    "kind": "parked_low",
+    "seed": 7928982,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      5.8418,
+      -9.8118,
+      2.4157
+    ],
+    "interrupt": true,
+    "height_mm": 29
+  },
+  {
+    "id": 49,
+    "kind": "held_low",
+    "seed": 54580443,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      2.7088,
+      -4.6569,
+      6.8599
+    ],
+    "interrupt": false,
+    "height_mm": 30
+  },
+  {
+    "id": 50,
+    "kind": "parked_low",
+    "seed": 54580443,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      2.7088,
+      -4.6569,
+      6.8599
+    ],
+    "interrupt": false,
+    "height_mm": 30
+  },
+  {
+    "id": 51,
+    "kind": "held_low",
+    "seed": 66414576,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      2.4309,
+      -12.2946,
+      3.6128
+    ],
+    "interrupt": true,
+    "height_mm": 30
+  },
+  {
+    "id": 52,
+    "kind": "parked_low",
+    "seed": 66414576,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      2.4309,
+      -12.2946,
+      3.6128
+    ],
+    "interrupt": true,
+    "height_mm": 30
+  },
+  {
+    "id": 53,
+    "kind": "held_low",
+    "seed": 46770299,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -10.8833,
+      -1.91,
+      3.3929
+    ],
+    "interrupt": false,
+    "height_mm": 30
+  },
+  {
+    "id": 54,
+    "kind": "parked_low",
+    "seed": 46770299,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -10.8833,
+      -1.91,
+      3.3929
+    ],
+    "interrupt": false,
+    "height_mm": 30
+  },
+  {
+    "id": 55,
+    "kind": "held_low",
+    "seed": 93497183,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      8.6708,
+      13.9798,
+      -4.6894
+    ],
+    "interrupt": true,
+    "height_mm": 30
+  },
+  {
+    "id": 56,
+    "kind": "parked_low",
+    "seed": 93497183,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      8.6708,
+      13.9798,
+      -4.6894
+    ],
+    "interrupt": true,
+    "height_mm": 30
+  },
+  {
+    "id": 57,
+    "kind": "held_low",
+    "seed": 49455978,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      6.5027,
+      9.8792,
+      -10.5662
+    ],
+    "interrupt": false,
+    "height_mm": 30
+  },
+  {
+    "id": 58,
+    "kind": "parked_low",
+    "seed": 49455978,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      6.5027,
+      9.8792,
+      -10.5662
+    ],
+    "interrupt": false,
+    "height_mm": 30
+  },
+  {
+    "id": 59,
+    "kind": "held_low",
+    "seed": 15238111,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      1.2786,
+      -7.1289,
+      -7.28
+    ],
+    "interrupt": true,
+    "height_mm": 30
+  },
+  {
+    "id": 60,
+    "kind": "parked_low",
+    "seed": 15238111,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      1.2786,
+      -7.1289,
+      -7.28
+    ],
+    "interrupt": true,
+    "height_mm": 30
+  },
+  {
+    "id": 61,
+    "kind": "held_low",
+    "seed": 12239562,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      6.7357,
+      10.2523,
+      7.8393
+    ],
+    "interrupt": false,
+    "height_mm": 30
+  },
+  {
+    "id": 62,
+    "kind": "parked_low",
+    "seed": 12239562,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      6.7357,
+      10.2523,
+      7.8393
+    ],
+    "interrupt": false,
+    "height_mm": 30
+  },
+  {
+    "id": 63,
+    "kind": "held_low",
+    "seed": 6218005,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -0.9836,
+      -6.5291,
+      -6.846
+    ],
+    "interrupt": true,
+    "height_mm": 30
+  },
+  {
+    "id": 64,
+    "kind": "parked_low",
+    "seed": 6218005,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -0.9836,
+      -6.5291,
+      -6.846
+    ],
+    "interrupt": true,
+    "height_mm": 30
+  },
+  {
+    "id": 65,
+    "kind": "held_low",
+    "seed": 55130215,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -2.1647,
+      -1.6867,
+      -6.6228
+    ],
+    "interrupt": false,
+    "height_mm": 31
+  },
+  {
+    "id": 66,
+    "kind": "parked_low",
+    "seed": 55130215,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -2.1647,
+      -1.6867,
+      -6.6228
+    ],
+    "interrupt": false,
+    "height_mm": 31
+  },
+  {
+    "id": 67,
+    "kind": "held_low",
+    "seed": 2049229,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -8.0214,
+      12.5555,
+      -0.6051
+    ],
+    "interrupt": true,
+    "height_mm": 31
+  },
+  {
+    "id": 68,
+    "kind": "parked_low",
+    "seed": 2049229,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -8.0214,
+      12.5555,
+      -0.6051
+    ],
+    "interrupt": true,
+    "height_mm": 31
+  },
+  {
+    "id": 69,
+    "kind": "held_low",
+    "seed": 30721596,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      1.9653,
+      -0.7186,
+      -8.9625
+    ],
+    "interrupt": false,
+    "height_mm": 31
+  },
+  {
+    "id": 70,
+    "kind": "parked_low",
+    "seed": 30721596,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      1.9653,
+      -0.7186,
+      -8.9625
+    ],
+    "interrupt": false,
+    "height_mm": 31
+  },
+  {
+    "id": 71,
+    "kind": "held_low",
+    "seed": 74992635,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      3.4796,
+      -11.5671,
+      0.8989
+    ],
+    "interrupt": true,
+    "height_mm": 31
+  },
+  {
+    "id": 72,
+    "kind": "parked_low",
+    "seed": 74992635,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      3.4796,
+      -11.5671,
+      0.8989
+    ],
+    "interrupt": true,
+    "height_mm": 31
+  },
+  {
+    "id": 73,
+    "kind": "held_low",
+    "seed": 77437185,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      2.9655,
+      1.582,
+      2.4795
+    ],
+    "interrupt": false,
+    "height_mm": 31
+  },
+  {
+    "id": 74,
+    "kind": "parked_low",
+    "seed": 77437185,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      2.9655,
+      1.582,
+      2.4795
+    ],
+    "interrupt": false,
+    "height_mm": 31
+  },
+  {
+    "id": 75,
+    "kind": "held_low",
+    "seed": 74873253,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -2.8941,
+      2.3298,
+      9.7103
+    ],
+    "interrupt": true,
+    "height_mm": 31
+  },
+  {
+    "id": 76,
+    "kind": "parked_low",
+    "seed": 74873253,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -2.8941,
+      2.3298,
+      9.7103
+    ],
+    "interrupt": true,
+    "height_mm": 31
+  },
+  {
+    "id": 77,
+    "kind": "held_low",
+    "seed": 6538209,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -1.854,
+      -1.573,
+      2.2001
+    ],
+    "interrupt": false,
+    "height_mm": 31
+  },
+  {
+    "id": 78,
+    "kind": "parked_low",
+    "seed": 6538209,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -1.854,
+      -1.573,
+      2.2001
+    ],
+    "interrupt": false,
+    "height_mm": 31
+  },
+  {
+    "id": 79,
+    "kind": "held_low",
+    "seed": 27820510,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -5.5624,
+      0.5769,
+      -8.055
+    ],
+    "interrupt": true,
+    "height_mm": 31
+  },
+  {
+    "id": 80,
+    "kind": "parked_low",
+    "seed": 27820510,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -5.5624,
+      0.5769,
+      -8.055
+    ],
+    "interrupt": true,
+    "height_mm": 31
+  },
+  {
+    "id": 81,
+    "kind": "held_low",
+    "seed": 84655628,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -9.7066,
+      12.5594,
+      -9.6771
+    ],
+    "interrupt": false,
+    "height_mm": 32
+  },
+  {
+    "id": 82,
+    "kind": "parked_low",
+    "seed": 84655628,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -9.7066,
+      12.5594,
+      -9.6771
+    ],
+    "interrupt": false,
+    "height_mm": 32
+  },
+  {
+    "id": 83,
+    "kind": "held_low",
+    "seed": 48645762,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -9.9736,
+      4.4207,
+      -8.9692
+    ],
+    "interrupt": true,
+    "height_mm": 32
+  },
+  {
+    "id": 84,
+    "kind": "parked_low",
+    "seed": 48645762,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -9.9736,
+      4.4207,
+      -8.9692
+    ],
+    "interrupt": true,
+    "height_mm": 32
+  },
+  {
+    "id": 85,
+    "kind": "held_low",
+    "seed": 34786608,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      9.2379,
+      8.2904,
+      0.7222
+    ],
+    "interrupt": false,
+    "height_mm": 32
+  },
+  {
+    "id": 86,
+    "kind": "parked_low",
+    "seed": 34786608,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      9.2379,
+      8.2904,
+      0.7222
+    ],
+    "interrupt": false,
+    "height_mm": 32
+  },
+  {
+    "id": 87,
+    "kind": "held_low",
+    "seed": 82495161,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -9.3517,
+      15.7065,
+      1.9392
+    ],
+    "interrupt": true,
+    "height_mm": 32
+  },
+  {
+    "id": 88,
+    "kind": "parked_low",
+    "seed": 82495161,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -9.3517,
+      15.7065,
+      1.9392
+    ],
+    "interrupt": true,
+    "height_mm": 32
+  },
+  {
+    "id": 89,
+    "kind": "held_low",
+    "seed": 84720764,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      5.2775,
+      -5.0785,
+      -3.5752
+    ],
+    "interrupt": false,
+    "height_mm": 32
+  },
+  {
+    "id": 90,
+    "kind": "parked_low",
+    "seed": 84720764,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      5.2775,
+      -5.0785,
+      -3.5752
+    ],
+    "interrupt": false,
+    "height_mm": 32
+  },
+  {
+    "id": 91,
+    "kind": "held_low",
+    "seed": 63948111,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -8.7329,
+      -0.8485,
+      3.6322
+    ],
+    "interrupt": true,
+    "height_mm": 32
+  },
+  {
+    "id": 92,
+    "kind": "parked_low",
+    "seed": 63948111,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -8.7329,
+      -0.8485,
+      3.6322
+    ],
+    "interrupt": true,
+    "height_mm": 32
+  },
+  {
+    "id": 93,
+    "kind": "held_low",
+    "seed": 58945313,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      7.1041,
+      3.0651,
+      -5.4884
+    ],
+    "interrupt": false,
+    "height_mm": 32
+  },
+  {
+    "id": 94,
+    "kind": "parked_low",
+    "seed": 58945313,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      7.1041,
+      3.0651,
+      -5.4884
+    ],
+    "interrupt": false,
+    "height_mm": 32
+  },
+  {
+    "id": 95,
+    "kind": "held_low",
+    "seed": 60192985,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -0.7391,
+      -4.3651,
+      -1.5101
+    ],
+    "interrupt": true,
+    "height_mm": 32
+  },
+  {
+    "id": 96,
+    "kind": "parked_low",
+    "seed": 60192985,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -0.7391,
+      -4.3651,
+      -1.5101
+    ],
+    "interrupt": true,
+    "height_mm": 32
+  },
+  {
+    "id": 97,
+    "kind": "held_low",
+    "seed": 83567668,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      8.5066,
+      3.738,
+      -9.2823
+    ],
+    "interrupt": false,
+    "height_mm": 33
+  },
+  {
+    "id": 98,
+    "kind": "parked_low",
+    "seed": 83567668,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      8.5066,
+      3.738,
+      -9.2823
+    ],
+    "interrupt": false,
+    "height_mm": 33
+  },
+  {
+    "id": 99,
+    "kind": "held_low",
+    "seed": 57796732,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -2.7499,
+      -6.8565,
+      -9.7301
+    ],
+    "interrupt": true,
+    "height_mm": 33
+  },
+  {
+    "id": 100,
+    "kind": "parked_low",
+    "seed": 57796732,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -2.7499,
+      -6.8565,
+      -9.7301
+    ],
+    "interrupt": true,
+    "height_mm": 33
+  },
+  {
+    "id": 101,
+    "kind": "held_low",
+    "seed": 22001216,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -7.0922,
+      -15.7669,
+      -8.3705
+    ],
+    "interrupt": false,
+    "height_mm": 33
+  },
+  {
+    "id": 102,
+    "kind": "parked_low",
+    "seed": 22001216,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -7.0922,
+      -15.7669,
+      -8.3705
+    ],
+    "interrupt": false,
+    "height_mm": 33
+  },
+  {
+    "id": 103,
+    "kind": "held_low",
+    "seed": 14478182,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      8.941,
+      13.0427,
+      6.8213
+    ],
+    "interrupt": true,
+    "height_mm": 33
+  },
+  {
+    "id": 104,
+    "kind": "parked_low",
+    "seed": 14478182,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      8.941,
+      13.0427,
+      6.8213
+    ],
+    "interrupt": true,
+    "height_mm": 33
+  },
+  {
+    "id": 105,
+    "kind": "held_low",
+    "seed": 23044041,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      0.2148,
+      8.8272,
+      0.8741
+    ],
+    "interrupt": false,
+    "height_mm": 33
+  },
+  {
+    "id": 106,
+    "kind": "parked_low",
+    "seed": 23044041,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      0.2148,
+      8.8272,
+      0.8741
+    ],
+    "interrupt": false,
+    "height_mm": 33
+  },
+  {
+    "id": 107,
+    "kind": "held_low",
+    "seed": 29561613,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      7.7387,
+      -13.4158,
+      0.7168
+    ],
+    "interrupt": true,
+    "height_mm": 33
+  },
+  {
+    "id": 108,
+    "kind": "parked_low",
+    "seed": 29561613,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      7.7387,
+      -13.4158,
+      0.7168
+    ],
+    "interrupt": true,
+    "height_mm": 33
+  },
+  {
+    "id": 109,
+    "kind": "held_low",
+    "seed": 56551661,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      7.2387,
+      14.7375,
+      -2.6509
+    ],
+    "interrupt": false,
+    "height_mm": 33
+  },
+  {
+    "id": 110,
+    "kind": "parked_low",
+    "seed": 56551661,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      7.2387,
+      14.7375,
+      -2.6509
+    ],
+    "interrupt": false,
+    "height_mm": 33
+  },
+  {
+    "id": 111,
+    "kind": "held_low",
+    "seed": 53690784,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -2.4647,
+      -8.0779,
+      8.0937
+    ],
+    "interrupt": true,
+    "height_mm": 33
+  },
+  {
+    "id": 112,
+    "kind": "parked_low",
+    "seed": 53690784,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -2.4647,
+      -8.0779,
+      8.0937
+    ],
+    "interrupt": true,
+    "height_mm": 33
+  },
+  {
+    "id": 113,
+    "kind": "held_low",
+    "seed": 93558144,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      3.3286,
+      -5.9806,
+      -7.4552
+    ],
+    "interrupt": false,
+    "height_mm": 34
+  },
+  {
+    "id": 114,
+    "kind": "parked_low",
+    "seed": 93558144,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      3.3286,
+      -5.9806,
+      -7.4552
+    ],
+    "interrupt": false,
+    "height_mm": 34
+  },
+  {
+    "id": 115,
+    "kind": "held_low",
+    "seed": 44440602,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -7.8755,
+      -10.4558,
+      6.391
+    ],
+    "interrupt": true,
+    "height_mm": 34
+  },
+  {
+    "id": 116,
+    "kind": "parked_low",
+    "seed": 44440602,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -7.8755,
+      -10.4558,
+      6.391
+    ],
+    "interrupt": true,
+    "height_mm": 34
+  },
+  {
+    "id": 117,
+    "kind": "held_low",
+    "seed": 48379178,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -10.7087,
+      6.6006,
+      7.9669
+    ],
+    "interrupt": false,
+    "height_mm": 34
+  },
+  {
+    "id": 118,
+    "kind": "parked_low",
+    "seed": 48379178,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -10.7087,
+      6.6006,
+      7.9669
+    ],
+    "interrupt": false,
+    "height_mm": 34
+  },
+  {
+    "id": 119,
+    "kind": "held_low",
+    "seed": 79663185,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      10.3322,
+      -3.0774,
+      -3.8375
+    ],
+    "interrupt": true,
+    "height_mm": 34
+  },
+  {
+    "id": 120,
+    "kind": "parked_low",
+    "seed": 79663185,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      10.3322,
+      -3.0774,
+      -3.8375
+    ],
+    "interrupt": true,
+    "height_mm": 34
+  },
+  {
+    "id": 121,
+    "kind": "held_low",
+    "seed": 57126169,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      9.322,
+      -12.3757,
+      -9.3572
+    ],
+    "interrupt": false,
+    "height_mm": 34
+  },
+  {
+    "id": 122,
+    "kind": "parked_low",
+    "seed": 57126169,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      9.322,
+      -12.3757,
+      -9.3572
+    ],
+    "interrupt": false,
+    "height_mm": 34
+  },
+  {
+    "id": 123,
+    "kind": "held_low",
+    "seed": 61328197,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      8.3551,
+      -13.7087,
+      -9.9077
+    ],
+    "interrupt": true,
+    "height_mm": 34
+  },
+  {
+    "id": 124,
+    "kind": "parked_low",
+    "seed": 61328197,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      8.3551,
+      -13.7087,
+      -9.9077
+    ],
+    "interrupt": true,
+    "height_mm": 34
+  },
+  {
+    "id": 125,
+    "kind": "held_low",
+    "seed": 2819505,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -5.676,
+      6.4698,
+      6.8879
+    ],
+    "interrupt": false,
+    "height_mm": 34
+  },
+  {
+    "id": 126,
+    "kind": "parked_low",
+    "seed": 2819505,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -5.676,
+      6.4698,
+      6.8879
+    ],
+    "interrupt": false,
+    "height_mm": 34
+  },
+  {
+    "id": 127,
+    "kind": "held_low",
+    "seed": 13805452,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -0.0583,
+      -11.174,
+      -7.4256
+    ],
+    "interrupt": true,
+    "height_mm": 34
+  },
+  {
+    "id": 128,
+    "kind": "parked_low",
+    "seed": 13805452,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -0.0583,
+      -11.174,
+      -7.4256
+    ],
+    "interrupt": true,
+    "height_mm": 34
+  },
+  {
+    "id": 129,
+    "kind": "held_low",
+    "seed": 65535217,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      8.1347,
+      9.9591,
+      -7.4952
+    ],
+    "interrupt": false,
+    "height_mm": 35
+  },
+  {
+    "id": 130,
+    "kind": "parked_low",
+    "seed": 65535217,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      8.1347,
+      9.9591,
+      -7.4952
+    ],
+    "interrupt": false,
+    "height_mm": 35
+  },
+  {
+    "id": 131,
+    "kind": "held_low",
+    "seed": 96743725,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -3.563,
+      -1.8344,
+      8.0803
+    ],
+    "interrupt": true,
+    "height_mm": 35
+  },
+  {
+    "id": 132,
+    "kind": "parked_low",
+    "seed": 96743725,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      -3.563,
+      -1.8344,
+      8.0803
+    ],
+    "interrupt": true,
+    "height_mm": 35
+  },
+  {
+    "id": 133,
+    "kind": "held_low",
+    "seed": 45059453,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      0.8059,
+      -13.5204,
+      4.1381
+    ],
+    "interrupt": false,
+    "height_mm": 35
+  },
+  {
+    "id": 134,
+    "kind": "parked_low",
+    "seed": 45059453,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      0.8059,
+      -13.5204,
+      4.1381
+    ],
+    "interrupt": false,
+    "height_mm": 35
+  },
+  {
+    "id": 135,
+    "kind": "held_low",
+    "seed": 29266418,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -4.7691,
+      -9.233,
+      -0.476
+    ],
+    "interrupt": true,
+    "height_mm": 35
+  },
+  {
+    "id": 136,
+    "kind": "parked_low",
+    "seed": 29266418,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -4.7691,
+      -9.233,
+      -0.476
+    ],
+    "interrupt": true,
+    "height_mm": 35
+  },
+  {
+    "id": 137,
+    "kind": "held_low",
+    "seed": 60770623,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -10.8286,
+      -10.357,
+      7.2258
+    ],
+    "interrupt": false,
+    "height_mm": 35
+  },
+  {
+    "id": 138,
+    "kind": "parked_low",
+    "seed": 60770623,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -10.8286,
+      -10.357,
+      7.2258
+    ],
+    "interrupt": false,
+    "height_mm": 35
+  },
+  {
+    "id": 139,
+    "kind": "held_low",
+    "seed": 96078221,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      6.2888,
+      6.0442,
+      2.4286
+    ],
+    "interrupt": true,
+    "height_mm": 35
+  },
+  {
+    "id": 140,
+    "kind": "parked_low",
+    "seed": 96078221,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      6.2888,
+      6.0442,
+      2.4286
+    ],
+    "interrupt": true,
+    "height_mm": 35
+  },
+  {
+    "id": 141,
+    "kind": "held_low",
+    "seed": 65023585,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -10.8562,
+      10.3467,
+      2.0834
+    ],
+    "interrupt": false,
+    "height_mm": 35
+  },
+  {
+    "id": 142,
+    "kind": "parked_low",
+    "seed": 65023585,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -10.8562,
+      10.3467,
+      2.0834
+    ],
+    "interrupt": false,
+    "height_mm": 35
+  },
+  {
+    "id": 143,
+    "kind": "held_low",
+    "seed": 86716283,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -1.8726,
+      12.7948,
+      10.4286
+    ],
+    "interrupt": true,
+    "height_mm": 35
+  },
+  {
+    "id": 144,
+    "kind": "parked_low",
+    "seed": 86716283,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -1.8726,
+      12.7948,
+      10.4286
+    ],
+    "interrupt": true,
+    "height_mm": 35
+  },
+  {
+    "id": 145,
+    "kind": "held_low",
+    "seed": 31278410,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      2.2848,
+      5.3015,
+      4.9208
+    ],
+    "interrupt": false,
+    "height_mm": 36
+  },
+  {
+    "id": 146,
+    "kind": "parked_low",
+    "seed": 31278410,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      2.2848,
+      5.3015,
+      4.9208
+    ],
+    "interrupt": false,
+    "height_mm": 36
+  },
+  {
+    "id": 147,
+    "kind": "held_low",
+    "seed": 65797275,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      1.9659,
+      -2.6413,
+      4.4236
+    ],
+    "interrupt": true,
+    "height_mm": 36
+  },
+  {
+    "id": 148,
+    "kind": "parked_low",
+    "seed": 65797275,
+    "target": "red_tray",
+    "color": "orange",
+    "offset": [
+      1.9659,
+      -2.6413,
+      4.4236
+    ],
+    "interrupt": true,
+    "height_mm": 36
+  },
+  {
+    "id": 149,
+    "kind": "held_low",
+    "seed": 67916261,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -3.655,
+      -11.8358,
+      7.366
+    ],
+    "interrupt": false,
+    "height_mm": 36
+  },
+  {
+    "id": 150,
+    "kind": "parked_low",
+    "seed": 67916261,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      -3.655,
+      -11.8358,
+      7.366
+    ],
+    "interrupt": false,
+    "height_mm": 36
+  },
+  {
+    "id": 151,
+    "kind": "held_low",
+    "seed": 409266,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      9.6459,
+      2.753,
+      -6.4927
+    ],
+    "interrupt": true,
+    "height_mm": 36
+  },
+  {
+    "id": 152,
+    "kind": "parked_low",
+    "seed": 409266,
+    "target": "red_tray",
+    "color": "blue",
+    "offset": [
+      9.6459,
+      2.753,
+      -6.4927
+    ],
+    "interrupt": true,
+    "height_mm": 36
+  },
+  {
+    "id": 153,
+    "kind": "held_low",
+    "seed": 43622186,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -8.128,
+      14.1496,
+      -10.1918
+    ],
+    "interrupt": false,
+    "height_mm": 36
+  },
+  {
+    "id": 154,
+    "kind": "parked_low",
+    "seed": 43622186,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      -8.128,
+      14.1496,
+      -10.1918
+    ],
+    "interrupt": false,
+    "height_mm": 36
+  },
+  {
+    "id": 155,
+    "kind": "held_low",
+    "seed": 17278499,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      9.0603,
+      6.2386,
+      -5.3807
+    ],
+    "interrupt": true,
+    "height_mm": 36
+  },
+  {
+    "id": 156,
+    "kind": "parked_low",
+    "seed": 17278499,
+    "target": "green_tray",
+    "color": "orange",
+    "offset": [
+      9.0603,
+      6.2386,
+      -5.3807
+    ],
+    "interrupt": true,
+    "height_mm": 36
+  },
+  {
+    "id": 157,
+    "kind": "held_low",
+    "seed": 61402595,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -0.7921,
+      0.1061,
+      6.0898
+    ],
+    "interrupt": false,
+    "height_mm": 36
+  },
+  {
+    "id": 158,
+    "kind": "parked_low",
+    "seed": 61402595,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      -0.7921,
+      0.1061,
+      6.0898
+    ],
+    "interrupt": false,
+    "height_mm": 36
+  },
+  {
+    "id": 159,
+    "kind": "held_low",
+    "seed": 30391261,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      3.0621,
+      2.4133,
+      7.4055
+    ],
+    "interrupt": true,
+    "height_mm": 36
+  },
+  {
+    "id": 160,
+    "kind": "parked_low",
+    "seed": 30391261,
+    "target": "green_tray",
+    "color": "blue",
+    "offset": [
+      3.0621,
+      2.4133,
+      7.4055
+    ],
+    "interrupt": true,
+    "height_mm": 36
+  }
+]

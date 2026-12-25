@@ -1,0 +1,58 @@
+{
+  "existing": {
+    "n": 472,
+    "initial_ok": 225,
+    "false_approvals": 0,
+    "valid_approvals": 217,
+    "reviews": 9,
+    "harmed": 0,
+    "final_placed": 437,
+    "verified": 428,
+    "corrected": 211,
+    "retries": 212,
+    "probes": 0,
+    "mean_s": 2.8288
+  },
+  "wait": {
+    "n": 472,
+    "initial_ok": 225,
+    "false_approvals": 0,
+    "valid_approvals": 216,
+    "reviews": 10,
+    "harmed": 0,
+    "final_placed": 437,
+    "verified": 427,
+    "corrected": 211,
+    "retries": 212,
+    "probes": 0,
+    "mean_s": 3.1786
+  },
+  "blind": {
+    "n": 472,
+    "initial_ok": 225,
+    "false_approvals": 0,
+    "valid_approvals": 216,
+    "reviews": 9,
+    "harmed": 0,
+    "final_placed": 349,
+    "verified": 340,
+    "corrected": 124,
+    "retries": 472,
+    "probes": 0,
+    "mean_s": 3.9111
+  },
+  "lift": {
+    "n": 472,
+    "initial_ok": 225,
+    "false_approvals": 0,
+    "valid_approvals": 216,
+    "reviews": 10,
+    "harmed": 0,
+    "final_placed": 437,
+    "verified": 427,
+    "corrected": 211,
+    "retries": 212,
+    "probes": 217,
+    "mean_s": 3.1786
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "scenario": {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 412264993,
+    "offset": [
+      2.3663,
+      4.1802,
+      -2.4108
+    ],
+    "id": 17,
+    "interrupt": true
+  },
+  "steps": [
+    {
+      "angle_rad": 0.5499983106962065,
+      "time_ms": 9130.000000000027,
+      "result": {
+        "rgb": {
+          "requested": 2,
+          "desk": {
+            "pixels": 1493.0,
+            "x": 331.0,
+            "y": 378.0,
+            "left": 314.0,
+            "right": 348.4,
+            "top": 359.0,
+            "bottom": 398.0
+          },
+          "side": {
+            "pixels": 457.0,
+            "x": 231.0,
+            "y": 243.0,
+            "left": 207.0,
+            "right": 241.0,
+            "top": 231.0,
+            "bottom": 251.0
+          },
+          "gap_px": 0.0,
+          "decision": "done",
+          "reason": "footprint and resting height agree"
+        },
+        "decision": "done",
+        "reason": "footprint and resting height agree",
+        "retry": false
+      },
+      "truth": {
+        "success": true,
+        "centered": true,
+        "min_floor_N": 0.22563,
+        "max_sum_finger_normal_N": 0.0,
+        "max_m_s": 0.0,
+        "max_rad_s": 0.0,
+        "window_s": 0.1
+      }
+    }
+  ]
+}

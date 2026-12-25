@@ -1,0 +1,108 @@
+{
+ "note": "Scene frame: x forward, y left, z up, floor at z = 0. Metres and radians.",
+ "arm": {
+  "asset": "the-robot-studio/so101",
+  "position_m": [
+   0.015761,
+   -0.020791,
+   -0.032482
+  ],
+  "yaw_rad": 1.570793,
+  "fixed": true
+ },
+ "block": {
+  "position_m": [
+   0.204,
+   -0.095,
+   0.021
+  ],
+  "size_m": [
+   0.028,
+   0.032,
+   0.03
+  ],
+  "mass_kg": 0.028,
+  "friction": 0.68,
+  "fixed": false,
+  "rgba": [
+   0.11,
+   0.42,
+   0.97,
+   1
+  ]
+ },
+ "tray": {
+  "position_m": [
+   0.204,
+   -0.095,
+   0.0
+  ],
+  "outer_m": [
+   0.108,
+   0.098,
+   0.028
+  ],
+  "floor_m": 0.006,
+  "wall_m": 0.006,
+  "friction": 0.72,
+  "fixed": true,
+  "rgba": [
+   0.65,
+   0.23,
+   0.33,
+   1
+  ]
+ },
+ "cameras": {
+  "desk": {
+   "position_m": [
+    0.624,
+    -0.6,
+    0.49
+   ],
+   "forward": [
+    -0.546414,
+    0.718015,
+    -0.431145
+   ],
+   "right": [
+    0.795776,
+    0.605591,
+    0.0
+   ],
+   "up": [
+    -0.261098,
+    0.343095,
+    0.902282
+   ],
+   "fovy_deg": 34.0,
+   "width": 720,
+   "height": 480
+  },
+  "side": {
+   "position_m": [
+    0.697844,
+    0.02,
+    0.108217
+   ],
+   "forward": [
+    -0.987688,
+    0.0,
+    -0.156434
+   ],
+   "right": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "up": [
+    -0.156434,
+    0.0,
+    0.987688
+   ],
+   "fovy_deg": 45.0,
+   "width": 720,
+   "height": 480
+  }
+ }
+}

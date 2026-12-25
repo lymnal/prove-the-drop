@@ -1,0 +1,7 @@
+{
+ "environment_id": "PUT-THE-NEW-ENVIRONMENT-ID-HERE",
+ "arm": "SO-101 item id",
+ "block": "block item id",
+ "desk": "desk camera item id",
+ "side": "side camera item id"
+}

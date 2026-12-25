@@ -1,0 +1,296 @@
+[
+  {
+    "case": "original_1_1_",
+    "fault": "stale_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_1_1_",
+    "fault": "mismatched_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_1_1_",
+    "fault": "occluded_desk",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "original_1_1_",
+    "fault": "desk_shift",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "original_1_1_",
+    "fault": "stale_desk",
+    "decision": "review",
+    "reason": "invalid desk evidence",
+    "action": null
+  },
+  {
+    "case": "original_1_1_",
+    "fault": "missing_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_1_1_",
+    "fault": "lost_side",
+    "decision": "miss",
+    "reason": "outside target footprint",
+    "action": null
+  },
+  {
+    "case": "original_3_1_",
+    "fault": "stale_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_3_1_",
+    "fault": "mismatched_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_3_1_",
+    "fault": "occluded_desk",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "original_3_1_",
+    "fault": "desk_shift",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "original_3_1_",
+    "fault": "stale_desk",
+    "decision": "review",
+    "reason": "invalid desk evidence",
+    "action": null
+  },
+  {
+    "case": "original_3_1_",
+    "fault": "missing_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_3_1_",
+    "fault": "lost_side",
+    "decision": "review",
+    "reason": "no usable side evidence",
+    "action": null
+  },
+  {
+    "case": "original_8_1_",
+    "fault": "stale_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_8_1_",
+    "fault": "mismatched_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_8_1_",
+    "fault": "occluded_desk",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "original_8_1_",
+    "fault": "desk_shift",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "original_8_1_",
+    "fault": "stale_desk",
+    "decision": "review",
+    "reason": "invalid desk evidence",
+    "action": null
+  },
+  {
+    "case": "original_8_1_",
+    "fault": "missing_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_8_1_",
+    "fault": "lost_side",
+    "decision": "miss",
+    "reason": "outside target footprint",
+    "action": null
+  },
+  {
+    "case": "original_14_1_",
+    "fault": "stale_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_14_1_",
+    "fault": "mismatched_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_14_1_",
+    "fault": "occluded_desk",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "original_14_1_",
+    "fault": "desk_shift",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "original_14_1_",
+    "fault": "stale_desk",
+    "decision": "review",
+    "reason": "invalid desk evidence",
+    "action": null
+  },
+  {
+    "case": "original_14_1_",
+    "fault": "missing_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "original_14_1_",
+    "fault": "lost_side",
+    "decision": "review",
+    "reason": "no usable side evidence",
+    "action": null
+  },
+  {
+    "case": "height_1_1_",
+    "fault": "stale_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "height_1_1_",
+    "fault": "mismatched_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "height_1_1_",
+    "fault": "occluded_desk",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "height_1_1_",
+    "fault": "desk_shift",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "height_1_1_",
+    "fault": "stale_desk",
+    "decision": "review",
+    "reason": "invalid desk evidence",
+    "action": null
+  },
+  {
+    "case": "height_1_1_",
+    "fault": "missing_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "height_1_1_",
+    "fault": "lost_side",
+    "decision": "review",
+    "reason": "no usable side evidence",
+    "action": null
+  },
+  {
+    "case": "height_2_1_",
+    "fault": "stale_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "height_2_1_",
+    "fault": "mismatched_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "height_2_1_",
+    "fault": "occluded_desk",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "height_2_1_",
+    "fault": "desk_shift",
+    "decision": "review",
+    "reason": "block obscured or ambiguous",
+    "action": null
+  },
+  {
+    "case": "height_2_1_",
+    "fault": "stale_desk",
+    "decision": "review",
+    "reason": "invalid desk evidence",
+    "action": null
+  },
+  {
+    "case": "height_2_1_",
+    "fault": "missing_encoder",
+    "decision": "review",
+    "reason": "missing or invalid encoder evidence",
+    "action": null
+  },
+  {
+    "case": "height_2_1_",
+    "fault": "lost_side",
+    "decision": "review",
+    "reason": "no usable side evidence",
+    "action": null
+  }
+]

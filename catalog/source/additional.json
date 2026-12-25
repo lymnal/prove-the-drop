@@ -1,0 +1,42 @@
+{
+  "holdout": {
+    "existing": {
+      "false_done": 64,
+      "approved_attached": 192,
+      "verified": 192,
+      "placed": 192,
+      "harmed": 0,
+      "reviews": 0,
+      "mean": 0.0
+    },
+    "wait": {
+      "false_done": 64,
+      "approved_attached": 192,
+      "verified": 192,
+      "placed": 192,
+      "harmed": 0,
+      "reviews": 0,
+      "mean": 0.75
+    },
+    "blind": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "verified": 176,
+      "placed": 176,
+      "harmed": 48,
+      "reviews": 0,
+      "mean": 3.9
+    }
+  },
+  "fresh": {
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "verified": 296,
+      "placed": 296,
+      "harmed": 0,
+      "reviews": 104,
+      "mean": 1.9343
+    }
+  }
+}

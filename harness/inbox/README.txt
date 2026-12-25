@@ -1,0 +1,1 @@
+Optional trusted inputs only. Use scene.zip for a local Cyberwave MuJoCo export or CybModSO101.urdf for the pinned public catalog file. Never put credentials here. The default comparison needs neither file.

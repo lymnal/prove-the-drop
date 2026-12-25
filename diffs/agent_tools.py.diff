@@ -1,0 +1,11 @@
+--- ../ProofOfDoneHarness/agent_tools.py	2026-12-21 21:45:32
++++ harness/agent_tools.py	2026-12-21 22:34:28
+@@ -49,7 +49,7 @@
+             value=json.dumps(fn(**args),allow_nan=False,separators=(',',':'))
+             error=False
+         except ValueError as e:
+-            value=str(e) if fn!=scene else 'No valid local scene. Run python3 pod.py inspect for diagnostics.'
++            value=(str(e) if fn!=scene else 'No valid local scene. Saved catalog results were not substituted. Run python3 pod.py inspect for diagnostics.')
+             error=True
+         except Exception:
+             value='Local evidence unavailable. Check files with the local CLI.'

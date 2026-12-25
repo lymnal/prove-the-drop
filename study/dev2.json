@@ -1,0 +1,3 @@
+{"reacq30":{}, "cand":{"probe_mm":52,"probe_s":0.8,"probe_settle":0.4,"alive_check":true},
+ "cand_tug":{"probe_mm":52,"probe_s":0.8,"probe_settle":0.4,"alive_check":true,"tug":true,"tug_mm":52,"tug_s":0.28,"tug_settle":0.52},
+ "tall_only":{"probe_mm":52,"probe_s":0.8,"probe_settle":0.4,"reacquire":false,"ambiguous_gap_px":0}}

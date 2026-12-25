@@ -1,0 +1,96 @@
+--- ../ProofOfDoneHarness/pod.py	2026-12-21 21:45:32
++++ harness/pod.py	2026-12-21 22:34:28
+@@ -1,5 +1,5 @@
+ """Proof of Done. Local evidence tools for humans and stdio MCP clients."""
+-import argparse, hashlib, json, os, re, stat, subprocess, sys, tempfile, zipfile
++import argparse, hashlib, json, math, os, re, stat, subprocess, sys, tempfile, zipfile
+ from functools import lru_cache
+ from pathlib import Path, PurePosixPath
+ from xml.etree import ElementTree as ET
+@@ -19,21 +19,63 @@
+     with path.open('rb') as f:
+         return hashlib.file_digest(f,'sha256').hexdigest()
+ 
++def finite(x,where):
++    if isinstance(x,float) and not math.isfinite(x): raise ValueError(f'Nonfinite number at {where}')
++    if isinstance(x,dict):
++        for k,v in x.items(): finite(v,f'{where}.{k}')
++    elif isinstance(x,list):
++        for i,v in enumerate(x): finite(v,f'{where}[{i}]')
++
++def check_row(row,expected_id):
++    """Reject a record that is corrupt, mislabelled, out of order or in the wrong units. Never repair it."""
++    if not isinstance(row,dict) or not {'case','first','arms','injected'}<=set(row): raise ValueError(f'Trial {expected_id}: incomplete record')
++    ident=row['case'].get('id')
++    if type(ident) is not int or ident!=expected_id: raise ValueError(f'Trial ID mismatch: expected {expected_id}, found {ident!r}')
++    at=f'trial {ident}'
++    finite(row,at)
++    if set(row['arms'])!=set(ARMS): raise ValueError(f'{at}: unpaired case')
++    def reading(o,name):
++        if not isinstance(o,dict) or not {'time','z','top','angle','decision'}<=set(o): raise ValueError(f'{at} {name}: missing measurement')
++        for k in ('time','z','angle'):
++            if type(o[k]) not in (int,float): raise ValueError(f'{at} {name}: {k} is not a number')
++        if not -.175<=o['angle']<=1.746: raise ValueError(f'{at} {name}: jaw angle outside joint range, expected radians')
++        if not 0<=o['z']<=.5: raise ValueError(f'{at} {name}: tool height out of reach, expected metres')
++        if o['top'] is not None and not 0<=o['top']<480: raise ValueError(f'{at} {name}: edge row outside the image')
++        if o['decision']=='done' and o['top'] is None: raise ValueError(f'{at} {name}: approval without a side frame')
++    reading(row['first'],'first')
++    for name,a in row['arms'].items():
++        obs=a['observations']
++        for k,o in enumerate(obs): reading(o,f'{name} observation {k+1}')
++        times=[row['first']['time'],*(o['time'] for o in obs)]
++        if any(t1<=t0 for t0,t1 in zip(times,times[1:])): raise ValueError(f'{at} {name}: measurements out of order')
++        if not 0<=a['seconds']<=5.0001 or times[-1]-times[0]>a['seconds']+1e-3: raise ValueError(f'{at} {name}: elapsed time does not match the observations')
++        if name in ('stop_high','return') and a['verdict']=='done' and len(obs)!=2: raise ValueError(f'{at} {name}: approval needs a frame before and after the lift')
++        good=a['physics']['success'] and not a['bond']
++        if (a['verified']!=(a['verdict']=='done' and good) or
++            a['wrong']!=(a['verdict']=='done' and not good) or
++            a['supported']!=(a['physics']['min_floor_N']>.001)): raise ValueError(f'{at} {name}: inconsistent result')
++    return row
++
++def parse(raw,expected=None):
++    if expected and hashlib.sha256(raw).hexdigest()!=expected: raise ValueError('Benchmark changed. Restore the original ledger.')
++    try: rows=[json.loads(x) for x in raw.splitlines()]
++    except ValueError as exc: raise ValueError(f'Ledger is not valid JSON lines: {exc}') from None
++    if len(rows)!=240: raise ValueError(f'Incomplete ledger: {len(rows)} of 240 trials')
++    return [check_row(r,i) for i,r in enumerate(rows,1)]
++
+ @lru_cache(maxsize=1)
+ def records():
+-    raw = (ENGINE/'catalog_run/ledger.jsonl').read_bytes()
+-    if hashlib.sha256(raw).hexdigest()!=DIGEST: raise ValueError('Benchmark changed. Restore the original ledger.')
+-    rows = [json.loads(x) for x in raw.splitlines()]
+-    if [r['case']['id'] for r in rows]!=list(range(1,241)): raise ValueError('Incomplete ledger')
+-    for row in rows:
+-        if set(row['arms'])!=set(ARMS): raise ValueError('Unpaired case')
+-        for a in row['arms'].values():
+-            good = a['physics']['success'] and not a['bond']
+-            if (a['verified']!=(a['verdict']=='done' and good) or
+-                a['wrong']!=(a['verdict']=='done' and not good) or
+-                a['supported']!=(a['physics']['min_floor_N']>.001)): raise ValueError('Inconsistent result')
+-    return rows
++    return parse((ENGINE/'catalog_run/ledger.jsonl').read_bytes(),DIGEST)
+ 
++def fresh(result,ids):
++    """Accept only the trials that were asked for, in order. A mismatch stops here, saved results are never substituted."""
++    if not isinstance(result,list) or len(result)!=len(ids): raise ValueError(f'Fresh run returned {len(result) if isinstance(result,list) else "no"} trials, expected {len(ids)}. No fallback used.')
++    saved=json.loads((ENGINE/'catalog_run/plan.json').read_text())['cases']
++    for row,i in zip(result,ids):
++        check_row(row,i)
++        if row['case']!=saved[i-1]: raise ValueError(f'Fresh trial {i} used different settings from the plan. No fallback used.')
++    return result
++
+ def compare(group='all'):
+     if group not in GROUPS: raise ValueError('Choose all, park, jaw or adhesion')
+     rows = [r for r in records() if group=='all' or r['case']['condition']==group]
+@@ -146,7 +188,9 @@
+         proc=subprocess.run([sys.executable,'worker.py',source,sha,*map(str,ids)],cwd=dest,
+             env=env,timeout=240,capture_output=True,text=True)
+         if proc.returncode:raise ValueError('Simulation stopped, no fallback. '+proc.stderr.strip().split('\n')[-1][:260])
+-        result=json.loads(proc.stdout)
++        try: result=json.loads(proc.stdout)
++        except ValueError: raise ValueError('Fresh run returned unreadable output. No fallback used.') from None
++        fresh(result,ids)
+     trials=[compact(r) for r in result]
+     differences={}
+     for row in trials:

@@ -1,0 +1,5 @@
+{"t":1798166613.408414,"text":"connected in simulation mode, items match target.json"}
+{"t":1798166616.440068,"text":"simulation started"}
+{"t":1798166633.973516,"text":"gripped","jaw":0.09731663211876175}
+{"t":1798166651.096517,"text":"reading","decision":"done","reason":"footprint and resting height agree","top":229.0,"valid":true}
+{"t":1798166657.777204,"text":"reading","decision":"done","reason":"footprint and resting height agree","top":229.0,"valid":true}

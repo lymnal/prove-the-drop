@@ -1,0 +1,402 @@
+{
+  "all": {
+    "n": 256,
+    "initial_pass": 192,
+    "lift": {
+      "false_done": 16,
+      "approved_attached": 32,
+      "harmed": 48,
+      "placed": 176,
+      "reopen": 128,
+      "broken": 32,
+      "verified": 176,
+      "reviews": 0,
+      "over5mm": 144,
+      "mean": 1.825
+    },
+    "local": {
+      "false_done": 8,
+      "approved_attached": 16,
+      "harmed": 40,
+      "placed": 184,
+      "reopen": 256,
+      "broken": 16,
+      "verified": 184,
+      "reviews": 0,
+      "over5mm": 72,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 224,
+      "reopen": 256,
+      "broken": 16,
+      "verified": 176,
+      "reviews": 80,
+      "over5mm": 88,
+      "mean": 2.475
+    }
+  },
+  "adhesion": {
+    "n": 192,
+    "initial_pass": 128,
+    "lift": {
+      "false_done": 16,
+      "approved_attached": 32,
+      "harmed": 48,
+      "placed": 112,
+      "reopen": 128,
+      "broken": 32,
+      "verified": 112,
+      "reviews": 0,
+      "over5mm": 144,
+      "mean": 2.1833
+    },
+    "local": {
+      "false_done": 8,
+      "approved_attached": 16,
+      "harmed": 40,
+      "placed": 120,
+      "reopen": 192,
+      "broken": 16,
+      "verified": 120,
+      "reviews": 0,
+      "over5mm": 72,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 160,
+      "reopen": 192,
+      "broken": 16,
+      "verified": 112,
+      "reviews": 80,
+      "over5mm": 88,
+      "mean": 2.6
+    }
+  },
+  "jaw": {
+    "n": 32,
+    "initial_pass": 32,
+    "lift": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 0,
+      "broken": 0,
+      "verified": 32,
+      "reviews": 0,
+      "over5mm": 0,
+      "mean": 0.75
+    },
+    "local": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 32,
+      "reviews": 0,
+      "over5mm": 0,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 32,
+      "reviews": 0,
+      "over5mm": 0,
+      "mean": 2.1
+    }
+  },
+  "park": {
+    "n": 32,
+    "initial_pass": 32,
+    "lift": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 0,
+      "broken": 0,
+      "verified": 32,
+      "reviews": 0,
+      "over5mm": 0,
+      "mean": 0.75
+    },
+    "local": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 32,
+      "reviews": 0,
+      "over5mm": 0,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 32,
+      "reviews": 0,
+      "over5mm": 0,
+      "mean": 2.1
+    }
+  },
+  "0.01": {
+    "n": 32,
+    "initial_pass": 0,
+    "lift": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 0,
+      "over5mm": 32,
+      "mean": 2.9
+    },
+    "local": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 0,
+      "over5mm": 16,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 16,
+      "over5mm": 16,
+      "mean": 2.7
+    }
+  },
+  "0.03": {
+    "n": 32,
+    "initial_pass": 0,
+    "lift": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 0,
+      "over5mm": 32,
+      "mean": 2.9
+    },
+    "local": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 0,
+      "over5mm": 16,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 16,
+      "over5mm": 16,
+      "mean": 2.7
+    }
+  },
+  "0.06": {
+    "n": 32,
+    "initial_pass": 32,
+    "lift": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 16,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 0,
+      "over5mm": 32,
+      "mean": 2.9
+    },
+    "local": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 16,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 0,
+      "over5mm": 16,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 16,
+      "over5mm": 16,
+      "mean": 2.7
+    }
+  },
+  "0.1": {
+    "n": 32,
+    "initial_pass": 32,
+    "lift": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 16,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 0,
+      "over5mm": 32,
+      "mean": 2.9
+    },
+    "local": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 16,
+      "placed": 16,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 0,
+      "over5mm": 16,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 32,
+      "broken": 0,
+      "verified": 16,
+      "reviews": 16,
+      "over5mm": 16,
+      "mean": 2.7
+    }
+  },
+  "0.16": {
+    "n": 32,
+    "initial_pass": 32,
+    "lift": {
+      "false_done": 16,
+      "approved_attached": 16,
+      "harmed": 16,
+      "placed": 16,
+      "reopen": 0,
+      "broken": 16,
+      "verified": 16,
+      "reviews": 0,
+      "over5mm": 16,
+      "mean": 0.75
+    },
+    "local": {
+      "false_done": 8,
+      "approved_attached": 8,
+      "harmed": 8,
+      "placed": 24,
+      "reopen": 32,
+      "broken": 8,
+      "verified": 24,
+      "reviews": 0,
+      "over5mm": 8,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 32,
+      "broken": 8,
+      "verified": 24,
+      "reviews": 8,
+      "over5mm": 16,
+      "mean": 2.4
+    }
+  },
+  "0.22": {
+    "n": 32,
+    "initial_pass": 32,
+    "lift": {
+      "false_done": 0,
+      "approved_attached": 16,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 0,
+      "broken": 16,
+      "verified": 32,
+      "reviews": 0,
+      "over5mm": 0,
+      "mean": 0.75
+    },
+    "local": {
+      "false_done": 0,
+      "approved_attached": 8,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 32,
+      "broken": 8,
+      "verified": 32,
+      "reviews": 0,
+      "over5mm": 0,
+      "mean": 1.65
+    },
+    "separate": {
+      "false_done": 0,
+      "approved_attached": 0,
+      "harmed": 0,
+      "placed": 32,
+      "reopen": 32,
+      "broken": 8,
+      "verified": 24,
+      "reviews": 8,
+      "over5mm": 8,
+      "mean": 2.4
+    }
+  }
+}

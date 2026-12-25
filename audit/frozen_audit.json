@@ -1,0 +1,240 @@
+{
+ "table": {
+  "static": {
+   "verified": 48,
+   "false": 185,
+   "supported": 144,
+   "review": 7,
+   "miss": 0,
+   "mean_s": 0.0
+  },
+  "blind": {
+   "verified": 164,
+   "false": 0,
+   "supported": 164,
+   "review": 0,
+   "miss": 76,
+   "mean_s": 3.9
+  },
+  "stop_high": {
+   "verified": 156,
+   "false": 0,
+   "supported": 156,
+   "review": 84,
+   "miss": 0,
+   "mean_s": 2.0388
+  },
+  "return": {
+   "verified": 156,
+   "false": 0,
+   "supported": 188,
+   "review": 84,
+   "miss": 0,
+   "mean_s": 2.4238
+  }
+ },
+ "groups": {
+  "park/clears": 48,
+  "jaw/clears": 24,
+  "jaw/persistent": 24,
+  "adhesion/clears": 72,
+  "adhesion/persistent": 72
+ },
+ "support_restored": {
+  "n": 32,
+  "still_bonded": 32,
+  "ids": [
+   114,
+   116,
+   118,
+   120,
+   122,
+   124,
+   126,
+   128,
+   162,
+   164,
+   166,
+   168,
+   170,
+   172,
+   174,
+   176,
+   178,
+   180,
+   182,
+   184,
+   186,
+   188,
+   190,
+   192,
+   210,
+   212,
+   214,
+   216,
+   218,
+   220,
+   222,
+   224
+  ]
+ },
+ "blind_only_verified": [
+  53,
+  79,
+  81,
+  91,
+  218,
+  220,
+  222,
+  224
+ ],
+ "return_only_verified": [],
+ "time_saved": [
+  1.4762,
+  0.379
+ ],
+ "return_paths": [
+  {
+   "first": "done",
+   "reason": "footprint and resting height agree",
+   "n_probe_obs": 2,
+   "verdict": "done",
+   "seconds": 2.1,
+   "n": 156
+  },
+  {
+   "first": "done",
+   "reason": "footprint and resting height agree",
+   "n_probe_obs": 2,
+   "verdict": "review",
+   "seconds": 3.3,
+   "n": 77
+  },
+  {
+   "first": "review",
+   "reason": "uncertain height",
+   "n_probe_obs": 0,
+   "verdict": "review",
+   "seconds": 0.0,
+   "n": 7
+  }
+ ],
+ "lift_mm_range": [
+  29.984,
+  30.343
+ ],
+ "rise_px": {
+  "0.0": 156,
+  "19.0": 3,
+  "20.0": 1,
+  "28.0": 1,
+  "29.0": 11,
+  "31.0": 2,
+  "32.0": 12,
+  "32.19999999999999": 1,
+  "32.599999999999994": 1,
+  "33.0": 37,
+  "33.900000000000006": 1,
+  "34.0": 3,
+  "7.0": 4
+ },
+ "rise_px_by_truth": {
+  "False": {
+   "0.0": 156,
+   "32.0": 2,
+   "32.599999999999994": 1,
+   "33.0": 14,
+   "33.900000000000006": 1,
+   "34.0": 3
+  },
+  "True": {
+   "7.0": 4,
+   "19.0": 3,
+   "20.0": 1,
+   "28.0": 1,
+   "29.0": 11,
+   "31.0": 2,
+   "32.0": 10,
+   "32.19999999999999": 1,
+   "33.0": 23
+  }
+ },
+ "first_top_unc": [
+  [
+   53,
+   227.0,
+   "uncertain height",
+   false,
+   "jaw"
+  ],
+  [
+   62,
+   227.0,
+   "uncertain height",
+   true,
+   "jaw"
+  ],
+  [
+   66,
+   227.0,
+   "uncertain height",
+   true,
+   "jaw"
+  ],
+  [
+   74,
+   227.0,
+   "uncertain height",
+   true,
+   "jaw"
+  ],
+  [
+   79,
+   227.0,
+   "uncertain height",
+   false,
+   "jaw"
+  ],
+  [
+   81,
+   227.0,
+   "uncertain height",
+   false,
+   "jaw"
+  ],
+  [
+   91,
+   227.0,
+   "uncertain height",
+   false,
+   "jaw"
+  ]
+ ],
+ "case_notes_mismatches": [],
+ "noise_tied_to_tau": [
+  [
+   false,
+   0.01
+  ],
+  [
+   false,
+   0.06
+  ],
+  [
+   false,
+   0.16
+  ],
+  [
+   true,
+   0.03
+  ],
+  [
+   true,
+   0.1
+  ],
+  [
+   true,
+   0.22
+  ]
+ ]
+}

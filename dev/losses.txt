@@ -1,0 +1,72 @@
+53 as recorded              top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+53 noise off                top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+53 noise on                 top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+53 release height 26.0 mm   top 228.0 footprint and rest blind: VER s=0.0 | lift_return: VER s=0.0 | candidate: VER s=0.0
+53 release height 26.4 mm   top 228.0 footprint and rest blind: VER s=0.0 | lift_return: VER s=0.0 | candidate: VER s=0.0
+53 release height 26.8 mm   top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+53 release height 27.2 mm   top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+79 as recorded              top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+79 noise off                top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+79 noise on                 top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+79 release height 26.0 mm   top 228.0 footprint and rest blind: VER s=0.0 | lift_return: VER s=0.0 | candidate: VER s=0.0
+79 release height 26.4 mm   top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+79 release height 26.8 mm   top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+79 release height 27.2 mm   top 226.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+81 as recorded              top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+81 noise off                top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+81 noise on                 top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+81 release height 26.0 mm   top 228.0 footprint and rest blind: VER s=0.0 | lift_return: VER s=0.0 | candidate: VER s=0.0
+81 release height 26.4 mm   top 228.0 footprint and rest blind: VER s=0.0 | lift_return: VER s=0.0 | candidate: VER s=0.0
+81 release height 26.8 mm   top 228.0 footprint and rest blind: VER s=0.0 | lift_return: VER s=0.0 | candidate: VER s=0.0
+81 release height 27.2 mm   top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+91 as recorded              top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+91 noise off                top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+91 noise on                 top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+91 release height 26.0 mm   top 228.0 footprint and rest blind: VER s=0.0 | lift_return: VER s=0.0 | candidate: VER s=0.0
+91 release height 26.4 mm   top 228.0 footprint and rest blind: VER s=0.0 | lift_return: VER s=0.0 | candidate: VER s=0.0
+91 release height 26.8 mm   top 228.0 footprint and rest blind: VER s=0.0 | lift_return: VER s=0.0 | candidate: VER s=0.0
+91 release height 27.2 mm   top 227.0 uncertain height   blind: VER s=0.0 | lift_return: review s=0.0 | candidate: VER s=0.0
+218 as recorded              top 231.0 footprint and rest blind: VER s=6.006 | lift_return: review/sup s=5.821 | candidate: VER s=6.017
+218 noise off                top 231.0 footprint and rest blind: VER s=6.006 | lift_return: review/sup s=5.821 | candidate: VER s=6.017
+218 tau 0.06                 top 230.0 footprint and rest blind: miss s=2.313 | lift_return: review/sup s=2.212 | candidate: review/sup s=2.412
+218 tau 0.08                 top 231.0 footprint and rest blind: miss s=4.009 | lift_return: review/sup s=3.83 | candidate: review/sup s=4.172
+218 tau 0.12                 top 231.0 footprint and rest blind: VER s=6.011 | lift_return: VER s=6.015 | candidate: VER s=6.036
+218 tau 0.14                 top 231.0 footprint and rest blind: VER s=6.046 | lift_return: VER s=6.079 | candidate: VER s=6.031
+218 break at 4.0 mm          top 231.0 footprint and rest blind: VER s=4.028 | lift_return: VER s=4.031 | candidate: VER s=4.001
+218 break at 5.0 mm          top 231.0 footprint and rest blind: VER s=5.003 | lift_return: VER s=5.021 | candidate: VER s=5.008
+218 break at 7.0 mm          top 231.0 footprint and rest blind: miss s=6.096 | lift_return: review/sup s=5.821 | candidate: review/sup s=6.373
+218 break at 8.0 mm          top 231.0 footprint and rest blind: miss s=6.096 | lift_return: review/sup s=5.821 | candidate: review/sup s=6.373
+218 never breaks             top 231.0 footprint and rest blind: miss s=6.096 | lift_return: review/sup s=5.821 | candidate: review/sup s=6.373
+220 as recorded              top 231.0 footprint and rest blind: VER s=6.006 | lift_return: review/sup s=5.783 | candidate: VER s=6.006
+220 noise off                top 231.0 footprint and rest blind: VER s=6.006 | lift_return: review/sup s=5.783 | candidate: VER s=6.006
+220 tau 0.06                 top 231.0 footprint and rest blind: miss s=2.283 | lift_return: review/sup s=2.192 | candidate: review/sup s=2.376
+220 tau 0.08                 top 231.0 footprint and rest blind: miss s=3.959 | lift_return: review/sup s=3.798 | candidate: review/sup s=4.113
+220 tau 0.12                 top 231.0 footprint and rest blind: VER s=6.015 | lift_return: VER s=6.013 | candidate: VER s=6.041
+220 tau 0.14                 top 231.0 footprint and rest blind: VER s=6.007 | lift_return: VER s=6.007 | candidate: VER s=6.066
+220 break at 4.0 mm          top 231.0 footprint and rest blind: VER s=4.01 | lift_return: VER s=4.001 | candidate: VER s=4.015
+220 break at 5.0 mm          top 231.0 footprint and rest blind: VER s=5.004 | lift_return: VER s=5.003 | candidate: VER s=5.009
+220 break at 7.0 mm          top 231.0 footprint and rest blind: miss s=6.022 | lift_return: review/sup s=5.783 | candidate: review/sup s=6.29
+220 break at 8.0 mm          top 231.0 footprint and rest blind: miss s=6.022 | lift_return: review/sup s=5.783 | candidate: review/sup s=6.29
+220 never breaks             top 231.0 footprint and rest blind: miss s=6.022 | lift_return: review/sup s=5.783 | candidate: review/sup s=6.29
+222 as recorded              top 231.0 footprint and rest blind: VER s=6.01 | lift_return: review/sup s=5.821 | candidate: VER s=6.016
+222 noise off                top 231.0 footprint and rest blind: VER s=6.01 | lift_return: review/sup s=5.821 | candidate: VER s=6.016
+222 tau 0.06                 top 230.0 footprint and rest blind: miss s=2.305 | lift_return: review/sup s=2.212 | candidate: review/sup s=2.412
+222 tau 0.08                 top 231.0 footprint and rest blind: miss s=3.996 | lift_return: review/sup s=3.83 | candidate: review/sup s=4.171
+222 tau 0.12                 top 231.0 footprint and rest blind: VER s=6.005 | lift_return: VER s=6.002 | candidate: VER s=6.024
+222 tau 0.14                 top 231.0 footprint and rest blind: VER s=6.034 | lift_return: VER s=6.049 | candidate: VER s=6.002
+222 break at 4.0 mm          top 231.0 footprint and rest blind: VER s=4.023 | lift_return: VER s=4.018 | candidate: VER s=4.02
+222 break at 5.0 mm          top 231.0 footprint and rest blind: VER s=5.022 | lift_return: VER s=5.017 | candidate: VER s=5.004
+222 break at 7.0 mm          top 231.0 footprint and rest blind: miss s=6.079 | lift_return: review/sup s=5.821 | candidate: review/sup s=6.372
+222 break at 8.0 mm          top 231.0 footprint and rest blind: miss s=6.079 | lift_return: review/sup s=5.821 | candidate: review/sup s=6.372
+222 never breaks             top 231.0 footprint and rest blind: miss s=6.079 | lift_return: review/sup s=5.821 | candidate: review/sup s=6.372
+224 as recorded              top 231.0 footprint and rest blind: VER s=6.008 | lift_return: review/sup s=5.785 | candidate: VER s=6.008
+224 noise off                top 231.0 footprint and rest blind: VER s=6.008 | lift_return: review/sup s=5.785 | candidate: VER s=6.008
+224 tau 0.06                 top 231.0 footprint and rest blind: miss s=2.283 | lift_return: review/sup s=2.193 | candidate: review/sup s=2.377
+224 tau 0.08                 top 231.0 footprint and rest blind: miss s=3.96 | lift_return: review/sup s=3.799 | candidate: review/sup s=4.115
+224 tau 0.12                 top 231.0 footprint and rest blind: VER s=6.038 | lift_return: VER s=6.041 | candidate: VER s=6.021
+224 tau 0.14                 top 231.0 footprint and rest blind: VER s=6.069 | lift_return: VER s=6.076 | candidate: VER s=6.053
+224 break at 4.0 mm          top 231.0 footprint and rest blind: VER s=4.003 | lift_return: VER s=4.032 | candidate: VER s=4.009
+224 break at 5.0 mm          top 231.0 footprint and rest blind: VER s=5.01 | lift_return: VER s=5.012 | candidate: VER s=5.014
+224 break at 7.0 mm          top 231.0 footprint and rest blind: miss s=6.025 | lift_return: review/sup s=5.785 | candidate: review/sup s=6.292
+224 break at 8.0 mm          top 231.0 footprint and rest blind: miss s=6.025 | lift_return: review/sup s=5.785 | candidate: review/sup s=6.292
+224 never breaks             top 231.0 footprint and rest blind: miss s=6.025 | lift_return: review/sup s=5.785 | candidate: review/sup s=6.292

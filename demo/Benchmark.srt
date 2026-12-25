@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:07,000
+Both grippers read open. Both camera checks approve. Which block is free?
+
+2
+00:00:07,000 --> 00:00:10,800
+Lift both hands 30 mm. Keep the camera still.
+
+3
+00:00:10,800 --> 00:00:16,800
+A stays at 231 px. B rises from 231 to 212. It followed the hand.
+
+4
+00:00:16,800 --> 00:00:23,400
+The robot lowers B and asks for review. Resting on the tray is not the same as released.
+
+5
+00:00:23,400 --> 00:00:32,100
+Same block, same start. What if the robot just backs away?
+
+6
+00:00:32,100 --> 00:00:37,100
+The blind retreat carries the block away.
+
+7
+00:00:37,100 --> 00:00:45,800
+Blind retreat is a strong rival. With a weaker bond, it wins.
+
+8
+00:00:45,800 --> 00:00:51,800
+Its longer pull breaks the bond. The 30 mm lift stops 0.2 mm short.
+
+9
+00:00:51,800 --> 00:01:03,100
+Then we broke our own test. A stretchy bond fools the 30 mm lift.
+
+10
+00:01:03,100 --> 00:01:08,700
+A 52 mm lift takes the same time and catches it.
+
+11
+00:01:08,700 --> 00:01:15,700
+1,200 new states, rules frozen first: 819 releases verified, no false approval.
+
+12
+00:01:15,700 --> 00:01:22,700
+Blind retreat with a repeat look verified 824, a tie. The lift left 103 more blocks supported and was 1.56 s faster.
+
+13
+00:01:22,700 --> 00:01:30,700
+Second frozen test, 1,080 states: a simpler one-look version beat ours, 751 to 731. Both lift over the tray.
+
+14
+00:01:30,700 --> 00:01:36,700
+It still has a limit: bonds that stretch past about 50 mm fool it.
+
+15
+00:01:36,700 --> 00:01:40,700
+Everything in this video is local MuJoCo simulation with scripted faults. No hardware.

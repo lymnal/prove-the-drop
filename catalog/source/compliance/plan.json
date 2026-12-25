@@ -1,0 +1,3056 @@
+{
+  "cases": [
+    {
+      "id": 1,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.591059332000547,
+      "gap": 1.2561368656246938,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 734886359,
+      "offset": [
+        0.5338,
+        -2.525,
+        -9.7083
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 2,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.36867968803172,
+      "gap": 1.3819143728768761,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1422864117,
+      "offset": [
+        4.458,
+        -12.5162,
+        -3.5056
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 3,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.746299763620538,
+      "gap": 1.3027721660234672,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 972283272,
+      "offset": [
+        4.9555,
+        -8.6105,
+        -4.0666
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 4,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.34012367089549,
+      "gap": 1.3592713553089335,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 369783083,
+      "offset": [
+        -9.9642,
+        0.6371,
+        -5.058
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 5,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.004112218008075,
+      "gap": 1.1669763116255993,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1811855629,
+      "offset": [
+        -2.771,
+        -7.7942,
+        -8.1732
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 6,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.29157116981985,
+      "gap": 1.6372773363334447,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 2046093127,
+      "offset": [
+        4.9671,
+        -15.198,
+        7.8207
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 7,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.142476550059293,
+      "gap": 1.2474720521213396,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 35123789,
+      "offset": [
+        4.5566,
+        -3.1607,
+        7.8023
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 8,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.550602451387423,
+      "gap": 1.0098365838476873,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1727503036,
+      "offset": [
+        -4.6303,
+        -9.9776,
+        6.9179
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 9,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.04499227327549,
+      "gap": 1.2894847335959403,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 402647531,
+      "offset": [
+        0.1031,
+        -10.6487,
+        -0.2834
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 10,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.271855430409342,
+      "gap": 1.5887012014339554,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 926744548,
+      "offset": [
+        -9.5071,
+        5.2661,
+        4.6335
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 11,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.210199103213434,
+      "gap": 1.2306505995366315,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 98637061,
+      "offset": [
+        -9.4265,
+        11.2901,
+        -7.1491
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 12,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.265006242108974,
+      "gap": 1.1634545641151213,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1515809564,
+      "offset": [
+        -9.8546,
+        12.7904,
+        -5.3703
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 13,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 25.91912038214579,
+      "gap": 1.5366352450970127,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1303886598,
+      "offset": [
+        10.4194,
+        7.789,
+        -4.7798
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 14,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.007396356467783,
+      "gap": 1.2155282888443992,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1164820212,
+      "offset": [
+        8.1747,
+        9.8461,
+        -9.2549
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 15,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.179530564047372,
+      "gap": 1.0064933938320724,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 486716755,
+      "offset": [
+        -7.2993,
+        1.9789,
+        4.2567
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 16,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.04012960790797,
+      "gap": 1.209271450411673,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1897432260,
+      "offset": [
+        0.5354,
+        13.1977,
+        2.3762
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": null
+    },
+    {
+      "id": 17,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.079688358064143,
+      "gap": 1.2355047961333594,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 120332697,
+      "offset": [
+        -1.5049,
+        -4.1767,
+        5.3995
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 18,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.14319335119856,
+      "gap": 1.316382772945959,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 845668756,
+      "offset": [
+        -3.5407,
+        9.1689,
+        -9.549
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 19,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.191071675502158,
+      "gap": 1.4108297993180434,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 429716250,
+      "offset": [
+        -2.7224,
+        9.3534,
+        -0.4673
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 20,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.207724142756092,
+      "gap": 1.2993851994175531,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1181865972,
+      "offset": [
+        8.2515,
+        -2.3569,
+        -1.993
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 21,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.659247977040014,
+      "gap": 1.2944839287745542,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 884826340,
+      "offset": [
+        9.3381,
+        4.2243,
+        1.0582
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 22,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.975155042338734,
+      "gap": 1.180227728751193,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 428300710,
+      "offset": [
+        -6.3624,
+        -2.078,
+        8.0379
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 23,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.44267910999818,
+      "gap": 1.436426800964019,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 486141748,
+      "offset": [
+        -0.8641,
+        2.563,
+        -3.8269
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 24,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.929946704034442,
+      "gap": 1.0441723768039417,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 550845422,
+      "offset": [
+        -7.9025,
+        -7.4079,
+        9.9007
+      ],
+      "noisy": false,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 25,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.271527579508138,
+      "gap": 1.0199427914125714,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1572032164,
+      "offset": [
+        -2.7982,
+        -3.194,
+        4.6507
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 26,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 27.188757522078824,
+      "gap": 1.1973014099584003,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 784913686,
+      "offset": [
+        -10.0326,
+        10.3882,
+        -4.5993
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 27,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.71086529493666,
+      "gap": 1.3629956729861337,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 978727273,
+      "offset": [
+        -0.1918,
+        3.8903,
+        9.1036
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 28,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.47449898029022,
+      "gap": 1.3236635340502723,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 48502632,
+      "offset": [
+        -9.8288,
+        -6.5239,
+        10.9648
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 29,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.06410361446438,
+      "gap": 1.2697986262352554,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 901806242,
+      "offset": [
+        9.4126,
+        14.8882,
+        9.3319
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 30,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.86383187493995,
+      "gap": 1.026122527565543,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 884131877,
+      "offset": [
+        10.2995,
+        -9.5258,
+        -7.8783
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 31,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.955014468761163,
+      "gap": 1.2210655306438418,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1602701710,
+      "offset": [
+        1.8283,
+        -5.4823,
+        -3.9645
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 32,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.23380819201009,
+      "gap": 1.124959060929018,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1796578730,
+      "offset": [
+        10.2471,
+        -7.0785,
+        -9.9626
+      ],
+      "noisy": true,
+      "tau": 0.01,
+      "break_mm": 6.0
+    },
+    {
+      "id": 33,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.788633120894705,
+      "gap": 1.0394524043194335,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1289136824,
+      "offset": [
+        4.3214,
+        9.5873,
+        6.906
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 34,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.39386205001678,
+      "gap": 1.283117760592324,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 114651942,
+      "offset": [
+        -6.8606,
+        -6.7909,
+        2.9573
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 35,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.473956350620895,
+      "gap": 1.4191663657571283,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 235505131,
+      "offset": [
+        7.9544,
+        -12.3959,
+        -7.1475
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 36,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.22744301211366,
+      "gap": 1.2557945757333273,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 373206154,
+      "offset": [
+        -8.843,
+        0.8296,
+        3.8202
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 37,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.91945907566479,
+      "gap": 1.5342052417724428,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 720820300,
+      "offset": [
+        5.0882,
+        -12.6699,
+        -6.3042
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 38,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.38640787655391,
+      "gap": 1.0700448430399203,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 468359870,
+      "offset": [
+        0.7276,
+        -14.9566,
+        -2.665
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 39,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.422666763062313,
+      "gap": 1.0803712040636537,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 941199262,
+      "offset": [
+        5.9755,
+        3.9939,
+        -4.264
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 40,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.262107348223537,
+      "gap": 1.080451776458943,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 812774587,
+      "offset": [
+        -6.4414,
+        -13.7094,
+        6.4511
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 41,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.889505620974454,
+      "gap": 1.0282630047014023,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1183350531,
+      "offset": [
+        -8.1119,
+        -1.0034,
+        0.3686
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 42,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.27126007973214,
+      "gap": 1.3076496663550612,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 731572823,
+      "offset": [
+        5.4814,
+        -3.0469,
+        10.6341
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 43,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.807600937861523,
+      "gap": 1.4570450768874623,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1733548054,
+      "offset": [
+        -1.7303,
+        3.2941,
+        -2.9349
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 44,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.863728981261723,
+      "gap": 1.4324589218024437,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 934467462,
+      "offset": [
+        8.2999,
+        2.67,
+        3.7792
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 45,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.300518790194914,
+      "gap": 1.3048016258555033,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 297080982,
+      "offset": [
+        1.1232,
+        9.2856,
+        3.9313
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 46,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 27.121782416711397,
+      "gap": 1.5286267192969096,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 618411519,
+      "offset": [
+        3.5859,
+        15.0637,
+        -0.1018
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 47,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.770516959159195,
+      "gap": 1.0012925599530458,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 2087514183,
+      "offset": [
+        -8.1972,
+        -11.2669,
+        3.8927
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 48,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 27.05294338329774,
+      "gap": 1.4778950148509622,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1441727078,
+      "offset": [
+        9.7232,
+        10.4552,
+        6.295
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": null
+    },
+    {
+      "id": 49,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.13802635145427,
+      "gap": 1.2619283093419462,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 653691651,
+      "offset": [
+        3.065,
+        -0.9939,
+        4.5433
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 50,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.999040497268098,
+      "gap": 1.3641228900631273,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1932363989,
+      "offset": [
+        4.6783,
+        3.8573,
+        -8.2134
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 51,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 25.914439875480113,
+      "gap": 1.3365243777749862,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 669847774,
+      "offset": [
+        9.7023,
+        -6.8261,
+        -1.6541
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 52,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.096696963548197,
+      "gap": 1.166443334866617,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 465064579,
+      "offset": [
+        -2.8755,
+        10.741,
+        -0.4933
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 53,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.061304015434438,
+      "gap": 1.6033578299518347,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 2048811611,
+      "offset": [
+        3.7541,
+        10.9093,
+        9.5023
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 54,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.869653094231513,
+      "gap": 1.126134068653934,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 833493976,
+      "offset": [
+        -6.0573,
+        12.9063,
+        -1.3385
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 55,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 25.99894624322855,
+      "gap": 1.2170296044870548,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 510074061,
+      "offset": [
+        7.4746,
+        2.4266,
+        2.5503
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 56,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.222539506527745,
+      "gap": 1.4076218195817387,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 769813113,
+      "offset": [
+        -0.0155,
+        2.9116,
+        -0.542
+      ],
+      "noisy": false,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 57,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.246581019887422,
+      "gap": 1.3373391933053467,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1238599667,
+      "offset": [
+        8.6541,
+        -3.4161,
+        -10.8111
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 58,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.144551200074638,
+      "gap": 1.4464151725408072,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1950260870,
+      "offset": [
+        -9.6329,
+        1.2836,
+        9.7502
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 59,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 25.920194224050604,
+      "gap": 1.47287052861113,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1999023212,
+      "offset": [
+        -0.9616,
+        -0.6562,
+        6.9066
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 60,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.08099327731772,
+      "gap": 1.0175972216729057,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1543100583,
+      "offset": [
+        3.3835,
+        11.7071,
+        -6.2885
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 61,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.079716757777103,
+      "gap": 1.2631322986254299,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1541807480,
+      "offset": [
+        1.3508,
+        -9.7759,
+        -2.9861
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 62,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.82576908318963,
+      "gap": 1.0970714264417627,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 2092960693,
+      "offset": [
+        -3.3438,
+        -9.5842,
+        -1.0405
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 63,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.865626083072282,
+      "gap": 1.2325786214589276,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1164414702,
+      "offset": [
+        -10.3218,
+        -8.7703,
+        2.4954
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 64,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 25.989756933419418,
+      "gap": 1.2421689606778992,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1276906442,
+      "offset": [
+        -9.0649,
+        13.7969,
+        9.0584
+      ],
+      "noisy": true,
+      "tau": 0.03,
+      "break_mm": 6.0
+    },
+    {
+      "id": 65,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.822300685237845,
+      "gap": 1.6158798114286343,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 746837883,
+      "offset": [
+        -0.6353,
+        9.1249,
+        1.8099
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 66,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.44184614972448,
+      "gap": 1.5602627341769575,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 793359691,
+      "offset": [
+        -4.381,
+        6.7286,
+        9.5422
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 67,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.95612816503874,
+      "gap": 1.210026072786196,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 2061234511,
+      "offset": [
+        0.2859,
+        0.0282,
+        -1.3891
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 68,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.91038843412894,
+      "gap": 1.1647582299147636,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 174906962,
+      "offset": [
+        6.6903,
+        -7.5452,
+        0.0814
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 69,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.464306441673827,
+      "gap": 1.5933144418517557,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 770519752,
+      "offset": [
+        -4.8115,
+        13.1415,
+        -9.7935
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 70,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.524225488436606,
+      "gap": 1.4387711189543064,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1549058177,
+      "offset": [
+        2.0515,
+        8.0907,
+        -7.4665
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 71,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.159605740467416,
+      "gap": 1.258954894490068,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1724948203,
+      "offset": [
+        -0.4521,
+        4.0539,
+        1.1643
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 72,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 27.11578590662286,
+      "gap": 1.5885541630439668,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 2119119220,
+      "offset": [
+        6.3939,
+        -9.7666,
+        7.7204
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 73,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.27270202441848,
+      "gap": 1.0158550306684924,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 759600300,
+      "offset": [
+        6.7013,
+        -8.0273,
+        2.4016
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 74,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.888267352408747,
+      "gap": 1.51238319196388,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 919624296,
+      "offset": [
+        -7.7321,
+        4.7397,
+        -7.4094
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 75,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.423960230239526,
+      "gap": 1.2891975370249062,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 821382413,
+      "offset": [
+        -6.9422,
+        11.103,
+        10.308
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 76,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.413790968139985,
+      "gap": 1.3016454133555244,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 2121756840,
+      "offset": [
+        8.5842,
+        -2.5966,
+        -5.9223
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 77,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.983136750540186,
+      "gap": 1.5152791611540504,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 522506819,
+      "offset": [
+        -4.9575,
+        -6.8524,
+        8.7851
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 78,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.123128313948584,
+      "gap": 1.358319833517394,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1360083999,
+      "offset": [
+        -4.691,
+        -8.5585,
+        -8.1255
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 79,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.856501281390056,
+      "gap": 1.3789130188208056,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1685638734,
+      "offset": [
+        1.0804,
+        8.5721,
+        5.7019
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 80,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.485814817333484,
+      "gap": 1.3795369591232232,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 709840981,
+      "offset": [
+        6.7655,
+        12.1316,
+        -7.1443
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": null
+    },
+    {
+      "id": 81,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.592220732771043,
+      "gap": 1.5835808025894142,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1290777852,
+      "offset": [
+        -8.9147,
+        -3.146,
+        -1.9943
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 82,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.371814955781055,
+      "gap": 1.1661545365058472,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 580840635,
+      "offset": [
+        -6.6834,
+        0.4649,
+        -6.6138
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 83,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.443723343196705,
+      "gap": 1.421073418814343,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 684804634,
+      "offset": [
+        4.4632,
+        -6.2332,
+        1.4923
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 84,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.43834879274098,
+      "gap": 1.0880769740622593,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1896985043,
+      "offset": [
+        4.4523,
+        -13.7025,
+        2.7979
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 85,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 25.998064430929023,
+      "gap": 1.1244879459770425,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 807828152,
+      "offset": [
+        -4.5527,
+        -3.0863,
+        9.7405
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 86,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.056819707920774,
+      "gap": 1.104476060792587,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 2110479988,
+      "offset": [
+        -3.8748,
+        8.7001,
+        4.6554
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 87,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.141241183503944,
+      "gap": 1.423808557609219,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 2126529906,
+      "offset": [
+        2.9275,
+        9.2985,
+        7.8274
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 88,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.429714162616946,
+      "gap": 1.2422703369017372,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1819102658,
+      "offset": [
+        6.6762,
+        14.0101,
+        9.3718
+      ],
+      "noisy": false,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 89,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.61455148980245,
+      "gap": 1.294493991440915,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1354268895,
+      "offset": [
+        3.9415,
+        5.5812,
+        -7.1721
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 90,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.45410652706715,
+      "gap": 1.0210755353525771,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1568809139,
+      "offset": [
+        2.9014,
+        -8.7508,
+        -10.5754
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 91,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.064514798208858,
+      "gap": 1.2117983556815923,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 2076287807,
+      "offset": [
+        -0.4857,
+        -8.7462,
+        7.5388
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 92,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.784778801389933,
+      "gap": 1.0302842791286622,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 690199880,
+      "offset": [
+        -7.656,
+        -8.7991,
+        -10.3902
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 93,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.534892594024548,
+      "gap": 1.4573253507123316,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1668479085,
+      "offset": [
+        -6.9318,
+        -11.2913,
+        9.5023
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 94,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 25.98188642095875,
+      "gap": 1.3967993036963398,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1502095600,
+      "offset": [
+        3.776,
+        13.424,
+        9.4197
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 95,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.487752730312284,
+      "gap": 1.5931359470349176,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 4775349,
+      "offset": [
+        2.6543,
+        8.2801,
+        -10.3721
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 96,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.95342085527327,
+      "gap": 1.3081119012942528,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 328339198,
+      "offset": [
+        -0.5,
+        -4.7918,
+        -0.2774
+      ],
+      "noisy": true,
+      "tau": 0.06,
+      "break_mm": 6.0
+    },
+    {
+      "id": 97,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.75426249290234,
+      "gap": 1.2033852755226428,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 2083011780,
+      "offset": [
+        3.6803,
+        -12.3092,
+        -6.4322
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 98,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.499116332502552,
+      "gap": 1.2085534006847674,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 315003764,
+      "offset": [
+        -1.6098,
+        5.0646,
+        3.9468
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 99,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.005899263991868,
+      "gap": 1.3598511213259206,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1797714114,
+      "offset": [
+        8.3118,
+        9.8072,
+        -3.0149
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 100,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.068990830341367,
+      "gap": 1.5075425573029453,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1706818594,
+      "offset": [
+        0.3648,
+        6.8197,
+        -2.2707
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 101,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.93346447101044,
+      "gap": 1.4320902456432976,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 570153753,
+      "offset": [
+        4.4516,
+        -11.71,
+        0.5971
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 102,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.202639916908957,
+      "gap": 1.2019770240616776,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1344126207,
+      "offset": [
+        -0.2926,
+        13.8664,
+        1.8051
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 103,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.166003936624286,
+      "gap": 1.185000772418794,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1601927765,
+      "offset": [
+        -10.8607,
+        -1.0304,
+        6.6694
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 104,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 27.18778589087032,
+      "gap": 1.4954107193521553,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1707016102,
+      "offset": [
+        4.7389,
+        9.8025,
+        -6.0613
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 105,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.34831178612324,
+      "gap": 1.1469551979735824,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1952795104,
+      "offset": [
+        10.0994,
+        -8.6511,
+        8.5963
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 106,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.42797582931193,
+      "gap": 1.4761255000899443,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 993160392,
+      "offset": [
+        -2.8544,
+        2.8694,
+        9.7134
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 107,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.816846543314885,
+      "gap": 1.3599281610349283,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1626038052,
+      "offset": [
+        4.4273,
+        -6.4047,
+        6.4096
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 108,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.60999080791185,
+      "gap": 1.1579120247473322,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 29226873,
+      "offset": [
+        2.9153,
+        -4.0386,
+        -6.8196
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 109,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.13308074109415,
+      "gap": 1.3293157146843864,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1993720335,
+      "offset": [
+        7.6291,
+        -10.7279,
+        -10.1655
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 110,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.548181801899982,
+      "gap": 1.561537132078841,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1146471411,
+      "offset": [
+        -8.259,
+        4.8238,
+        -8.9721
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 111,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.17644820074957,
+      "gap": 1.0575691000146943,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1723055146,
+      "offset": [
+        6.4337,
+        8.3339,
+        -2.6241
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 112,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.688068884754266,
+      "gap": 1.5199493642531552,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 80582003,
+      "offset": [
+        1.6841,
+        -10.7283,
+        9.8335
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": null
+    },
+    {
+      "id": 113,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.10990446580996,
+      "gap": 1.6001263275269277,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 2009857669,
+      "offset": [
+        7.389,
+        -6.2326,
+        -0.4496
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 114,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.53897192393177,
+      "gap": 1.4006486796824733,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1572253814,
+      "offset": [
+        0.9124,
+        0.6523,
+        -5.5478
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 115,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.986806659877487,
+      "gap": 1.0521935345353381,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 657372841,
+      "offset": [
+        -7.4549,
+        9.6748,
+        -4.3138
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 116,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.413805560719776,
+      "gap": 1.3319760984016946,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 57258648,
+      "offset": [
+        2.0686,
+        7.2855,
+        0.6248
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 117,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.776500909863934,
+      "gap": 1.057441772607694,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 568737190,
+      "offset": [
+        10.2492,
+        8.589,
+        -3.7887
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 118,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.63055040205067,
+      "gap": 1.3971465620352972,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1683884237,
+      "offset": [
+        5.4538,
+        -5.7442,
+        3.5192
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 119,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.173337005516945,
+      "gap": 1.0419381052679622,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 105457632,
+      "offset": [
+        4.8679,
+        7.7769,
+        4.8171
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 120,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.99585592752531,
+      "gap": 1.3371970504252657,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1157632367,
+      "offset": [
+        3.6573,
+        2.9928,
+        -8.0793
+      ],
+      "noisy": false,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 121,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.98988313278898,
+      "gap": 1.6275097171617552,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 302492829,
+      "offset": [
+        2.0607,
+        14.196,
+        9.4209
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 122,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 27.048260912153086,
+      "gap": 1.5730426109311701,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1027313537,
+      "offset": [
+        10.0672,
+        -12.4124,
+        3.2109
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 123,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.014719141027797,
+      "gap": 1.5818722331737791,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1074219928,
+      "offset": [
+        6.7954,
+        -2.3898,
+        -6.1922
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 124,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.859859614516704,
+      "gap": 1.2945895078447205,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1642265895,
+      "offset": [
+        1.977,
+        -13.0253,
+        3.1384
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 125,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.087678220126815,
+      "gap": 1.6257766504899145,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1931254270,
+      "offset": [
+        -9.3402,
+        -2.9211,
+        -1.4503
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 126,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.727808283944736,
+      "gap": 1.2069555725608687,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 155032318,
+      "offset": [
+        -7.9625,
+        -3.686,
+        -3.3896
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 127,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.98039529646138,
+      "gap": 1.6288780009439778,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 325389836,
+      "offset": [
+        2.108,
+        -2.4252,
+        5.322
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 128,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.126123730311004,
+      "gap": 1.4440614590386431,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 641775783,
+      "offset": [
+        5.0265,
+        8.6028,
+        -8.0939
+      ],
+      "noisy": true,
+      "tau": 0.1,
+      "break_mm": 6.0
+    },
+    {
+      "id": 129,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.060342669387264,
+      "gap": 1.1666826511575232,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 771654560,
+      "offset": [
+        0.1125,
+        -14.4873,
+        10.6049
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 130,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.227116685042887,
+      "gap": 1.4208444722104816,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 108603862,
+      "offset": [
+        -5.7289,
+        9.7055,
+        6.4331
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 131,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.849894995401993,
+      "gap": 1.1715129507900233,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 506332442,
+      "offset": [
+        4.257,
+        15.202,
+        -0.728
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 132,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.163023795293658,
+      "gap": 1.5870829597083644,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1046258781,
+      "offset": [
+        -4.9747,
+        -12.2687,
+        -3.5717
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 133,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.032196052916,
+      "gap": 1.1431576579742293,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1063295780,
+      "offset": [
+        0.018,
+        10.2389,
+        -10.1035
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 134,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.29695776612487,
+      "gap": 1.2530736988370872,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1979055251,
+      "offset": [
+        -8.1847,
+        2.2401,
+        0.2769
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 135,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.087633542200447,
+      "gap": 1.1169978957171685,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 21846243,
+      "offset": [
+        7.312,
+        -1.0277,
+        6.9689
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 136,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 27.15220397593041,
+      "gap": 1.4098307925489977,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 323955968,
+      "offset": [
+        8.9063,
+        15.8691,
+        5.5087
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 137,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.996187802256504,
+      "gap": 1.633646114097941,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 895977055,
+      "offset": [
+        -4.9672,
+        10.633,
+        1.4221
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 138,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.874927001864332,
+      "gap": 1.1105128480257742,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 19152486,
+      "offset": [
+        10.9759,
+        -14.0316,
+        6.1106
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 139,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.36581020740214,
+      "gap": 1.0733841491560356,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 1577059025,
+      "offset": [
+        -6.9885,
+        1.8197,
+        6.4246
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 140,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 27.014690795178577,
+      "gap": 1.2751297890159294,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 89042301,
+      "offset": [
+        2.4261,
+        5.6669,
+        7.7793
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 141,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.117278518731535,
+      "gap": 1.3256037799896436,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 354443530,
+      "offset": [
+        10.8767,
+        12.1616,
+        -7.0436
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 142,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.02197113216641,
+      "gap": 1.3975227595054365,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1901780284,
+      "offset": [
+        3.3308,
+        -5.9966,
+        -6.9194
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 143,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.12591630093806,
+      "gap": 1.4471873503046704,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 946085260,
+      "offset": [
+        6.2026,
+        13.4042,
+        -8.4766
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 144,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.72985780802002,
+      "gap": 1.425158251894909,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1129047964,
+      "offset": [
+        -7.3696,
+        -15.9373,
+        -1.6932
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": null
+    },
+    {
+      "id": 145,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.281041805775207,
+      "gap": 1.2778324847056954,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1195083054,
+      "offset": [
+        5.5796,
+        -4.3138,
+        6.515
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 146,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.853993164095908,
+      "gap": 1.210843615742357,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1825468291,
+      "offset": [
+        -0.1206,
+        13.3745,
+        -3.6914
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 147,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.10124666665118,
+      "gap": 1.3594037619245698,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 796798483,
+      "offset": [
+        1.7418,
+        -14.8147,
+        -6.1394
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 148,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.72730291295402,
+      "gap": 1.5060093642354888,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 991608135,
+      "offset": [
+        -9.0792,
+        5.6177,
+        -2.2812
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 149,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.30672574474144,
+      "gap": 1.4796162450375727,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 654168085,
+      "offset": [
+        6.1171,
+        -1.6872,
+        -0.4869
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 150,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 27.146823232171517,
+      "gap": 1.164836634278515,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 1871893495,
+      "offset": [
+        -8.7171,
+        14.273,
+        -0.2934
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 151,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 25.991014549481466,
+      "gap": 1.268117302261197,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 652932770,
+      "offset": [
+        -10.4237,
+        13.6763,
+        -0.6215
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 152,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.170745532040414,
+      "gap": 1.4040007644569306,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 250248242,
+      "offset": [
+        8.01,
+        -9.2839,
+        2.3873
+      ],
+      "noisy": false,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 153,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.676982636748757,
+      "gap": 1.4496596344614916,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 453798884,
+      "offset": [
+        -6.0289,
+        4.4864,
+        5.6929
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 154,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.074201728528685,
+      "gap": 1.5011659574914986,
+      "target": "red_tray",
+      "color": "orange",
+      "seed": 1156672595,
+      "offset": [
+        -3.1344,
+        4.051,
+        6.1304
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 155,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 25.977912350071346,
+      "gap": 1.0181030880670874,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 528449986,
+      "offset": [
+        9.2805,
+        -13.3766,
+        8.6623
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 156,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.015195198797038,
+      "gap": 1.040765846550556,
+      "target": "green_tray",
+      "color": "orange",
+      "seed": 773780011,
+      "offset": [
+        1.1006,
+        -15.5368,
+        4.5324
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 157,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 26.914024175741883,
+      "gap": 1.618656271842214,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 356167710,
+      "offset": [
+        0.1832,
+        -6.8844,
+        4.2636
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 158,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.370460564699954,
+      "gap": 1.3992467888985656,
+      "target": "red_tray",
+      "color": "blue",
+      "seed": 488088832,
+      "offset": [
+        1.3652,
+        -5.7866,
+        2.326
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 159,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": false,
+      "z": 27.056057420074772,
+      "gap": 1.435081281273423,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 1632896844,
+      "offset": [
+        -5.6353,
+        -14.2404,
+        -2.9278
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": 6.0
+    },
+    {
+      "id": 160,
+      "kind": "parked_low",
+      "condition": "adhesion",
+      "persistent": true,
+      "z": 26.24914955102644,
+      "gap": 1.6404966128852052,
+      "target": "green_tray",
+      "color": "blue",
+      "seed": 177472301,
+      "offset": [
+        0.2137,
+        6.8527,
+        -5.6295
+      ],
+      "noisy": true,
+      "tau": 0.16,
+      "break_mm": 6.0
+    }
+  ],
+  "files": {
+    "lift_policy.py": "34aab8fdfa3f0bee76e0ded0ad0bae99b2bd09364fc168a12b8babd08798324c",
+    "fixture.py": "c9089cd26be47d168ee497088f18ceacb2bb926dc654d3387846f6043faec714",
+    "lift_bench.py": "140d11548345cf1deb1589fe884a48b583eefad9f23f0641847398593df38964",
+    "release_check.py": "bebd87d2cd6cd7660e54b2ef699cd1956a3f31eb99824d755eb0d7aac215d6ad",
+    "recovery.py": "090de78b5ab2df9d91750c2d5df7ea13347730f28b7e7918c60980d4efd9963a",
+    "score_release.py": "0f4b1e4424e59f83843cd99c36408546bc2cdacbbc42c3601013448ea8eb73e6",
+    "frozen.json": "f887808d804a2a52f321a7e0519e4656bea9e8630f4280c082643f1794046143",
+    "PROTOCOL.md": "3c9e4bff94f7d17a091dd59fd0bcac12547684dea1247bd84879dfd7fea6eb9a"
+  },
+  "driver": "1b2919b5f07cb1348cba489c7683a3e4c63817f58f38118187571d60cb0e5475",
+  "plan": "Exploratory synthetic compliance sweep on a fresh seed. Same thresholds. Vary weld time constant and optional 6 mm translation error release. Compare both methods on every initial approval. Inspect false approvals, active bonds at approval, harm and peak block excursions above 5 mm."
+}

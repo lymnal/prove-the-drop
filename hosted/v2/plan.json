@@ -1,0 +1,74 @@
+{
+ "version": 2,
+ "spent_s": 91.9,
+ "earlier": [
+  {
+   "plan": "v1/plan.json",
+   "plan_sha256": "579c24edaac40a6a6d818747176c8aae287e636902bfdd7ecb59cf0beea48479",
+   "run": "evidence/trial",
+   "files_sha256": "745529cfeb9932b2f9359bbaaeb135687d0aa30f16d6d590ce8aa130fe615cd9",
+   "outcome": "failed: the block slipped out of the jaw. Joint commands were sent as positions, so the simulator placed the joints instead of driving them"
+  }
+ ],
+ "episodes": [
+  {
+   "id": 1,
+   "condition": "release",
+   "expect": "done"
+  },
+  {
+   "id": 2,
+   "condition": "held",
+   "expect": "review"
+  },
+  {
+   "id": 3,
+   "condition": "held",
+   "expect": "review"
+  },
+  {
+   "id": 4,
+   "condition": "release",
+   "expect": "done"
+  },
+  {
+   "id": 5,
+   "condition": "held",
+   "expect": "review"
+  },
+  {
+   "id": 6,
+   "condition": "release",
+   "expect": "done"
+  }
+ ],
+ "rules": {
+  "released": "verdict done, block height changes under 3 mm",
+  "held": "verdict review, block rises at least 40 mm",
+  "grip": "block rises at least 20 mm in the small lift",
+  "edge_limit": "4 px x (trial px per mm / study px per mm), set once by calibrate.py",
+  "count": "every started run is listed. One repeat, only after an error"
+ },
+ "limits": {
+  "trial_s": 600.0,
+  "episode_s": 300.0,
+  "total_s": 2400.0,
+  "sdk": "0.7.6"
+ },
+ "files": {
+  "runner.py": "9e7cd1fd3e891d5305302843a9f9198a359803523db3e9e16adbaba6382a50af",
+  "verify.py": "700eeb6366f19d4aa1f69e6e9e10d79fd33702d1e0f5896ff33f563e9e0a3288",
+  "check.py": "9f7d05d38a33bc7c4027e4220af3e4fa64dd19a083da04773780b59a8df02cd5",
+  "link.py": "1c00cdccc829540a1323d9c7c6e38b8a70c12178aa8b9bd5981de6e2cc6cce1d",
+  "kin.py": "76525076293cd80c94664a541ef207eb9cd15434e62c25ebbd78c56ecf17b9ed",
+  "calibrate.py": "e759162a6c0ffeb1265532238630e979bf20df34dba77328cb4d001b51dd00cb",
+  "scene.json": "830f70b4437955f131d117f678b879b778e77de131bbac6b0dac6bc8e494af7f",
+  "motion.json": "98c7b69d0eb71b901341e91e464682f2cb64d8621fa03c06a62aaed7e1422b72",
+  "scene/block.urdf": "050f465f840ce2475da9aa6a6a120f9c95f8a86a803a5b9f3e8f47f206a4ed87",
+  "scene/tray.urdf": "fbb3486ef365216c3731b828fd96ad6eb4cfd4c80d32cde2762456a46d1699b5",
+  "../study/evidence.py": "87841257efdb869d972f7c3db7b1bc69b2ce6073ccc1632a1c9b8858d11057e7",
+  "../study/policies.py": "9af877c731c9d802b20ab37348a7b7540c87353c931e3a512929be34ba9793fb",
+  "../study/candidate.json": "9c232ba8684fac6d9fc62dd6de2faf8ad91cdef887ac5fd598dbfe64c3fc9fc3",
+  "../catalog/source/model/CybModSO101.urdf": "50866d8593e2211e5c8965d8673df22a474b20ae86882fdc235f1d0688d5d2be"
+ }
+}

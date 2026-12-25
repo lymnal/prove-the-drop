@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.so
+CybModSO101.urdf
+holdout_rerun/
+holdout2_rerun/
+catalog/source/rerun/
+demo/screenshots/
+logs/
+inbox/scene.zip
+*.env
+hosted/target.json
+hosted/setup/
+.venv-cyberwave/

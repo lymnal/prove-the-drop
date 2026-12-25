@@ -1,0 +1,8 @@
+{"t":1798166552.0416691,"text":"connected in simulation mode, items match target.json"}
+{"t":1798166554.923599,"text":"simulation started"}
+{"t":1798166572.569678,"text":"gripped","jaw":0.10511920770076989}
+{"t":1798166577.412548,"text":"SCRIPTED FAULT: open command withheld, false \"jaw open\" reading supplied"}
+{"t":1798166581.5802839,"text":"SCRIPTED FAULT: open command withheld, false \"jaw open\" reading supplied"}
+{"t":1798166585.653245,"text":"reading","decision":"done","reason":"footprint and resting height agree","top":229.2,"valid":true}
+{"t":1798166592.2132852,"text":"reading","decision":"miss","reason":"outside target footprint","top":null,"valid":false}
+{"t":1798166596.907084,"text":"reading","decision":"miss","reason":"outside target footprint","top":null,"valid":false}

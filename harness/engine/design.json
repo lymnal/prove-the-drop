@@ -1,0 +1,1562 @@
+[
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 901822394,
+    "offset": [
+      -2.9287,
+      -2.6004,
+      2.6221
+    ],
+    "id": 1,
+    "interrupt": true
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 849909628,
+    "offset": [
+      0.0073,
+      -5.8774,
+      -1.6657
+    ],
+    "id": 2,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 148470440,
+    "offset": [
+      -4.158,
+      5.3973,
+      -3.9946
+    ],
+    "id": 3,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 893455999,
+    "offset": [
+      7.7221,
+      -10.087,
+      -1.5548
+    ],
+    "id": 4,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 925561580,
+    "offset": [
+      7.2469,
+      -8.6441,
+      3.3737
+    ],
+    "id": 5,
+    "interrupt": true
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 192170717,
+    "offset": [
+      -2.5459,
+      9.2784,
+      -4.9282
+    ],
+    "id": 6,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 380074109,
+    "offset": [
+      6.2328,
+      13.4044,
+      5.9835
+    ],
+    "id": 7,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 809675293,
+    "offset": [
+      0.5879,
+      -6.7384,
+      -0.2103
+    ],
+    "id": 8,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 182256553,
+    "offset": [
+      5.2874,
+      15.9042,
+      8.6172
+    ],
+    "id": 9,
+    "interrupt": true
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 925861095,
+    "offset": [
+      5.0312,
+      -13.2374,
+      -8.8139
+    ],
+    "id": 10,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 276064229,
+    "offset": [
+      2.3206,
+      1.0425,
+      1.2529
+    ],
+    "id": 11,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 99990863,
+    "offset": [
+      -0.7074,
+      8.7631,
+      7.7516
+    ],
+    "id": 12,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 967375320,
+    "offset": [
+      -8.3385,
+      -7.1528,
+      3.4654
+    ],
+    "id": 13,
+    "interrupt": true
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 437917528,
+    "offset": [
+      -7.2892,
+      8.1744,
+      9.6843
+    ],
+    "id": 14,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 954348316,
+    "offset": [
+      6.4907,
+      5.3115,
+      9.8093
+    ],
+    "id": 15,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 289019125,
+    "offset": [
+      6.9747,
+      -3.8059,
+      7.1049
+    ],
+    "id": 16,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 412264993,
+    "offset": [
+      2.3663,
+      4.1802,
+      -2.4108
+    ],
+    "id": 17,
+    "interrupt": true
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 486427968,
+    "offset": [
+      4.884,
+      5.6049,
+      8.5476
+    ],
+    "id": 18,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 104650828,
+    "offset": [
+      -4.2185,
+      -3.8672,
+      -7.7079
+    ],
+    "id": 19,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 981631396,
+    "offset": [
+      -9.714,
+      1.1998,
+      -5.0491
+    ],
+    "id": 20,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 345375877,
+    "offset": [
+      5.0665,
+      1.1998,
+      6.0134
+    ],
+    "id": 21,
+    "interrupt": true
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 354650019,
+    "offset": [
+      9.0623,
+      7.0242,
+      1.3343
+    ],
+    "id": 22,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 421284979,
+    "offset": [
+      0.6778,
+      -5.5029,
+      -9.8892
+    ],
+    "id": 23,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 331802099,
+    "offset": [
+      -5.1284,
+      13.3322,
+      2.5645
+    ],
+    "id": 24,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 155006462,
+    "offset": [
+      -1.9333,
+      2.8442,
+      -7.2864
+    ],
+    "id": 25,
+    "interrupt": true
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 254993376,
+    "offset": [
+      -1.7923,
+      -4.8543,
+      3.8003
+    ],
+    "id": 26,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 78320834,
+    "offset": [
+      1.8822,
+      -9.0297,
+      -0.0655
+    ],
+    "id": 27,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 504086819,
+    "offset": [
+      -6.0054,
+      9.1409,
+      4.2885
+    ],
+    "id": 28,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 970616686,
+    "offset": [
+      2.2368,
+      7.3463,
+      6.5443
+    ],
+    "id": 29,
+    "interrupt": true
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 156186357,
+    "offset": [
+      5.313,
+      11.4633,
+      10.3548
+    ],
+    "id": 30,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 464042359,
+    "offset": [
+      -9.9701,
+      14.2408,
+      0.883
+    ],
+    "id": 31,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 875506469,
+    "offset": [
+      -5.643,
+      13.1769,
+      10.2834
+    ],
+    "id": 32,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 883312424,
+    "offset": [
+      -2.9239,
+      -11.196,
+      -9.75
+    ],
+    "id": 33,
+    "interrupt": true
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 495313003,
+    "offset": [
+      -2.1502,
+      11.1886,
+      -8.2434
+    ],
+    "id": 34,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 205447892,
+    "offset": [
+      -9.0102,
+      13.6772,
+      -8.0546
+    ],
+    "id": 35,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 716278453,
+    "offset": [
+      6.1639,
+      -12.1243,
+      5.1406
+    ],
+    "id": 36,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 197560950,
+    "offset": [
+      4.9834,
+      -0.9569,
+      9.5659
+    ],
+    "id": 37,
+    "interrupt": true
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 405127423,
+    "offset": [
+      1.5354,
+      13.8952,
+      -10.6528
+    ],
+    "id": 38,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 804602980,
+    "offset": [
+      6.4483,
+      -3.6447,
+      3.276
+    ],
+    "id": 39,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 295281684,
+    "offset": [
+      -5.4721,
+      3.1185,
+      -3.7441
+    ],
+    "id": 40,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 955763922,
+    "offset": [
+      5.331,
+      2.1165,
+      -7.5136
+    ],
+    "id": 41,
+    "interrupt": true
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 890565830,
+    "offset": [
+      -2.9274,
+      -3.5964,
+      6.7457
+    ],
+    "id": 42,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 921376687,
+    "offset": [
+      -9.3524,
+      2.1131,
+      10.2794
+    ],
+    "id": 43,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 668841716,
+    "offset": [
+      -4.5008,
+      -5.9767,
+      4.3684
+    ],
+    "id": 44,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 984185828,
+    "offset": [
+      -2.8893,
+      -10.1086,
+      1.8397
+    ],
+    "id": 45,
+    "interrupt": true
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 466778927,
+    "offset": [
+      3.5587,
+      -3.0917,
+      10.0798
+    ],
+    "id": 46,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 117889056,
+    "offset": [
+      8.9563,
+      -2.2856,
+      -6.9959
+    ],
+    "id": 47,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 125949306,
+    "offset": [
+      -4.4989,
+      0.5342,
+      7.8149
+    ],
+    "id": 48,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 452294323,
+    "offset": [
+      -2.8025,
+      -8.7095,
+      -5.1752
+    ],
+    "id": 49,
+    "interrupt": true
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 934001048,
+    "offset": [
+      4.1048,
+      7.0041,
+      -3.841
+    ],
+    "id": 50,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 450385016,
+    "offset": [
+      -8.3132,
+      8.116,
+      0.2397
+    ],
+    "id": 51,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 979403014,
+    "offset": [
+      -10.1191,
+      4.0188,
+      8.2562
+    ],
+    "id": 52,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 434190389,
+    "offset": [
+      -1.7896,
+      10.8439,
+      8.8647
+    ],
+    "id": 53,
+    "interrupt": true
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 940828862,
+    "offset": [
+      2.165,
+      2.4875,
+      -2.1366
+    ],
+    "id": 54,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 656916103,
+    "offset": [
+      1.0289,
+      6.244,
+      -9.7553
+    ],
+    "id": 55,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 830633310,
+    "offset": [
+      10.5826,
+      -2.9558,
+      4.0043
+    ],
+    "id": 56,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 747779332,
+    "offset": [
+      -0.8868,
+      3.6344,
+      -9.9979
+    ],
+    "id": 57,
+    "interrupt": true
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 526836847,
+    "offset": [
+      -6.9844,
+      -3.8038,
+      3.7985
+    ],
+    "id": 58,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 671528750,
+    "offset": [
+      -8.6992,
+      -15.5401,
+      -6.6423
+    ],
+    "id": 59,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 223042488,
+    "offset": [
+      7.2595,
+      -15.2616,
+      10.4759
+    ],
+    "id": 60,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 379151098,
+    "offset": [
+      0.9857,
+      -12.2084,
+      -6.1012
+    ],
+    "id": 61,
+    "interrupt": true
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 489788583,
+    "offset": [
+      4.4485,
+      15.6752,
+      -6.11
+    ],
+    "id": 62,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 566584071,
+    "offset": [
+      9.5623,
+      -7.0338,
+      -10.3605
+    ],
+    "id": 63,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 876019860,
+    "offset": [
+      -6.0938,
+      11.1157,
+      0.565
+    ],
+    "id": 64,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 62556557,
+    "offset": [
+      -7.3452,
+      -8.5781,
+      7.6951
+    ],
+    "id": 65,
+    "interrupt": true
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 112791669,
+    "offset": [
+      -2.0736,
+      13.5134,
+      10.6652
+    ],
+    "id": 66,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 180513897,
+    "offset": [
+      -4.5166,
+      -5.3128,
+      -5.7688
+    ],
+    "id": 67,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 312881538,
+    "offset": [
+      7.713,
+      3.9227,
+      7.0829
+    ],
+    "id": 68,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 427517589,
+    "offset": [
+      2.3575,
+      -2.2748,
+      -0.5534
+    ],
+    "id": 69,
+    "interrupt": true
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 132016798,
+    "offset": [
+      3.9245,
+      -15.5228,
+      -6.031
+    ],
+    "id": 70,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 49796466,
+    "offset": [
+      -7.2781,
+      -5.1151,
+      -6.7026
+    ],
+    "id": 71,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 715944902,
+    "offset": [
+      7.5939,
+      3.2676,
+      8.6012
+    ],
+    "id": 72,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 121192940,
+    "offset": [
+      -10.3236,
+      8.9174,
+      -7.4768
+    ],
+    "id": 73,
+    "interrupt": true
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 752743664,
+    "offset": [
+      -0.3155,
+      9.6663,
+      2.5303
+    ],
+    "id": 74,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 379889414,
+    "offset": [
+      4.7265,
+      -11.1246,
+      -7.6725
+    ],
+    "id": 75,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 487445685,
+    "offset": [
+      2.416,
+      11.6555,
+      -3.5134
+    ],
+    "id": 76,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 870512066,
+    "offset": [
+      1.1426,
+      12.354,
+      -3.4066
+    ],
+    "id": 77,
+    "interrupt": true
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 372886776,
+    "offset": [
+      -3.1203,
+      -3.0374,
+      1.4924
+    ],
+    "id": 78,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 731085779,
+    "offset": [
+      6.0718,
+      4.2039,
+      5.4517
+    ],
+    "id": 79,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 200184158,
+    "offset": [
+      -6.3329,
+      -11.8682,
+      2.3941
+    ],
+    "id": 80,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 148587844,
+    "offset": [
+      -8.3955,
+      8.4335,
+      -7.1442
+    ],
+    "id": 81,
+    "interrupt": true
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 514428350,
+    "offset": [
+      5.9212,
+      13.5991,
+      -3.0205
+    ],
+    "id": 82,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 866066644,
+    "offset": [
+      -5.7754,
+      -5.1856,
+      -3.7509
+    ],
+    "id": 83,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 832753053,
+    "offset": [
+      -4.3986,
+      5.3771,
+      2.3666
+    ],
+    "id": 84,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 76380582,
+    "offset": [
+      -5.6512,
+      -10.0065,
+      3.5951
+    ],
+    "id": 85,
+    "interrupt": true
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 83994078,
+    "offset": [
+      6.3711,
+      8.0769,
+      -1.6614
+    ],
+    "id": 86,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 260603469,
+    "offset": [
+      7.2,
+      2.6433,
+      3.6531
+    ],
+    "id": 87,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 802581911,
+    "offset": [
+      4.6133,
+      4.6075,
+      -9.4818
+    ],
+    "id": 88,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 298941298,
+    "offset": [
+      1.4021,
+      15.3316,
+      -5.5671
+    ],
+    "id": 89,
+    "interrupt": true
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 840764109,
+    "offset": [
+      -10.9873,
+      -8.1575,
+      1.74
+    ],
+    "id": 90,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 763360432,
+    "offset": [
+      0.2708,
+      8.2052,
+      10.5466
+    ],
+    "id": 91,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 798918905,
+    "offset": [
+      -5.5107,
+      1.9277,
+      -6.1515
+    ],
+    "id": 92,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 457371231,
+    "offset": [
+      2.6569,
+      8.8888,
+      3.5586
+    ],
+    "id": 93,
+    "interrupt": true
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 506753862,
+    "offset": [
+      -2.9484,
+      -6.8894,
+      -10.0436
+    ],
+    "id": 94,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 538553767,
+    "offset": [
+      7.6069,
+      -14.7422,
+      1.4583
+    ],
+    "id": 95,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 315242208,
+    "offset": [
+      0.7095,
+      -11.0842,
+      7.9904
+    ],
+    "id": 96,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 656418449,
+    "offset": [
+      0.6021,
+      -6.3635,
+      -0.8664
+    ],
+    "id": 97,
+    "interrupt": true
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 935398568,
+    "offset": [
+      -1.964,
+      10.4794,
+      2.3781
+    ],
+    "id": 98,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 901430027,
+    "offset": [
+      8.9177,
+      10.6641,
+      3.1745
+    ],
+    "id": 99,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 949887852,
+    "offset": [
+      9.8328,
+      -5.2168,
+      -6.5118
+    ],
+    "id": 100,
+    "interrupt": false
+  },
+  {
+    "kind": "none",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 671482107,
+    "offset": [
+      -0.5096,
+      11.1525,
+      -5.9072
+    ],
+    "id": 101,
+    "interrupt": true
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 799261581,
+    "offset": [
+      8.309,
+      -9.922,
+      -4.6147
+    ],
+    "id": 102,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 259709986,
+    "offset": [
+      9.9501,
+      -9.4364,
+      -0.2949
+    ],
+    "id": 103,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 471884931,
+    "offset": [
+      -4.9546,
+      1.4638,
+      1.6218
+    ],
+    "id": 104,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 196266995,
+    "offset": [
+      -1.9464,
+      15.1705,
+      -7.3444
+    ],
+    "id": 105,
+    "interrupt": true
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 330757376,
+    "offset": [
+      10.8938,
+      5.5059,
+      -5.0975
+    ],
+    "id": 106,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "red_tray",
+    "color": "orange",
+    "seed": 665681597,
+    "offset": [
+      -4.9623,
+      3.2299,
+      -0.0909
+    ],
+    "id": 107,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 798849556,
+    "offset": [
+      -3.7645,
+      14.1693,
+      -10.1998
+    ],
+    "id": 108,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 215670158,
+    "offset": [
+      -10.2125,
+      15.0169,
+      -9.2034
+    ],
+    "id": 109,
+    "interrupt": true
+  },
+  {
+    "kind": "none",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 734983392,
+    "offset": [
+      6.814,
+      11.2647,
+      -1.8889
+    ],
+    "id": 110,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 150947196,
+    "offset": [
+      6.3435,
+      14.5707,
+      -5.2364
+    ],
+    "id": 111,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 655807863,
+    "offset": [
+      4.5974,
+      -3.7838,
+      -0.2616
+    ],
+    "id": 112,
+    "interrupt": false
+  },
+  {
+    "kind": "weak_grip",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 212867609,
+    "offset": [
+      -3.2264,
+      6.6157,
+      -5.176
+    ],
+    "id": 113,
+    "interrupt": true
+  },
+  {
+    "kind": "weak_grip",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 973517701,
+    "offset": [
+      7.4096,
+      -12.2786,
+      8.0548
+    ],
+    "id": 114,
+    "interrupt": false
+  },
+  {
+    "kind": "wrong_tray",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 186557844,
+    "offset": [
+      -8.6636,
+      -8.7674,
+      7.4577
+    ],
+    "id": 115,
+    "interrupt": false
+  },
+  {
+    "kind": "held_low",
+    "target": "green_tray",
+    "color": "orange",
+    "seed": 55512680,
+    "offset": [
+      10.8256,
+      -1.7407,
+      2.9083
+    ],
+    "id": 116,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 951295292,
+    "offset": [
+      4.6741,
+      -1.5925,
+      -1.781
+    ],
+    "id": 117,
+    "interrupt": true
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 122924999,
+    "offset": [
+      2.5001,
+      -9.7254,
+      -2.7984
+    ],
+    "id": 118,
+    "interrupt": false
+  },
+  {
+    "kind": "offcentre",
+    "target": "red_tray",
+    "color": "blue",
+    "seed": 63780027,
+    "offset": [
+      -8.5617,
+      15.0941,
+      -7.8591
+    ],
+    "id": 119,
+    "interrupt": false
+  },
+  {
+    "kind": "parked_low",
+    "target": "green_tray",
+    "color": "blue",
+    "seed": 632032456,
+    "offset": [
+      8.2866,
+      3.641,
+      -4.5883
+    ],
+    "id": 120,
+    "interrupt": false
+  }
+]

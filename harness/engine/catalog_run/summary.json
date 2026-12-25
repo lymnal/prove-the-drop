@@ -1,0 +1,186 @@
+{
+  "all": {
+    "static": {
+      "n": 240,
+      "approved": 233,
+      "verified": 48,
+      "wrong": 185,
+      "reviews": 7,
+      "bonded": 144,
+      "supported": 144,
+      "physics_pass": 144,
+      "mean_s": 0.0
+    },
+    "blind": {
+      "n": 240,
+      "approved": 164,
+      "verified": 164,
+      "wrong": 0,
+      "reviews": 0,
+      "bonded": 52,
+      "supported": 164,
+      "physics_pass": 164,
+      "mean_s": 3.9
+    },
+    "stop_high": {
+      "n": 240,
+      "approved": 156,
+      "verified": 156,
+      "wrong": 0,
+      "reviews": 84,
+      "bonded": 56,
+      "supported": 156,
+      "physics_pass": 156,
+      "mean_s": 2.0388
+    },
+    "return": {
+      "n": 240,
+      "approved": 156,
+      "verified": 156,
+      "wrong": 0,
+      "reviews": 84,
+      "bonded": 56,
+      "supported": 188,
+      "physics_pass": 188,
+      "mean_s": 2.4238
+    }
+  },
+  "park": {
+    "static": {
+      "n": 48,
+      "approved": 48,
+      "verified": 48,
+      "wrong": 0,
+      "reviews": 0,
+      "bonded": 0,
+      "supported": 48,
+      "physics_pass": 48,
+      "mean_s": 0.0
+    },
+    "blind": {
+      "n": 48,
+      "approved": 48,
+      "verified": 48,
+      "wrong": 0,
+      "reviews": 0,
+      "bonded": 0,
+      "supported": 48,
+      "physics_pass": 48,
+      "mean_s": 3.9
+    },
+    "stop_high": {
+      "n": 48,
+      "approved": 48,
+      "verified": 48,
+      "wrong": 0,
+      "reviews": 0,
+      "bonded": 0,
+      "supported": 48,
+      "physics_pass": 48,
+      "mean_s": 2.1
+    },
+    "return": {
+      "n": 48,
+      "approved": 48,
+      "verified": 48,
+      "wrong": 0,
+      "reviews": 0,
+      "bonded": 0,
+      "supported": 48,
+      "physics_pass": 48,
+      "mean_s": 2.1
+    }
+  },
+  "jaw": {
+    "static": {
+      "n": 48,
+      "approved": 41,
+      "verified": 0,
+      "wrong": 41,
+      "reviews": 7,
+      "bonded": 0,
+      "supported": 0,
+      "physics_pass": 0,
+      "mean_s": 0.0
+    },
+    "blind": {
+      "n": 48,
+      "approved": 24,
+      "verified": 24,
+      "wrong": 0,
+      "reviews": 0,
+      "bonded": 0,
+      "supported": 24,
+      "physics_pass": 24,
+      "mean_s": 3.9
+    },
+    "stop_high": {
+      "n": 48,
+      "approved": 20,
+      "verified": 20,
+      "wrong": 0,
+      "reviews": 28,
+      "bonded": 0,
+      "supported": 20,
+      "physics_pass": 20,
+      "mean_s": 1.7938
+    },
+    "return": {
+      "n": 48,
+      "approved": 20,
+      "verified": 20,
+      "wrong": 0,
+      "reviews": 28,
+      "bonded": 0,
+      "supported": 20,
+      "physics_pass": 20,
+      "mean_s": 2.3188
+    }
+  },
+  "adhesion": {
+    "static": {
+      "n": 144,
+      "approved": 144,
+      "verified": 0,
+      "wrong": 144,
+      "reviews": 0,
+      "bonded": 144,
+      "supported": 96,
+      "physics_pass": 96,
+      "mean_s": 0.0
+    },
+    "blind": {
+      "n": 144,
+      "approved": 92,
+      "verified": 92,
+      "wrong": 0,
+      "reviews": 0,
+      "bonded": 52,
+      "supported": 92,
+      "physics_pass": 92,
+      "mean_s": 3.9
+    },
+    "stop_high": {
+      "n": 144,
+      "approved": 88,
+      "verified": 88,
+      "wrong": 0,
+      "reviews": 56,
+      "bonded": 56,
+      "supported": 88,
+      "physics_pass": 88,
+      "mean_s": 2.1
+    },
+    "return": {
+      "n": 144,
+      "approved": 88,
+      "verified": 88,
+      "wrong": 0,
+      "reviews": 56,
+      "bonded": 56,
+      "supported": 120,
+      "physics_pass": 120,
+      "mean_s": 2.5667
+    }
+  }
+}
