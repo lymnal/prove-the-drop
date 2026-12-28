@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prove the Drop · Cyberwave SO-101</title>
+<style>
+:root{--ink:#152622;--deep:#122721;--leaf:#17634e;--lime:#c7fa63;--paper:#f6f6f0;--dim:#50635d;--line:#d6ddd4;--hot:#8a3a04;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,header,footer{width:min(1080px,93%);margin:auto}
+button,a,select{font:inherit;color:inherit;touch-action:manipulation}button,select,summary{cursor:pointer}button,select{border:1px solid #c4cfc4;border-radius:8px;background:white;padding:9px 15px;font-weight:650;font-size:14px}
+button:hover,select:hover{border-color:var(--leaf);background:#e9f1e3}button:disabled{opacity:.48;cursor:default}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #3876ef;outline-offset:3px}a{text-underline-offset:4px}
+header,.row,.brand,nav,.pick,.paneltop,.bottom,.rowline,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:17px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:780;font-size:21px;letter-spacing:-.8px;gap:9px}.brand svg{width:34px;height:34px;display:block}
+nav{font-size:14px;font-weight:600;gap:24px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.mono,.eyebrow,.label,dt,.pairnum,.sectionnum{font:600 12px/1.4 var(--mono);letter-spacing:.065em;text-transform:uppercase}
+.eyebrow,.sectionnum{color:var(--leaf)}.intro{padding:25px 0 18px}.eyebrow:before{content:'';display:inline-block;width:8px;height:8px;border-radius:100%;background:var(--leaf);margin-right:9px}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.055em;font-weight:720;line-height:1.07;text-wrap:balance}
+h1{font-size:clamp(36px,4.25vw,60px);margin:9px 0}h2{font-size:clamp(28px,3.4vw,43px);margin:9px 0 13px}p{color:var(--dim);max-width:74ch}.intro p{font-size:17px}
+.pairnum{white-space:nowrap;font-weight:500;padding:8px 0}
+#viewer{border-radius:17px;overflow:hidden;color:white;background:var(--deep);box-shadow:0 5px 18px #16292112}
+.paneltop{padding:12px 17px;flex-wrap:wrap}.paneltop .mono{color:#d5e3dd;font-size:11px}
+.switches{display:flex;gap:3px;border-radius:7px}.switches button{background:none;color:#d1ddd9;border:0;font-size:13px;padding:6px 11px}.switches button[aria-pressed=true]{color:var(--ink);background:#f3f6ef}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#52645c}
+.panel{background:#20342e;min-width:0}.photo{position:relative;overflow:hidden;aspect-ratio:1.9;background:#202020}
+.photo img{position:absolute;width:160%;top:50%;left:0;transform:translateY(-39%);display:block}
+.photo img.desk{width:100%;left:0;transform:translateY(-50%)}.photo img.endDesk{width:100%}
+.tag,.badge{position:absolute;top:13px;left:14px;font:650 13px var(--mono);padding:6px 10px;background:#f4f6ef;color:var(--ink);border-radius:5px}
+.badge{top:auto;bottom:8px;left:10px;font-size:10px;background:#0a1814d9;color:#fff;letter-spacing:.04em}
+.baseline{position:absolute;left:30%;width:40%;top:77.4%;border-bottom:1px dashed #d5edb4aa}
+.bottom{padding:13px 18px;flex-wrap:wrap;gap:7px}.verdict{font-size:17px;font-weight:700;letter-spacing:-.02em}.bottom small{font:13px var(--mono);color:#dae6dd}
+.good{color:var(--lime)}.warn{color:#ffbb74}.answer{display:flex;flex-direction:column;gap:3px;min-width:0}
+.answer strong{font-size:17px;line-height:1.18}.answer span{font-size:14px;color:var(--dim)}.pick{gap:8px;flex-wrap:wrap;justify-content:flex-start}
+#actions{margin:14px 0 9px;gap:12px}.primary{background:var(--lime);border-color:#a4d648;color:#112519}.primary:hover{background:#b8ec55}
+#actions button{min-height:44px;white-space:nowrap}.stage[hidden],[hidden]{display:none!important}
+#controls{display:flex;flex-wrap:wrap;gap:7px}.stage[aria-pressed=true],.filters button[aria-pressed=true],.pairbtn[aria-pressed=true]{background:var(--deep);color:white;border-color:var(--deep)}
+.caption{font-size:13px;color:var(--dim)}.jump{margin-top:20px;font-size:14px;font-weight:600;display:flex;gap:18px;flex-wrap:wrap}
+section{margin-top:38px;border-top:1px solid var(--line);padding:32px 0 0;scroll-margin:12px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}.data{margin-top:18px;border:1px solid var(--line);padding:21px;background:#fff;border-radius:14px}
+.stat{font-size:clamp(26px,4vw,48px);font-weight:700;letter-spacing:-.05em;line-height:1.1}.highlight{color:var(--leaf)}
+h3{font-size:19px;letter-spacing:-.025em;line-height:1.2}h3+p{margin-top:7px}.filters{display:flex;flex-wrap:wrap;gap:6px;margin:17px 0}
+table{font-size:14px;font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%;margin:11px 0}
+td,th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right}th{font-size:12px;color:var(--dim);font-weight:600}
+td:first-child,th:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}td a{font-weight:600}
+.audit{background:#172e27;color:white;padding:23px;border-radius:14px}.audit p{color:#cddbd5}.audit .mono{color:var(--lime)}.audit select{width:100%;color:#152622;margin:16px 0 7px}
+.audit th,.audit td{border-color:#456458}.audit th{color:#cddbd5}.audit button{color:#142621;margin-top:12px}.audit .caption{color:#c4d1cb}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid3 .data{display:flex;flex-direction:column;gap:8px}
+.bars{display:flex;flex-direction:column;gap:15px;margin:20px 0}.bar{display:grid;grid-template-columns:140px 1fr 65px;align-items:center;gap:12px;font-size:14px}
+.track{background:#edf1ef;border-radius:3px;overflow:hidden;height:19px}.fill{background:var(--leaf);height:100%}.bar:first-child .fill{background:#94aca2}.bar b{text-align:right;font:650 14px var(--mono)}
+details{margin-top:14px;padding:11px 0}summary{font-weight:650}details p{margin-top:9px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:21px 0 30px;margin-top:38px;color:var(--dim);font-size:14px}code{font-family:var(--mono);font-size:.9em;overflow-wrap:anywhere}
+@media(min-width:900px) and (max-height:790px){header{padding:10px 0}.intro{padding:14px 0}.photo{aspect-ratio:2.23}.baseline{top:82.1%}h1{font-size:43px}}
+@media(max-width:840px){#actions,.split{display:grid;grid-template-columns:1fr;gap:13px}.grid3{gap:9px}.data{padding:14px}.bottom{flex-direction:column;align-items:start}.photo{aspect-ratio:1.48}.baseline{top:71.4%}nav{gap:12px}.intro p{font-size:16px}.badge{font-size:9px}}
+@media(max-width:600px){header{padding:12px 0}.brand{font-size:18px}.brand svg{width:29px;height:29px}nav{font-size:13px;gap:13px}nav a:nth-child(2){display:none}
+.intro{padding:16px 0 14px}.eyebrow,.sectionnum{font-size:10px;letter-spacing:.04em}h1{font-size:33px;line-height:1.04;margin:7px 0}.intro p{font-size:14px}
+.paneltop{padding:7px 9px;gap:3px}.paneltop .mono{font-size:10px}.switches button{padding:7px 8px;font-size:12px}
+.photo{aspect-ratio:1.02}.photo img{width:209%;left:-15%;transform:translateY(-41%)}.photo img.desk{width:139%;left:-10%}.baseline{top:66.1%;width:62%;left:19%}
+.tag{left:5px;top:6px;font-size:11px;padding:4px 6px}.badge{left:4px;bottom:4px;padding:3px 4px;font-size:9px}
+.bottom{padding:9px 8px;gap:2px}.verdict{font-size:14px}.bottom small{font-size:11.5px}.answer strong{font-size:15px}.answer span{font-size:13px}
+#controls{width:100%;gap:5px}#actions button{padding:7px 8px;flex:1;font-size:13px}button,select{font-size:13px;padding:9px}.caption{font-size:12px}.grid3{grid-template-columns:1fr}.grid3 .data{margin-top:7px}
+section{margin-top:24px;padding-top:22px}.split{gap:20px}.audit{padding:15px}td,th{padding:8px 4px;font-size:12px}.bar{grid-template-columns:102px 1fr 57px;gap:6px;font-size:12px}.bar b{font-size:12px}#follow .data{padding:10px}#follow td,#follow th{font-size:11px;padding:9px 2px}#follow td:first-child{max-width:75px}.rowline{flex-wrap:wrap;gap:6px}.jump{gap:12px}footer{font-size:12px}.pairnum{font-size:10px}
+}
+</style></head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#142922"/><path d="M20 6v6M9 24V12h22v12" fill="none" stroke="#c7fa63" stroke-width="3.6"/><path fill="#90b5ff" d="M14 21h12v12H14z"/></svg>Prove the Drop</div>
+<nav><a href="#audit">Inspect</a><a href="#compare">Results</a><a href="__REPO__">GitHub ↗</a></nav>
+</header>
+<main>
+<div class="intro">
+<div class="eyebrow">Cyberwave &nbsp; / &nbsp; SO-101 &nbsp; / &nbsp; Hosted simulation</div>
+<h1>Which block is still stuck?</h1>
+<p>Both grippers report open. Both camera checks say done. If the arm leaves now, one tray loses its part.</p>
+</div>
+<div id="viewer">
+<div class="paneltop"><span class="mono" id="stage">Before lift</span><div class="switches"><button id="side" aria-pressed="true">Side view</button><button id="desk" aria-pressed="false">Full arm</button></div></div>
+<div class="panels" id="panels"></div>
+</div>
+<div class="row" id="actions">
+<div class="answer" aria-live="polite" aria-atomic="true"><strong id="headline">Which one would you stop?</strong><span id="detail">The tray stays under the arm while it checks.</span></div>
+<div id="controls">
+<button class="guess" id="a">A is stuck</button><button class="guess" id="b">B is stuck</button><button class="primary guess" id="go">Lift 52 mm ↑</button>
+<button hidden class="stage" id="rewind">Before</button><button hidden class="stage" id="top">Lift</button><button hidden class="stage" id="lower">Recovery</button><button hidden class="stage" id="next">Next pair →</button>
+</div></div>
+<div class="rowline"><p class="caption">Original camera stills · Scripted grip fault · One starting pose · No hardware</p><div class="pairnum" id="pair"></div></div>
+<div class="jump"><a href="#audit">Try a camera fault ↓</a><a id="watch" href="#film">Watch the 83 s film ↓</a><a href="__LOCAL__">Compare a blind retreat ↗</a></div>
+<details id="film"><summary>Film · Lift before you leave</summary>
+<video controls playsinline preload="none" aria-label="Prove the Drop, captioned competition demo" style="display:block;width:100%;aspect-ratio:16/9;background:#0d171c;margin-top:14px;border-radius:12px" src="demo/ProveTheDrop.mp4"></video>
+<p class="caption">Silent with on-screen text. Motion is a labelled reconstruction from recorded simulation positions. The camera images are original.</p></details>
+<section id="audit">
+<div class="split">
+<div>
+<div class="sectionnum">01 &nbsp; / &nbsp; Six recorded runs</div>
+<h2>Lift before you leave.</h2>
+<p>The SO-101 raised its gripper over the tray. When the block followed, the arm lowered it for review. If the block stayed down, the robot could move on.</p>
+<table><thead><tr><th>Run</th><th>Before</th><th>Block rise</th><th>After lift</th></tr></thead><tbody id="runs"></tbody></table>
+<p class="caption">Select a run to inspect its files. Block height comes from the simulator for scoring only. Two cameras and joint readings drove the original decision.</p>
+</div>
+<div class="audit">
+<div class="mono">Pixel check &nbsp; / &nbsp; runs in this browser</div>
+<h3 style="font-size:25px;margin:12px 0 6px">Would you trust a frozen camera?</h3>
+<p>Measure the white fingertips and the blue block in the actual side images. Change the camera input and see which releases still pass.</p>
+<select id="fault" aria-label="Camera input">
+<option value="clean">Original images</option><option value="noisy">Add sensor noise (±12 levels)</option><option value="freeze">Freeze after the first frame</option><option value="both">Freeze and add noise</option><option value="late">Delay the image by 6 seconds</option><option value="lost">Drop the second image</option>
+</select>
+<div id="live" aria-live="polite">Reading the original images…</div>
+<table><thead><tr><th>Run</th><th>Jaw ↑</th><th>Block ↑</th><th>Decision</th></tr></thead><tbody id="pixels"></tbody></table>
+<p class="caption">This separate browser test uses a fixed camera crop. Faults are added locally. None of these replays is a new Cyberwave run.</p>
+<button id="download" disabled>Save measurements ↓</button>
+</div>
+</div>
+<details><summary>How the test works and where it can fail</summary>
+<p>In three hosted runs we withheld the open command and supplied a false open reading. The other three released normally. All six began in the same scene. They demonstrate a behavior, with too little variation to estimate a success rate.</p>
+<p>The browser independently checks for 35–65 pixels of fingertip travel and at most four pixels of block movement near the tray. A missing frame or a simulated delay above five seconds triggers review. The noise option perturbs the second image before measuring it. Its thresholds were set after viewing these images. This is a visual cross-check for this scene. A changing image alone cannot prove that a feed is live.</p>
+<p>The Python verifier uses the original two-view decision logic. Replacing both feeds with their pre-lift frames while keeping later receipt times and joint readings sends all six to review, including the three good releases. Cyberwave supplied receipt times only. No capture timestamps are assumed.</p>
+</details>
+</section>
+<section id="compare">
+<div class="sectionnum">02 &nbsp; / &nbsp; Local MuJoCo benchmark</div>
+<h2>Why keep the tray underneath?</h2>
+<p>Backing away and looking again also caught stuck parts. The difference was where the part ended up, and how long the check took.</p>
+<div class="grid3">
+<div class="data"><div class="stat highlight">+103</div><h3>Blocks supported</h3><p>943 on the tray after the lift versus 840 after retreat.</p></div>
+<div class="data"><div class="stat highlight">1.56 s</div><h3>Saved per check</h3><p>2.37 s versus 3.93 s of simulated time, on average.</p></div>
+<div class="data"><div class="stat">819 / 824</div><h3>Verified releases</h3><p>Lift versus retreat. Neither falsely approved a block in these 1,200 cases.</p></div>
+</div>
+<div class="data">
+<h3>What the first picture missed</h3><div class="bars">
+<div class="bar"><span>First check</span><div class="track"><div class="fill" style="width:100%"></div></div><b>696</b></div>
+<div class="bar"><span>30 mm lift</span><div class="track"><div class="fill" style="width:0.431%"></div></div><b>3</b></div>
+<div class="bar"><span>52 mm lift</span><div class="track"></div><b>0</b></div></div>
+<p class="caption">False approvals in 1,200 paired local simulations with scripted faults. The mix deliberately includes many failures. A bond that stretches past the lift can still fool the test.</p></div>
+</section>
+<section id="follow">
+<div class="sectionnum">03 &nbsp; / &nbsp; Local follow-up</div>
+<h2>Can we do it with one look?</h2>
+<p>In an earlier 1,080-case test, one look after lifting verified 751 releases versus 731 for the original check. But it falsely approved five cases with a frozen side camera. We tested a faster check that reuses the initial image to look for motion.</p>
+<div class="filters" id="groups"><button data-group="primary" aria-pressed="true">Main test</button><button data-group="stretch" aria-pressed="false">Stretchy bonds</button><button data-group="stuck" aria-pressed="false">Frozen camera</button></div>
+<div class="data"><div class="rowline"><h3 id="groupTitle"></h3><select id="cell" aria-label="Layout and block"><option value="all">All nine combinations</option></select></div>
+<table><thead><tr><th>Method</th><th>Verified</th><th>False</th><th>Review</th><th>Reject</th><th>Time</th></tr></thead><tbody id="metrics"></tbody></table>
+<p class="caption" id="takeaway"></p></div>
+<p style="margin-top:13px" class="caption">306 new local cases across three layouts and three block sizes. Each method starts from the same simulated state. A definite rejection counts separately from a referral. The final column shows mean simulated time.</p>
+</section>
+<section><div class="sectionnum">04 &nbsp; / &nbsp; Reproduce it</div><h2>Check the evidence.</h2>
+<p>Download the <a href="__REPO__">source and recordings</a>. Run <code>./judge.sh --no-open</code> for the six recorded decisions and the frozen replay. Run <code>python3 verify_release.py</code> to check the local results and recorded heights offline. Neither command controls a robot.</p>
+<div class="jump"><a href="__REPO__/blob/main/docs/EVIDENCE.md">Evidence table ↗</a><a href="__REPO__/blob/main/docs/BENCHMARK.md">Benchmark ↗</a><a href="__REPO__/blob/main/docs/CYBERWAVE_NOTES.md">Cyberwave field notes ↗</a></div></section>
+</main>
+<footer><strong>Prove the Drop</strong><span>Ethan Sam · Cyberwave Builders · Simulation Track</span></footer>
+<script type="application/json" id="records">__RECORDS__</script>
+<script type="application/json" id="followup">__SUMMARY__</script>
+<script>
+__INSPECT__
+const $=id=>document.getElementById(id), all=q=>Array.from(document.querySelectorAll(q));
+const R=JSON.parse($('records').textContent), S=JSON.parse($('followup').textContent);
+const pairs=[[0,1],[2,3],[5,4]];
+let pair=0,step=0,view='side',guess=-1,opened=false,group='primary';
+function press(el,active){el.setAttribute('aria-pressed',String(active))}
+function show(){
+ const items=pairs[pair].map(i=>R[i]), held=items.findIndex(r=>r.after==='review'), letter=['A','B'][held];
+ $('stage').textContent=['Before lift','52 mm lift','After recovery'][step];
+ $('pair').textContent='Pair 0'+(pair+1)+' / 03';
+ press($('side'),view==='side');press($('desk'),view==='desk');
+ $('panels').innerHTML=items.map((r,i)=>{
+ const bad=r.after==='review', key=i?'B':'A';
+ const title=step===0?'Camera says done':bad?(step===1?'Still held':'Lowered for review'):'Released';
+ const readout=step===0?'Jaw reports open':step===1?'Block ↑ '+r.mm.toFixed(1)+' mm':bad?'Still in gripper':'On tray';
+ return '<article class="panel"><div class="photo"><img class="'+view+'" src="'+r.frames[step][view]+'" alt="'+key+' · '+view+' camera · '+title+'">'+(view==='side'&&step===1?'<span class="baseline"></span>':'')+'<span class="tag">'+key+'</span><span class="badge">RUN 0'+r.id+' / FRAME '+[r.low,r.high,r.end][step]+'</span></div><div class="bottom"><span class="verdict '+(step?(bad?'warn':'good'):'')+'">'+title+'</span><small>'+readout+'</small></div></article>'
+ }).join('');
+ all('.guess').forEach(b=>b.hidden=opened);
+ all('.stage').forEach((b,i)=>{b.hidden=!opened;if(i<3)press(b,i===step)});
+ $('next').textContent=pair===2?'Play again':'Next pair →';
+ $('headline').textContent=step===0?(opened?'Both checks said done.':'Which one would you stop?'):step===2?'The arm lowered '+letter+' for review.':(guess===held?'You called it. ':'')+'Block '+letter+' came along.';
+ $('detail').textContent=step===0?'The arm can test both drops before leaving the tray.':step===1?'Only '+(held?'A':'B')+' can move on. Choose Recovery to see where the part ends up.':'The part is back over the tray, still held. A person must check it.';
+}
+function reveal(i){guess=i;opened=true;step=1;show();$('lower').focus({preventScroll:true})}
+$('a').onclick=()=>reveal(0);$('b').onclick=()=>reveal(1);$('go').onclick=()=>reveal(-1);
+['rewind','top','lower'].forEach((id,i)=>$(id).onclick=()=>{step=i;show()});
+['desk','side'].forEach(id=>$(id).onclick=()=>{view=id;show()});
+$('next').onclick=()=>{pair=(pair+1)%3;step=0;guess=-1;opened=false;show();$('a').focus({preventScroll:true})};
+$('runs').innerHTML=R.map(r=>'<tr><td><a href="__REPO__/tree/main/hosted/evidence_v2/run_'+r.id+'">Run '+r.id+' ↗</a></td><td>Done</td><td>'+r.mm.toFixed(1)+' mm</td><td style="font-weight:700;color:'+(r.after==='done'?'#106347':'#883e05')+'">'+(r.after==='done'?'Done':'Review')+'</td></tr>').join('');
+show();
+$('watch').onclick=()=>{$('film').open=true};
+$('film').ontoggle=()=>{if(!$('film').open)$('film').querySelector('video').pause()};
+let images, latest;
+async function pixels(src){
+ const img=new Image();img.src=src;await img.decode();
+ const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+ const ctx=c.getContext('2d');ctx.drawImage(img,0,0);return ctx.getImageData(0,0,c.width,c.height).data
+}
+function measureAll(){
+ if(!images)return;
+ const mode=$('fault').value;
+ latest=images.map(([a,b],i)=>({run:i+1,mode,...inspect(a,mode==='lost'?null:['both','freeze'].includes(mode)?a:b,mode==='late'?6000:0,['noisy','both'].includes(mode)?12:0)}));
+ const n=latest.filter(r=>r.ok).length;
+ $('live').textContent=n+' approved · '+(6-n)+' for review';
+ const fmt=x=>x===null?'—':x+' px';
+ $('pixels').innerHTML=latest.map(r=>'<tr><td>'+r.run+'</td><td>'+fmt(r.tip)+'</td><td>'+fmt(r.rise)+'</td><td class="'+(r.ok?'good':'warn')+'">'+r.why+'</td></tr>').join('');
+ $('download').disabled=false
+}
+$('fault').onchange=measureAll;
+$('download').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({description:'Offline side-camera cross-check, units in pixels. Positive means up. Derived from six recordings.',measurements:latest},null,2)],{type:'application/json'}));
+ a.download='side-camera-'+$('fault').value+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+Promise.all(R.map(r=>Promise.all(r.frames.slice(0,2).map(v=>pixels(v.side))))).then(v=>{images=v;measureAll()}).catch(()=>{$('live').textContent='Image decoding unavailable. Open the downloaded HTML in a current browser.'});
+for(const layout of 'BCD')for(const size of ['std','small','tall'])$('cell').add(new Option('Layout '+layout+' · '+(size==='std'?'standard':size),layout+'-'+size));
+function table(){
+ const cell=$('cell').value, rows=S.results[group+'/'+cell];
+ const names={candidate:'Original lift',partial:'One look',guarded:'With motion check'};
+ $('groupTitle').textContent=rows.guarded.n+' paired cases';
+ $('metrics').innerHTML=Object.keys(names).map(k=>{const r=rows[k];return '<tr><td>'+names[k]+'</td><td>'+r.verified+'</td><td>'+r.wrong+'</td><td>'+r.review+'</td><td>'+r.miss+'</td><td>'+r.seconds.toFixed(2)+' s</td></tr>'}).join('');
+ $('takeaway').textContent=cell!=='all'?'Small samples. Use all nine combinations to compare the methods.':({primary:'Adding a motion check kept all 123 verified releases and added about 4 milliseconds on average versus one look. It referred 57 cases. One look recorded 57 definite rejections.',stretch:'Four false approvals in 72 cases, even with the motion check. A flexible attachment can stay connected while the part rests in the tray.',stuck:'The motion check sent all 54 to review, giving up 33 correct approvals to prevent four false ones. A frozen image cannot establish release.'})[group];
+ all('[data-group]').forEach(b=>press(b,b.dataset.group===group))
+}
+$('cell').onchange=table;all('[data-group]').forEach(b=>b.onclick=()=>{group=b.dataset.group;table()});table();
+</script></body></html>

@@ -1,31 +1,79 @@
 1
-00:00:00,000 --> 00:00:08,000
-Did the robot actually let go? Both runs report an open jaw, and the camera check says done. One block is still in the jaw.
+00:00:00,000 --> 00:00:05,500
+Which block is stuck? Both jaws report open.
+One tray is about to lose its part.
 
 2
-00:00:08,000 --> 00:00:18,000
-So it lifts 52 mm and looks again. One block stayed in the tray. The other came along.
+00:00:05,500 --> 00:00:10,500
+Lift 52 millimetres over the tray.
+Watch the two blue blocks.
 
 3
-00:00:18,000 --> 00:00:24,500
-The lift gives the answer. If the block follows, the arm puts it back and asks a person to check.
+00:00:10,500 --> 00:00:15,500
+The left block stayed down.
+The right one rose nearly 50 millimetres.
 
 4
-00:00:24,500 --> 00:00:34,000
-Six runs on Cyberwave, six right answers. Before the lift, the camera check was wrong three times. The held runs are a scripted fault.
+00:00:15,500 --> 00:00:22,000
+Approve the left release.
+Lower the right block for human review.
 
 5
-00:00:34,000 --> 00:00:45,000
-It runs through the Cyberwave Python SDK. The check never sees the simulator’s block position. Rules were frozen before the first scored run.
+00:00:22,000 --> 00:00:26,500
+In six scored runs on Cyberwave,
+the camera initially approved all six.
 
 6
-00:00:45,000 --> 00:00:58,000
-In 1,200 local test states, trusting the first check wrongly approved 696 attached blocks. The 52 mm lift test approved none. A simpler one-look lift beat ours in a second test.
+00:00:26,500 --> 00:00:31,500
+We scripted three stuck grips.
+The lift caught all three and passed all three releases.
 
 7
-00:00:58,000 --> 00:01:05,500
-Our first hosted trial failed: the block slipped out of the jaw. We found the cause, fixed it and kept it on the record.
+00:00:31,500 --> 00:00:37,000
+The Cyberwave SDK commands the arm.
+The check uses two cameras and joint readings.
 
 8
-00:01:05,500 --> 00:01:10,500
-Prove the Drop. Do not trust open. Lift and look. Simulation only, scripted faults, no real robot.
+00:00:37,000 --> 00:00:42,500
+The simulator's block position is only used for scoring.
+Motion is reconstructed from the recorded positions.
+
+9
+00:00:42,500 --> 00:00:50,000
+The first trial failed. Switching from joint positions
+to motor targets let the gripper hold the block.
+
+10
+00:00:50,000 --> 00:00:54,500
+In 1,200 local cases, the first check gave
+696 false approvals. The lift gave zero.
+
+11
+00:00:54,500 --> 00:00:59,000
+Lifting left 103 more blocks supported than retreat
+and saved 1.56 seconds per check.
+
+12
+00:00:59,000 --> 00:01:03,500
+A simpler one-look method verified more releases
+in a second local comparison.
+
+13
+00:01:03,500 --> 00:01:08,000
+But it falsely approved five frozen-camera cases.
+Our original check referred all 90.
+
+14
+00:01:08,000 --> 00:01:13,000
+A new local version checks for image change.
+It matched one look on the 180 main cases.
+
+15
+00:01:13,000 --> 00:01:18,000
+It referred all 54 frozen cases.
+Flexible bonds still fooled it four times in 72.
+
+16
+00:01:18,000 --> 00:01:22,950
+Prove the Drop. Lift before you leave.
+Open index.html to try it yourself.

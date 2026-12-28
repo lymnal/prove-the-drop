@@ -12,3 +12,5 @@ inbox/scene.zip
 hosted/target.json
 hosted/setup/
 .venv-cyberwave/
+
+.judge-env/

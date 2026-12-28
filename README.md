@@ -1,78 +1,62 @@
 # Prove the Drop
 
-**A robot can say "done" while the block is still in its hand.** Prove the Drop makes it check: lift 52 mm, look again, and ask a person if the block came along.
+**Both jaws report open. Both camera checks say done. One part is still in the gripper.**
 
-![Two runs in Cyberwave's simulator. Both report an open jaw. The arm lifts, and one block comes up with it.](demo/lift.gif)
+An SO-101 lifts 52 mm while the tray is still underneath. If the part comes along, the arm lowers it and flags the job for review. That keeps a bad placement from turning into a missing part at the next station.
 
-**On Cyberwave: six scored runs, six right answers.** Before the lift, the camera check said "done" all six times. Three of those were wrong.
+![A released part stays on the tray while a held part rises with the arm. Motion reconstructed from Cyberwave simulation records.](demo/lift.gif)
 
-## See it in 5 minutes
+**[Watch the 83-second film](demo/ProveTheDrop.mp4)** · **[Download the interactive challenge](https://github.com/lymnal/prove-the-drop/raw/refs/heads/main/index.html)** · **[Check the evidence](docs/EVIDENCE.md)**
 
-| Time | Do this | You will see |
-|---|---|---|
-| 1 min | Watch [the video](demo/ProveTheDrop.mp4) | The whole idea, on Cyberwave |
-| 1 min | Download [the demo page](demo/ProveTheDrop.html) and open it | Guess which block is free, then test both |
-| 3 min | Run `./judge.sh` | All six Cyberwave verdicts worked out again from the recordings. No account needed |
+## Try it in one minute
 
-`judge.sh` needs Python 3.12 (or `uv`), a C++17 compiler and internet the first time.
+1. Open `index.html` from the downloaded project in a browser. It works offline and uses the original Cyberwave camera images.
+2. Guess which part is stuck. Lift both grippers, switch camera views, then choose **Recovery**.
+3. Freeze the side view in the pixel check. See why an unmoving image alone cannot prove release.
 
-## Why it matters
+If the download link displays code, save it as `index.html` or use the repository ZIP. Open the page from the unzipped repository to include the movie and local comparisons.
 
-A robot that wrongly believes it let go carries the part away and reports success, and the next step starts from a mistake. An open-jaw reading does not settle it, and one picture can miss it. Lifting over the tray does, and if the block is stuck, the tray is still underneath.
+For the older animated local comparisons, including a case where retreat wins, open [the local replay](demo/ProveTheDrop.html). It starts with the earlier 30 mm test.
 
-## How it uses Cyberwave
+## What ran on Cyberwave
 
-- **Scene:** Cyberwave's catalog SO-101 arm, two cameras, and our own tray and block.
-- **Control:** joint targets through the Python SDK. The simulator's motors do the lifting.
-- **Scoring:** the simulator's block position is saved for scoring. The check never sees it.
+The Python SDK sent joint targets to a simulated SO-101. Two cameras and the joint readings informed the check. The block position from the simulator was kept separate for scoring.
 
-| Runs | Case | Before the lift | Final verdict | Block rose |
-|---|---|---|---|---:|
-| 1, 4, 6 | Released | done | done | 0 mm |
-| 2, 3, 5 | Still held | done (wrong) | asked a person | about 50 mm |
+| Six planned episodes | Before lift | After lift | Block rise |
+|---|---|---|---:|
+| Released · 1, 4, 6 | All approved | Three approved | 0 mm |
+| Held · 2, 3, 5 | All approved incorrectly | Three lowered for review | 49.8–50.4 mm |
 
-Order, limits and pass rules were frozen before run 1. The code, recordings and pictures are in [hosted/](hosted/README.md). We also wrote down [what we learned about the platform](docs/CYBERWAVE_NOTES.md).
+We scripted the held fault by withholding the open command and reporting an open jaw. All six runs share a starting pose and scene. They establish a working demonstration in [Cyberwave simulation](hosted/README.md). They cannot establish a general success rate. The original failed trial and [SDK lessons](docs/CYBERWAVE_NOTES.md) are included.
 
-## The bigger test
+## What changed in local simulation
 
-We froze the rules, then ran 1,200 new starting states in local simulation.
+| Question | Result |
+|---|---|
+| Why lift over the tray? | In 1,200 paired states, the first check made 696 false approvals. Lifting and retreating made zero. Lifting kept 103 more parts supported and saved 1.56 simulated seconds versus retreat. |
+| Is a simpler check enough? | In 1,080 other states a one-look lift verified 751 releases versus 731 for our original method. In 90 separate frozen-camera cases, one look falsely approved five. |
+| Can we keep the speed and check for motion? | In a new 180-case main set, reusing the first frame matched one look at 123 verified and zero false approvals. Mean time fell from 2.31 s for the original method to 1.97 s. |
+| Where does that fail? | The new local check referred all 54 frozen-camera cases and wrongly approved four of 72 flexible attachments. It can also add manual reviews. |
 
-| Method | Attached blocks wrongly approved | Blocks left on the tray | Added time |
-|---|---:|---:|---:|
-| Trust the first check | 696 | 679 | 0 s |
-| Back away, then look | 0 | 840 | 3.93 s |
-| **Lift 52 mm and look** | **0** | **943** | **2.37 s** |
+[First two benchmarks](docs/BENCHMARK.md) · [New 306-case study and its limits](challenge/README.md)
 
-Backing away confirms releases just as well (824 against 819, a tie). The lift leaves 103 more blocks on the tray and is 1.56 s faster. All the numbers are in the [benchmark report](docs/BENCHMARK.md).
+## Verify the entry
 
-## What it does not show
+```sh
+python3 verify_release.py       # Offline hashes, 6 measured outcomes and 306 local results
+./judge.sh --no-open            # Verify the six recordings and six frozen replays
+```
 
-- **Simulation only.** Nothing ran on a real robot, and the faults are scripted. In the held runs we withheld the open command and gave the check a false "jaw open" reading.
-- **Six hosted runs are not a success rate.** They share one scene and one starting position.
-- **A simpler version beat ours.** One lift and one look verified 751 of 1,080 releases in a second test, against our 731. Lifting over the tray is the part that works.
-- **Very stretchy bonds fool it.** If the bond stretches more than about 50 mm, the block stays put while still attached.
-- **Our first Cyberwave trial failed.** The block slipped out. The recording is in `hosted/evidence/trial/`.
+The offline audit uses only Python 3.10 or later. It checks the recorded outcomes against measured heights. The separate camera replay uses Python 3.12 or uv, NumPy, Pillow and a pinned public robot description. The first setup needs internet. It needs no Cyberwave account, compiler, simulator, credits or hardware. Omit `--no-open` to launch the challenge.
 
-Each claim is matched to its proof in the [evidence table](docs/EVIDENCE.md).
-
-## Check everything
+For the full local tests install Python 3.12 or uv and a C++17 compiler. Chrome and Node enable the older page tests.
 
 ```sh
 ./setup.sh
 ./check.sh
+./challenge/reproduce.sh       # Rerun all 306 new cases and compare every recorded row
+./reproduce.sh                 # Rerun the original physics studies
 ```
-
-`check.sh` takes a minute or two. `./reproduce.sh` reruns all the local physics and compares every result with the saved ones. Expect 10 to 15 minutes on 8 cores.
-
-| Folder | Contents |
-|---|---|
-| `hosted/` | The Cyberwave runs: scripts, frozen plan, recordings, pictures and the verifier |
-| `demo/` | The page and the video. `Benchmark.mp4` is an older cut about the local tests |
-| `study/`, `holdout/` | The check, its frozen rules, and the first test's raw results |
-| `study2/`, `holdout2/` | The second test, where the simpler version won |
-| `stress/` | Softer bonds, run afterwards |
-| `harness/`, `catalog/` | The original 240 trials with a 30 mm lift, and their tools |
-| `docs/` | [Benchmark](docs/BENCHMARK.md), [evidence](docs/EVIDENCE.md), [Cyberwave notes](docs/CYBERWAVE_NOTES.md), [video script](docs/SCRIPT.md) |
 
 ## Credits and licence
 

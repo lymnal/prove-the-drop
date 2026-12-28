@@ -30,3 +30,15 @@ Every row is local simulation unless it says otherwise. `./check.sh` recomputes 
 | Six hosted runs show a success rate | None | **Not claimed.** One scene, one starting position |
 | It works on a real robot | None | **Not claimed** |
 | Scripted bonds behave like real sticking | None | **Not claimed** |
+
+## Additional checks, December 28
+
+| Claim | Reproduce from the repository root | Scope |
+|---|---|---|
+| All six initial camera approvals, three releases, three held cases and six frozen replays | `./judge.sh --no-open` | Six hosted episodes plus offline perturbations |
+| Eight timing and camera conditions applied to six recordings | `.venv/bin/python challenge/shadow.py` | Offline, no new motion |
+| Thirty-six fixed-view pixel tests | `PYTHON=.venv/bin/python node challenge/test_pixels.mjs` | Offline visual cross-check |
+| New motion check, 306 cases and four decision criteria | `python3 challenge/report.py` to check totals or `./challenge/reproduce.sh` to replay the physics | Local only |
+| The six camera sequences and local tables in the new page match their sources | `.venv/bin/python challenge/build.py --check` | Embedded evidence |
+
+See [methods and limitations](../challenge/README.md). One look can make confident negative decisions. Our new motion check asks for review in those cases, which can add work for an operator.

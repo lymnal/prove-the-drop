@@ -9,3 +9,9 @@ Notes from eight hosted simulations on December 24, 2026, with the Python SDK 0.
 | In the second trial the block slipped about 6 mm in the jaw, then held. We could not reproduce it | Made the first lift 10 mm higher, then froze the plan again | We don't know the cause |
 
 What worked well: the catalog SO-101 arm, two cameras, and our own block and tray ran in one environment, and the simulator reported the block's position. That let us score the check without showing it the answer.
+
+## Timing check on the six recordings
+
+The post-lift reading arrived 6.57–6.96 s after the pre-lift reading. In a local [replay](../challenge/shadow.py) of these pairs, a 1.8 s local time window referred all six. With the original hosted window, releases 1, 4 and 6 passed. The new local experiment keeps its own clock. The results of that experiment are not hosted speed measurements.
+
+A frozen desk view alone was not detected on these records. A useful addition to the SDK would be an independent per-camera capture timestamp and sequence counter. An updated receipt clock alone cannot rule out an old image.

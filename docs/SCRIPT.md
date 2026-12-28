@@ -1,22 +1,17 @@
-# Narration script
+# Prove the Drop · Lift before you leave
 
-For the [70-second video](../demo/ProveTheDrop.mp4). The video is silent with captions, so it also works as is. Timings match `demo/ProveTheDrop.srt`.
+The [entry film](../demo/ProveTheDrop.mp4) runs just under 83 seconds. It uses silent, labelled scenes. The [captions](../demo/ProveTheDrop.srt) double as a narration guide.
 
-| Time | On screen | Say |
-|---|---|---|
-| 0:00 | Two pictures from Cyberwave | Did the robot actually let go? Both runs report an open jaw. The camera check says done. One block is still in the jaw. |
-| 0:08 | Both arms rise | So it lifts fifty-two millimetres and looks again. One block stayed in the tray. The other came along. |
-| 0:18 | The two verdicts | If the block follows, the arm puts it back and asks a person to check. |
-| 0:24 | Six pictures | Six runs on Cyberwave, six right answers. Before the lift, the check was wrong three times. |
-| 0:34 | Fast replay | It runs through the Cyberwave Python SDK. The check never sees the simulator's block position. We froze the rules before the first scored run. |
-| 0:45 | Bar chart | In twelve hundred local tests, trusting the first check approved six hundred ninety-six attached blocks. The lift approved none. A simpler one-look lift beat ours in a second test. |
-| 0:58 | Block beside the tray | Our first trial on Cyberwave failed. The block slipped out. We found the cause, fixed it and kept it on the record. |
-| 1:05 | Title | Prove the Drop. Don't trust open. Lift and look. |
+| Time | What to look for |
+|---|---|
+| 0–15.5 s | Two similar starts. Run 1 stays on the tray. Run 2 comes up with the jaw. |
+| 15.5–31.5 s | The robot lowers the held part for review. Three released parts pass, three scripted faults are referred. |
+| 31.5–50 s | SDK commands, independent scoring and the failed first trial. |
+| 50–59 s | Local study one compares lifting with retreat. |
+| 59–68 s | A one-look method wins on verified releases but is vulnerable to frozen frames. |
+| 68–78 s | The new local test checks for movement with an image the robot already has. The limits are visible. |
+| 78–83 s | Open the standalone page and try it. |
 
-**What is real footage?** The still pictures are Cyberwave's originals. The moving parts are redrawn from the joint and block positions Cyberwave recorded, and are labelled as replays. Block rotation was not recorded, so it is drawn level.
+The still pictures come from Cyberwave. Moving sequences are marked as replays and use recorded joints and block positions. Rotation was unavailable, so the replay draws the block level. The full-motion source required a private scene export. The entry cut uses the earlier film at commit db0f986 plus new titles and results. The standalone challenge needs only the original still images, not the export.
 
-**If a judge asks "is six runs enough?"** No. They show it works in Cyberwave's simulator. The 1,200 and 1,080-state tests are where the numbers come from, and those are local.
-
-**If a judge asks "is your version the best one?"** No. A simpler version, one lift and one look, beat it in our second frozen test. Lifting over the tray is the idea that holds up.
-
-**If a judge asks "why not just retreat?"** Retreat is as good at confirming releases. When the block is stuck, retreat has already carried it off the tray. The lift test finds out while the tray is still underneath.
+The six hosted demonstrations share one scene and starting position. The local experiments include scripted faults. No physical robot was used.
