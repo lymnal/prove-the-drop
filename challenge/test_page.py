@@ -54,7 +54,14 @@ def test(path,portable):
                 path0=ROOT/'hosted'/'evidence_v2'/('run_'+str(r['id']))/f'look_{number}_{view}.jpg'
                 assert base64.b64decode(frame[view].split(',')[1])==path0.read_bytes()
     assert data('followup')==evaluate()
-    print(path.name, 'links, controls, JS syntax, 3 pairs, 36 JPEGs and local tables checked')
+    proof=data('externalCases')
+    assert proof['result']==json.loads((ROOT/'proof/summary.json').read_text())
+    for n in ('1','7','18'):
+        for stage in ('low','high'):
+            for view in ('side','desk'):
+                raw=proof['frames'][n][stage][view]
+                assert base64.b64decode(raw.split(',')[1])==(ROOT/f'proof/frames/{n}-{stage}-{view}.jpg').read_bytes()
+    print(path.name, 'links, controls, JS syntax, 3 pairs, 48 JPEGs and local tables checked')
 
 
 if __name__=='__main__':

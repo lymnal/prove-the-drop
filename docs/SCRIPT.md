@@ -1,17 +1,18 @@
-# Prove the Drop · Lift before you leave
+# Lift before you leave
 
-The [entry film](../demo/ProveTheDrop.mp4) runs just under 83 seconds. It uses silent, labelled scenes. The [captions](../demo/ProveTheDrop.srt) double as a narration guide.
+The [59.5 second film](../demo/ProveTheDrop.mp4) is silent, with on-screen explanations and [captions](../demo/ProveTheDrop.srt).
 
 | Time | What to look for |
 |---|---|
-| 0–15.5 s | Two similar starts. Run 1 stays on the tray. Run 2 comes up with the jaw. |
-| 15.5–31.5 s | The robot lowers the held part for review. Three released parts pass, three scripted faults are referred. |
-| 31.5–50 s | SDK commands, independent scoring and the failed first trial. |
-| 50–59 s | Local study one compares lifting with retreat. |
-| 59–68 s | A one-look method wins on verified releases but is vulnerable to frozen frames. |
-| 68–78 s | The new local test checks for movement with an image the robot already has. The limits are visible. |
-| 78–83 s | Open the standalone page and try it. |
+| 0–5.5 s | Two similar starts. The fault is scripted. We withhold an open command and supply a false reading. |
+| 5.5–22 s | The gripper lifts 52 mm. One block stays on the tray, the other rises and is lowered for review. |
+| 22–27.5 s | Six recorded outcomes. The unaltered jaw angle alone separates these six. |
+| 27.5–33 s | Cyberwave SDK commands, two camera views and separate scoring. |
+| 33–41 s | Local pilot cases 1 and 7. The jaws really open. A simulated bond lifts the block above the red tray. |
+| 41–47.5 s | Local case 787 and the retest with more time to settle. |
+| 47.5–54.5 s | The public repeat shows the lost releases. A separate frozen feed fools the one-look method. Longer bonds fool every method. |
+| 54.5–59.5 s | Try the six runs and inspect the check. |
 
-The still pictures come from Cyberwave. Moving sequences are marked as replays and use recorded joints and block positions. Rotation was unavailable, so the replay draws the block level. The full-motion source required a private scene export. The entry cut uses the earlier film at commit db0f986 plus new titles and results. The standalone challenge needs only the original still images, not the export.
+The white-arm stills come from Cyberwave hosted simulation. White-arm motion uses recorded joints and block positions. Block rotation was unavailable, so the replay shows the block level. The motion reconstruction required a private scene export. The public images, logs and decision replay stand on their own.
 
-The six hosted demonstrations share one scene and starting position. The local experiments include scripted faults. No physical robot was used.
+The yellow-arm sequences are local MuJoCo replays at quarter speed. Run `python -m proof.motion` after setup to regenerate the clean views directly from physics steps. The challenge displays exported observation frames, including sensor effects. All six hosted runs share one scene and starting position. No hardware was used.

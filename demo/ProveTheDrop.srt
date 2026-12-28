@@ -1,7 +1,7 @@
 1
 00:00:00,000 --> 00:00:05,500
-Which block is stuck? Both jaws report open.
-One tray is about to lose its part.
+Which gripper still holds the block?
+We withheld one open command and supplied a false open reading.
 
 2
 00:00:05,500 --> 00:00:10,500
@@ -19,61 +19,31 @@ Approve the left release.
 Lower the right block for human review.
 
 5
-00:00:22,000 --> 00:00:26,500
-In six scored runs on Cyberwave,
-the camera initially approved all six.
+00:00:22,000 --> 00:00:27,500
+In six Cyberwave runs, the lift caught all three scripted faults.
+The real jaw angle alone would have caught them too.
 
 6
-00:00:26,500 --> 00:00:31,500
-We scripted three stuck grips.
-The lift caught all three and passed all three releases.
+00:00:27,500 --> 00:00:33,000
+The Python SDK controls a Cyberwave SO-101.
+The check uses joints and cameras. Only the scorer sees block position.
 
 7
-00:00:31,500 --> 00:00:37,000
-The Cyberwave SDK commands the arm.
-The check uses two cameras and joint readings.
+00:00:33,000 --> 00:00:41,000
+In local MuJoCo, both jaws open.
+A simulated bond holds the block above the red tray.
 
 8
-00:00:37,000 --> 00:00:42,500
-The simulator's block position is only used for scoring.
-Motion is reconstructed from the recorded positions.
+00:00:41,000 --> 00:00:47,500
+In case 787, the block was still moving.
+Waiting another 0.20 seconds let it settle on retest.
 
 9
-00:00:42,500 --> 00:00:50,000
-The first trial failed. Switching from joint positions
-to motor targets let the gripper hold the block.
+00:00:47,500 --> 00:00:54,500
+In 1,008 local cases under the public plan, all three methods had zero false approvals.
+The longer wait verified 705 releases against 745 for one look.
 
 10
-00:00:50,000 --> 00:00:54,500
-In 1,200 local cases, the first check gave
-696 false approvals. The lift gave zero.
-
-11
-00:00:54,500 --> 00:00:59,000
-Lifting left 103 more blocks supported than retreat
-and saved 1.56 seconds per check.
-
-12
-00:00:59,000 --> 00:01:03,500
-A simpler one-look method verified more releases
-in a second local comparison.
-
-13
-00:01:03,500 --> 00:01:08,000
-But it falsely approved five frozen-camera cases.
-Our original check referred all 90.
-
-14
-00:01:08,000 --> 00:01:13,000
-A new local version checks for image change.
-It matched one look on the 180 main cases.
-
-15
-00:01:13,000 --> 00:01:18,000
-It referred all 54 frozen cases.
-Flexible bonds still fooled it four times in 72.
-
-16
-00:01:18,000 --> 00:01:22,950
+00:00:54,500 --> 00:00:59,500
 Prove the Drop. Lift before you leave.
-Open index.html to try it yourself.
+Try the six recorded runs and freeze the camera.

@@ -13,13 +13,13 @@ sys.path.insert(0,str(HOST))
 import verify as v
 
 
+sys.path.insert(0,str(ROOT))
+from proof import verify_release
+from proof.adapters import extract
+
 def decide(low, high, center, max_interval):
-    if not v.P.over_tray(low,center) or not high.valid or high.decision!='done':
-        return 'review'
-    rise=v.P.moved_mm(low,high)
-    if rise is None or not (47 <= rise <= 57) or not 0 < high.t-low.t <= max_interval:
-        return 'review'
-    return 'done' if v.P.alive(low,high) else 'review'
+    # Keep the historical side-only motion policy for the published comparison.
+    return verify_release(extract(low,high,center),window_s=max_interval,require_desk=False).verdict
 
 
 def decode(folder, metadata, cal, fault):

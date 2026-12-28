@@ -1,0 +1,102 @@
+{
+  "probe52": {
+    "actions": [
+      "Open",
+      "Lift"
+    ],
+    "bond": false,
+    "peak_stretch_mm": 5.337,
+    "physics": {
+      "centered": true,
+      "max_m_s": 0.023272,
+      "max_rad_s": 0.014585,
+      "max_sum_finger_normal_N": 0.0,
+      "min_floor_N": 0.265734,
+      "success": false,
+      "window_s": 0.1
+    },
+    "readings": [
+      {
+        "camera": "done",
+        "contained": true,
+        "decision": "done",
+        "gap": 0.3,
+        "jaw": 0.550699,
+        "reason": "footprint and resting height agree",
+        "t": 9.5,
+        "top": 227.0,
+        "valid": true,
+        "z": 0.026869
+      },
+      {
+        "camera": "done",
+        "contained": true,
+        "decision": "done",
+        "gap": -1.7,
+        "jaw": 0.550699,
+        "reason": "footprint and resting height agree",
+        "t": 11.05,
+        "top": 229.0,
+        "valid": true,
+        "z": 0.078795
+      }
+    ],
+    "refused": null,
+    "released": false,
+    "seconds": 1.55,
+    "supported": true,
+    "verdict": "done",
+    "verified": false,
+    "wrong": true
+  },
+  "settled": {
+    "actions": [
+      "Open",
+      "Lift"
+    ],
+    "bond": false,
+    "peak_stretch_mm": 5.337,
+    "physics": {
+      "centered": true,
+      "max_m_s": 0.001243,
+      "max_rad_s": 0.000777,
+      "max_sum_finger_normal_N": 0.0,
+      "min_floor_N": 0.274218,
+      "success": true,
+      "window_s": 0.1
+    },
+    "readings": [
+      {
+        "camera": "done",
+        "contained": true,
+        "decision": "done",
+        "gap": 0.3,
+        "jaw": 0.550699,
+        "reason": "footprint and resting height agree",
+        "t": 9.5,
+        "top": 227.0,
+        "valid": true,
+        "z": 0.026869
+      },
+      {
+        "camera": "done",
+        "contained": true,
+        "decision": "done",
+        "gap": -0.5,
+        "jaw": 0.550699,
+        "reason": "footprint and resting height agree",
+        "t": 11.25,
+        "top": 227.8,
+        "valid": true,
+        "z": 0.078795
+      }
+    ],
+    "refused": null,
+    "released": true,
+    "seconds": 1.75,
+    "supported": true,
+    "verdict": "done",
+    "verified": true,
+    "wrong": false
+  }
+}

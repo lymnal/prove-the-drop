@@ -1,0 +1,52 @@
+<section id="harder">
+<div class="sectionnum">02 &nbsp; / &nbsp; Local MuJoCo · honest jaw readings</div>
+<h2>Can an open gripper carry a block?</h2>
+<p>Yes. A simulated bond can hold the part even when the fingers really open. These three pilot cases have the same jaw reading. Try the last one to see the limit of a 52 mm lift.</p>
+<div class="filters" role="group" aria-label="Pick a local pilot case">
+<button data-example="0" aria-pressed="false">Released</button><button data-example="1" aria-pressed="true">Still attached</button><button data-example="2" aria-pressed="false">Fool the checker</button>
+</div>
+<div class="lab">
+<div class="paneltop"><span id="exTitle" class="mono"></span><div class="switches"><button id="exSide" aria-pressed="true">Side view</button><button id="exDesk" aria-pressed="false">Full arm</button></div></div>
+<div class="panels">
+<figure><img id="imgLow" alt=""><figcaption>Before lift</figcaption></figure>
+<figure><img id="imgHigh" alt=""><figcaption>After lift</figcaption></figure>
+</div>
+<div class="bottom" aria-live="polite"><strong id="exVerdict"></strong><small id="exRise"></small></div>
+</div>
+<p id="exWhy"></p>
+<details><summary>What did each sensor actually see?</summary>
+<p id="exSensors"></p>
+<p class="caption">The pictures are JPEG exports of local input frames. The checker processes the original arrays. Only the independent scorer can read the simulated bond, position and speed.</p></details>
+<div class="data">
+<div class="rowline"><h3>When is the extra check worth it?</h3>
+<select aria-label="Choose local trial" id="trial">
+<option value="public_main">Public repeat · 1,008</option>
+<option value="public_frozen">Repeat · frozen · 90</option>
+<option value="public_stretch">Repeat · stretch · 36</option>
+<option value="main">Honest jaw · 1,008</option>
+<option value="frozen">Frozen side view · 90</option>
+<option value="pilot_stretch">Longer bonds · 36</option>
+<option value="dwell_main">Extra settling time · 1,008</option>
+<option value="dwell_frozen">New frozen test · 90</option>
+<option value="dwell_stretch">New longer bonds · 36</option>
+</select></div>
+<table><thead><tr><th>Method</th><th>Verified</th><th>False</th><th>Review</th><th>Reject</th><th>Time</th></tr></thead><tbody id="trialRows"></tbody></table>
+<p id="trialText" aria-live="polite"></p>
+<p class="caption">Each row starts from the same cases. Verified means approved and independently scored as released. A false approval includes a part still in motion. Reviews and rejections are separate. The clock starts at the first reading. Lifting can break a bond. These fault-heavy tests do not estimate factory rates.</p>
+<p style="margin-top:10px" class="caption">The public repeat used a new seed and unchanged methods. Its four targets were posted on GitHub before it ran. <a href="#how">See how to verify ↓</a></p>
+<button class="saveTrial" id="saveTrial">Save comparison ↓</button>
+</div>
+<div class="data" id="trade">
+<h3>Would you wait another 0.20 seconds?</h3>
+<p>In an earlier trial, waiting longer prevented five false approvals but verified 20 fewer good releases. Change the penalty below. Then try the public repeat, where all three methods had zero false approvals.</p>
+<label for="cost">One false approval costs as much as <strong id="units">5</strong> verified releases.</label>
+<input type="range" id="cost" min="0" max="20" step="1" value="5">
+<div class="utility"><span>Short wait <b id="fastScore"></b></span><span>Longer wait <b id="slowScore"></b></span></div>
+<p id="preference" aria-live="polite"></p>
+<p class="caption">Illustration only. Score = verified releases − penalty × false approvals. The score omits review labor and time. The longer wait averaged 0.23 s more. It also made six false approvals versus four in a separate 36-case test with longer bonds.</p>
+</div>
+<details><summary>Case 787 · What did we miss?</summary>
+<p>The part was on the tray, but its speed peaked at 23.3 mm/s during scoring. Both methods approved too early. The scorer requires less than 10 mm/s over 100 ms. Increasing the wait after lifting from 0.25 to 0.45 seconds brought that peak to 1.2 mm/s on a retest.</p>
+<p>A retest alone cannot validate a fix. We locked the revised timing and compared it on fresh cases. Select <b>Extra settling time</b> above to see its benefits and costs. The original miss stays in the first trial.</p>
+</details>
+</section>

@@ -58,6 +58,10 @@ footer{border-top:1px solid var(--line);padding:21px 0 30px;margin-top:38px;colo
 #controls{width:100%;gap:5px}#actions button{padding:7px 8px;flex:1;font-size:13px}button,select{font-size:13px;padding:9px}.caption{font-size:12px}.grid3{grid-template-columns:1fr}.grid3 .data{margin-top:7px}
 section{margin-top:24px;padding-top:22px}.split{gap:20px}.audit{padding:15px}td,th{padding:8px 4px;font-size:12px}.bar{grid-template-columns:102px 1fr 57px;gap:6px;font-size:12px}.bar b{font-size:12px}#follow .data{padding:10px}#follow td,#follow th{font-size:11px;padding:9px 2px}#follow td:first-child{max-width:75px}.rowline{flex-wrap:wrap;gap:6px}.jump{gap:12px}footer{font-size:12px}.pairnum{font-size:10px}
 }
+.lab{border-radius:16px;overflow:hidden;background:var(--deep);color:white}.lab figure{margin:0;position:relative;min-width:0}.lab img{display:block;width:100%;aspect-ratio:3/2}.lab figcaption{position:absolute;left:12px;bottom:10px;background:#061511db;color:#f6faf0;padding:5px 10px;font:600 12px var(--mono);border-radius:4px}.lab .bottom{padding:17px}
+#exWhy{margin-top:15px;max-width:83ch}#trialRows tr:last-child{background:#eff5e7;font-weight:650}#trialRows tr td:first-child{padding-left:6px}.falsePositive{color:var(--hot);font-weight:690}#trialText{margin:14px 0 7px;color:var(--ink);font-weight:550}.saveTrial{font-size:14px;margin-top:12px}
+@media(max-width:720px){#harder .data{padding:11px}#harder .rowline{flex-wrap:wrap}#trial{max-width:100%;width:100%}#harder table{table-layout:fixed}#harder :is(td,th){font-size:11px;padding:7px 2px}#harder :is(td,th):first-child{width:27%}#harder :is(td,th):last-child{width:16%}.lab figcaption{font-size:10px;left:6px;bottom:5px;padding:3px 6px}.lab .bottom{padding:12px}.lab .bottom strong{font-size:15px}.lab .paneltop{gap:6px}#harder .filters button{font-size:13px;padding:8px 9px}}
+#trade label{display:block;margin-top:18px;font-weight:550}#units{color:var(--leaf);font-size:22px}#cost{width:100%;margin:4px 0 12px;accent-color:var(--leaf);height:28px;cursor:pointer}.utility{display:grid;grid-template-columns:1fr 1fr;background:var(--deep);padding:13px;border-radius:12px;color:white;gap:8px}.utility span{text-align:center}.utility b{display:block;color:var(--lime);font:600 27px var(--mono)}#preference{margin:12px 0 8px;color:var(--ink);font-weight:640}
 </style></head>
 <body>
 <header>
@@ -80,8 +84,8 @@ section{margin-top:24px;padding-top:22px}.split{gap:20px}.audit{padding:15px}td,
 <button class="guess" id="a">A is stuck</button><button class="guess" id="b">B is stuck</button><button class="primary guess" id="go">Lift 52 mm ↑</button>
 <button hidden class="stage" id="rewind">Before</button><button hidden class="stage" id="top">Lift</button><button hidden class="stage" id="lower">Recovery</button><button hidden class="stage" id="next">Next pair →</button>
 </div></div>
-<div class="rowline"><p class="caption">Original camera stills · Scripted grip fault · One starting pose · No hardware</p><div class="pairnum" id="pair"></div></div>
-<div class="jump"><a href="#audit">Try a camera fault ↓</a><a id="watch" href="#film">Watch the 83 s film ↓</a><a href="__LOCAL__">Compare a blind retreat ↗</a></div>
+<div class="rowline"><p class="caption">Hosted stills · We withheld one open command and supplied a false “open” reading.</p><div class="pairnum" id="pair"></div></div>
+<div class="jump"><a href="#harder">Try an honest jaw ↓</a><a href="#audit">Freeze a camera ↓</a><a id="watch" href="#film">Watch the 60 s film ↓</a><a href="__LOCAL__">Compare a blind retreat ↗</a></div>
 <details id="film"><summary>Film · Lift before you leave</summary>
 <video controls playsinline preload="none" aria-label="Prove the Drop, captioned competition demo" style="display:block;width:100%;aspect-ratio:16/9;background:#0d171c;margin-top:14px;border-radius:12px" src="demo/ProveTheDrop.mp4"></video>
 <p class="caption">Silent with on-screen text. Motion is a labelled reconstruction from recorded simulation positions. The camera images are original.</p></details>
@@ -92,7 +96,7 @@ section{margin-top:24px;padding-top:22px}.split{gap:20px}.audit{padding:15px}td,
 <h2>Lift before you leave.</h2>
 <p>The SO-101 raised its gripper over the tray. When the block followed, the arm lowered it for review. If the block stayed down, the robot could move on.</p>
 <table><thead><tr><th>Run</th><th>Before</th><th>Block rise</th><th>After lift</th></tr></thead><tbody id="runs"></tbody></table>
-<p class="caption">Select a run to inspect its files. Block height comes from the simulator for scoring only. Two cameras and joint readings drove the original decision.</p>
+<p class="caption">Select a run to inspect its files. Block height comes from the simulator for scoring only. The robot used joints and checked the desk view first. The side view confirmed height when the footprint passed.</p><p class="caption" style="margin-top:10px"><b>Could we just read the jaw?</b> Here, yes. The actual reading was about 0.105 rad when held and 0.548 rad on release. Either single view after lifting also separated all six. <a href="#harder">Try a case where the jaw really opens ↓</a></p>
 </div>
 <div class="audit">
 <div class="mono">Pixel check &nbsp; / &nbsp; runs in this browser</div>
@@ -113,8 +117,9 @@ section{margin-top:24px;padding-top:22px}.split{gap:20px}.audit{padding:15px}td,
 <p>The Python verifier uses the original two-view decision logic. Replacing both feeds with their pre-lift frames while keeping later receipt times and joint readings sends all six to review, including the three good releases. Cyberwave supplied receipt times only. No capture timestamps are assumed.</p>
 </details>
 </section>
+__JAW__
 <section id="compare">
-<div class="sectionnum">02 &nbsp; / &nbsp; Local MuJoCo benchmark</div>
+<div class="sectionnum">03 &nbsp; / &nbsp; Local MuJoCo benchmark</div>
 <h2>Why keep the tray underneath?</h2>
 <p>Backing away and looking again also caught stuck parts. The difference was where the part ended up, and how long the check took.</p>
 <div class="grid3">
@@ -130,22 +135,23 @@ section{margin-top:24px;padding-top:22px}.split{gap:20px}.audit{padding:15px}td,
 <p class="caption">False approvals in 1,200 paired local simulations with scripted faults. The mix deliberately includes many failures. A bond that stretches past the lift can still fool the test.</p></div>
 </section>
 <section id="follow">
-<div class="sectionnum">03 &nbsp; / &nbsp; Local follow-up</div>
+<div class="sectionnum">04 &nbsp; / &nbsp; Earlier local comparison</div>
 <h2>Can we do it with one look?</h2>
-<p>In an earlier 1,080-case test, one look after lifting verified 751 releases versus 731 for the original check. But it falsely approved five cases with a frozen side camera. We tested a faster check that reuses the initial image to look for motion.</p>
+<p>In an earlier 1,080-case test, one look after lifting verified 751 releases versus 731 for the original check. In a separate 90-case frozen-camera test it falsely approved five. We tested a faster check that reuses the initial image to look for motion.</p>
 <div class="filters" id="groups"><button data-group="primary" aria-pressed="true">Main test</button><button data-group="stretch" aria-pressed="false">Stretchy bonds</button><button data-group="stuck" aria-pressed="false">Frozen camera</button></div>
 <div class="data"><div class="rowline"><h3 id="groupTitle"></h3><select id="cell" aria-label="Layout and block"><option value="all">All nine combinations</option></select></div>
 <table><thead><tr><th>Method</th><th>Verified</th><th>False</th><th>Review</th><th>Reject</th><th>Time</th></tr></thead><tbody id="metrics"></tbody></table>
 <p class="caption" id="takeaway"></p></div>
-<p style="margin-top:13px" class="caption">306 new local cases across three layouts and three block sizes. Each method starts from the same simulated state. A definite rejection counts separately from a referral. The final column shows mean simulated time.</p>
+<p style="margin-top:13px" class="caption">306 local cases across three layouts and three block sizes. Each method starts from the same simulated state. A definite rejection counts separately from a referral. The final column shows mean simulated time.</p>
 </section>
-<section><div class="sectionnum">04 &nbsp; / &nbsp; Reproduce it</div><h2>Check the evidence.</h2>
-<p>Download the <a href="__REPO__">source and recordings</a>. Run <code>./judge.sh --no-open</code> for the six recorded decisions and the frozen replay. Run <code>python3 verify_release.py</code> to check the local results and recorded heights offline. Neither command controls a robot.</p>
-<div class="jump"><a href="__REPO__/blob/main/docs/EVIDENCE.md">Evidence table ↗</a><a href="__REPO__/blob/main/docs/BENCHMARK.md">Benchmark ↗</a><a href="__REPO__/blob/main/docs/CYBERWAVE_NOTES.md">Cyberwave field notes ↗</a></div></section>
+<section id="how"><div class="sectionnum">05 &nbsp; / &nbsp; Reproduce it</div><h2>Check the evidence.</h2>
+<p>Download the <a href="__REPO__">source and recordings</a>. Run <code>./judge.sh --no-open</code> for the six recorded decisions and the frozen replay. Run <code>python3 verify_release.py</code> to check the local results and recorded heights offline. Use <code>python3 -m proof</code> to check the public repeat against its targets. All checks run offline after setup.</p>
+<div class="jump"><a href="__REPO__/blob/main/docs/EVIDENCE.md">Evidence table ↗</a><a href="__REPO__/blob/4f2c07418bd4a1ae2ca35daf18dee4a18c29e69b/proof/PUBLIC.md">Published protocol ↗</a><a href="__REPO__/tree/main/proof">Repeat results ↗</a><a href="__REPO__/blob/main/docs/BENCHMARK.md">Benchmark ↗</a><a href="__REPO__/blob/main/docs/CYBERWAVE_NOTES.md">Cyberwave field notes ↗</a></div></section>
 </main>
 <footer><strong>Prove the Drop</strong><span>Ethan Sam · Cyberwave Builders · Simulation Track</span></footer>
 <script type="application/json" id="records">__RECORDS__</script>
 <script type="application/json" id="followup">__SUMMARY__</script>
+<script type="application/json" id="externalCases">__EVIDENCE__</script>
 <script>
 __INSPECT__
 const $=id=>document.getElementById(id), all=q=>Array.from(document.querySelectorAll(q));
@@ -211,4 +217,6 @@ function table(){
  all('[data-group]').forEach(b=>press(b,b.dataset.group===group))
 }
 $('cell').onchange=table;all('[data-group]').forEach(b=>b.onclick=()=>{group=b.dataset.group;table()});table();
+
+__EXPERIMENT__
 </script></body></html>

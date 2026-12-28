@@ -18,15 +18,21 @@ def rows(path):
 
 
 def audit():
-    manifest=(ROOT/'SHA256SUMS').read_text().splitlines()
-    seen=set()
-    for entry in manifest:
-        expected,name=entry.split('  ',1)
-        file=(ROOT/name).resolve()
-        require(file.is_relative_to(ROOT) and file not in seen, 'Unexpected or duplicate path')
-        seen.add(file)
-        require(hashlib.sha256(file.read_bytes()).hexdigest()==expected, 'Mismatch in '+name)
-    print(f'{len(seen)} files match the release manifest.')
+    # Preserve the earlier public record. Only replaced or newly added paths
+    # have an entry in the release supplement. Reject duplicate paths per list.
+    entries={}
+    for path in (ROOT/'SHA256SUMS',ROOT/'proof'/'RELEASE.sha256'):
+        seen=set()
+        for entry in path.read_text().splitlines():
+            expected,name=entry.split('  ',1)
+            file=(ROOT/name).resolve()
+            require(file.is_relative_to(ROOT) and file not in seen, 'Unexpected or duplicate path')
+            seen.add(file)
+            entries[file]=(name,expected)
+    for file,(name,expected) in entries.items():
+        require(hashlib.sha256(file.read_bytes()).hexdigest()==expected,'Mismatch in '+name)
+    require(len(entries)==742,'Missing checksum entries')
+    print(f'{len(entries)} files match the release manifest.')
     plan=json.loads((HOST/'plan.json').read_text())
     counts={'review':0,'done':0}
     for spec in plan['episodes']:
@@ -50,6 +56,8 @@ def audit():
     require(counts=={'review':3,'done':3},'Missing a hosted outcome')
     require(evaluate()==json.loads((ROOT/'challenge/summary.json').read_text()), 'Follow-up differs')
     print('Six measured outcomes and 306 paired local results checked.')
+    from proof.audit import audit as check_probes
+    check_probes()
     print('Use ./judge.sh --no-open to recompute the decisions from the images.')
 
 

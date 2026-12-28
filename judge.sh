@@ -22,6 +22,8 @@ fi
 "$PY" catalog/source/fetch_catalog.py
 "$PY" challenge/recordings.py
 "$PY" challenge/report.py --quiet
+"$PY" -m proof.replay
+"$PY" -m proof
 if [ "${1:-}" != --no-open ]; then
   if command -v open >/dev/null; then open index.html
   elif command -v xdg-open >/dev/null; then xdg-open index.html

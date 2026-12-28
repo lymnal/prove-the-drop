@@ -10,6 +10,24 @@ ROOT=HERE.parent
 url='https://github.com/lymnal/prove-the-drop'
 
 
+def local_cases():
+    sys.path.insert(0,str(ROOT))
+    from proof.audit import evaluate as audited
+    result=audited()
+    if result!=json.loads((ROOT/'proof/summary.json').read_text()):
+        raise ValueError('Local evidence differs')
+    frames={}
+    for r in result['examples']:
+        n=r['id']
+        frames[n]={}
+        for stage in ('low','high'):
+            frames[n][stage]={}
+            for view in ('desk','side'):
+                path=ROOT/'proof/frames'/f'{n}-{stage}-{view}.jpg'
+                frames[n][stage][view]='data:image/jpeg;base64,'+base64.b64encode(path.read_bytes()).decode()
+    return dict(result=result,frames=frames)
+
+
 def build():
     src = (HERE/'layout.html').read_text()
     data=evaluate()
@@ -22,6 +40,9 @@ def build():
     else:
         frames=json.loads(source.read_text())
     return (src.replace('__REPO__',url).replace('__LOCAL__','demo/ProveTheDrop.html')
+            .replace('__JAW__',(HERE/'experiment.html').read_text())
+            .replace('__EXPERIMENT__',(HERE/'experiment.js').read_text())
+            .replace('__EVIDENCE__',json.dumps(local_cases(),separators=(',',':')))
             .replace('__INSPECT__',(HERE/'inspect.js').read_text())
             .replace('__RECORDS__',json.dumps(frames,separators=(',',':')))
             .replace('__SUMMARY__',json.dumps(data,separators=(',',':'))))

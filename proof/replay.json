@@ -1,0 +1,704 @@
+[
+  {
+    "after": "done",
+    "before": "done",
+    "desk_only": true,
+    "honest_open": true,
+    "id": 1,
+    "measured": 0.5479670810158913,
+    "reported_open": true,
+    "side_only": true,
+    "supplied": 0.5479670810158913,
+    "tests": {
+      "both": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.610921859741211,
+          "lift_mm": 50.719126469904175,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 0
+        },
+        "reason": "Side movement unconfirmed",
+        "verdict": "review"
+      },
+      "clean": {
+        "features": {
+          "desk_delta": 895,
+          "interval_s": 6.610921859741211,
+          "lift_mm": 50.719126469904175,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1194
+        },
+        "reason": "Release supported",
+        "verdict": "done"
+      },
+      "desk": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.610921859741211,
+          "lift_mm": 50.719126469904175,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1194
+        },
+        "reason": "Desk movement unconfirmed",
+        "verdict": "review"
+      },
+      "late": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.610921859741211,
+          "lift_mm": 50.719126469904175,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "local window": {
+        "features": {
+          "desk_delta": 895,
+          "interval_s": 6.610921859741211,
+          "lift_mm": 50.719126469904175,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1194
+        },
+        "reason": "Timing outside limits",
+        "verdict": "review"
+      },
+      "missing": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.610921859741211,
+          "lift_mm": 50.719126469904175,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "no travel": {
+        "features": {
+          "desk_delta": 895,
+          "interval_s": 6.610921859741211,
+          "lift_mm": 0.0,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1194
+        },
+        "reason": "Lift unconfirmed",
+        "verdict": "review"
+      },
+      "side": {
+        "features": {
+          "desk_delta": 895,
+          "interval_s": 6.610921859741211,
+          "lift_mm": 50.719126469904175,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 0
+        },
+        "reason": "Side movement unconfirmed",
+        "verdict": "review"
+      }
+    }
+  },
+  {
+    "after": "miss",
+    "before": "done",
+    "desk_only": false,
+    "honest_open": false,
+    "id": 2,
+    "measured": 0.10478207979885423,
+    "reported_open": true,
+    "side_only": false,
+    "supplied": 0.55,
+    "tests": {
+      "both": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.5886359214782715,
+          "lift_mm": 49.76738708040598,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 0
+        },
+        "reason": "Side movement unconfirmed",
+        "verdict": "review"
+      },
+      "clean": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.5886359214782715,
+          "lift_mm": 49.76738708040598,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "desk": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.5886359214782715,
+          "lift_mm": 49.76738708040598,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": true,
+          "side_delta": 1194
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "late": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.5886359214782715,
+          "lift_mm": 49.76738708040598,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "local window": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.5886359214782715,
+          "lift_mm": 49.76738708040598,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Timing outside limits",
+        "verdict": "review"
+      },
+      "missing": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.5886359214782715,
+          "lift_mm": 49.76738708040598,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "no travel": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.5886359214782715,
+          "lift_mm": 0.0,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Lift unconfirmed",
+        "verdict": "review"
+      },
+      "side": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.5886359214782715,
+          "lift_mm": 49.76738708040598,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      }
+    }
+  },
+  {
+    "after": "miss",
+    "before": "done",
+    "desk_only": false,
+    "honest_open": false,
+    "id": 3,
+    "measured": 0.1048923678278594,
+    "reported_open": true,
+    "side_only": false,
+    "supplied": 0.55,
+    "tests": {
+      "both": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.964973211288452,
+          "lift_mm": 50.35166705402218,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 0
+        },
+        "reason": "Side movement unconfirmed",
+        "verdict": "review"
+      },
+      "clean": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.964973211288452,
+          "lift_mm": 50.35166705402218,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "desk": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.964973211288452,
+          "lift_mm": 50.35166705402218,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": true,
+          "side_delta": 1198
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "late": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.964973211288452,
+          "lift_mm": 50.35166705402218,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "local window": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.964973211288452,
+          "lift_mm": 50.35166705402218,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Timing outside limits",
+        "verdict": "review"
+      },
+      "missing": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.964973211288452,
+          "lift_mm": 50.35166705402218,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "no travel": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.964973211288452,
+          "lift_mm": 0.0,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Lift unconfirmed",
+        "verdict": "review"
+      },
+      "side": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.964973211288452,
+          "lift_mm": 50.35166705402218,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      }
+    }
+  },
+  {
+    "after": "done",
+    "before": "done",
+    "desk_only": true,
+    "honest_open": true,
+    "id": 4,
+    "measured": 0.5479670793244356,
+    "reported_open": true,
+    "side_only": true,
+    "supplied": 0.5479670793244356,
+    "tests": {
+      "both": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.689453840255737,
+          "lift_mm": 50.716027551895635,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 0
+        },
+        "reason": "Side movement unconfirmed",
+        "verdict": "review"
+      },
+      "clean": {
+        "features": {
+          "desk_delta": 896,
+          "interval_s": 6.689453840255737,
+          "lift_mm": 50.716027551895635,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1188
+        },
+        "reason": "Release supported",
+        "verdict": "done"
+      },
+      "desk": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.689453840255737,
+          "lift_mm": 50.716027551895635,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1188
+        },
+        "reason": "Desk movement unconfirmed",
+        "verdict": "review"
+      },
+      "late": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.689453840255737,
+          "lift_mm": 50.716027551895635,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "local window": {
+        "features": {
+          "desk_delta": 896,
+          "interval_s": 6.689453840255737,
+          "lift_mm": 50.716027551895635,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1188
+        },
+        "reason": "Timing outside limits",
+        "verdict": "review"
+      },
+      "missing": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.689453840255737,
+          "lift_mm": 50.716027551895635,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "no travel": {
+        "features": {
+          "desk_delta": 896,
+          "interval_s": 6.689453840255737,
+          "lift_mm": 0.0,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1188
+        },
+        "reason": "Lift unconfirmed",
+        "verdict": "review"
+      },
+      "side": {
+        "features": {
+          "desk_delta": 896,
+          "interval_s": 6.689453840255737,
+          "lift_mm": 50.716027551895635,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 0
+        },
+        "reason": "Side movement unconfirmed",
+        "verdict": "review"
+      }
+    }
+  },
+  {
+    "after": "miss",
+    "before": "done",
+    "desk_only": false,
+    "honest_open": false,
+    "id": 5,
+    "measured": 0.10511957540834622,
+    "reported_open": true,
+    "side_only": false,
+    "supplied": 0.55,
+    "tests": {
+      "both": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.572549819946289,
+          "lift_mm": 50.392416681686356,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 0
+        },
+        "reason": "Side movement unconfirmed",
+        "verdict": "review"
+      },
+      "clean": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.572549819946289,
+          "lift_mm": 50.392416681686356,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "desk": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.572549819946289,
+          "lift_mm": 50.392416681686356,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": true,
+          "side_delta": 1209
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "late": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.572549819946289,
+          "lift_mm": 50.392416681686356,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "local window": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.572549819946289,
+          "lift_mm": 50.392416681686356,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Timing outside limits",
+        "verdict": "review"
+      },
+      "missing": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.572549819946289,
+          "lift_mm": 50.392416681686356,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "no travel": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.572549819946289,
+          "lift_mm": 0.0,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Lift unconfirmed",
+        "verdict": "review"
+      },
+      "side": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.572549819946289,
+          "lift_mm": 50.392416681686356,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      }
+    }
+  },
+  {
+    "after": "done",
+    "before": "done",
+    "desk_only": true,
+    "honest_open": true,
+    "id": 6,
+    "measured": 0.5479670726493884,
+    "reported_open": true,
+    "side_only": true,
+    "supplied": 0.5479670726493884,
+    "tests": {
+      "both": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.680552005767822,
+          "lift_mm": 50.688766445806266,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 0
+        },
+        "reason": "Side movement unconfirmed",
+        "verdict": "review"
+      },
+      "clean": {
+        "features": {
+          "desk_delta": 898,
+          "interval_s": 6.680552005767822,
+          "lift_mm": 50.688766445806266,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1195
+        },
+        "reason": "Release supported",
+        "verdict": "done"
+      },
+      "desk": {
+        "features": {
+          "desk_delta": 0,
+          "interval_s": 6.680552005767822,
+          "lift_mm": 50.688766445806266,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1195
+        },
+        "reason": "Desk movement unconfirmed",
+        "verdict": "review"
+      },
+      "late": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.680552005767822,
+          "lift_mm": 50.688766445806266,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "local window": {
+        "features": {
+          "desk_delta": 898,
+          "interval_s": 6.680552005767822,
+          "lift_mm": 50.688766445806266,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1195
+        },
+        "reason": "Timing outside limits",
+        "verdict": "review"
+      },
+      "missing": {
+        "features": {
+          "desk_delta": null,
+          "interval_s": 6.680552005767822,
+          "lift_mm": 50.688766445806266,
+          "over_tray": true,
+          "post_approved": false,
+          "post_valid": false,
+          "side_delta": null
+        },
+        "reason": "Placement unconfirmed",
+        "verdict": "review"
+      },
+      "no travel": {
+        "features": {
+          "desk_delta": 898,
+          "interval_s": 6.680552005767822,
+          "lift_mm": 0.0,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 1195
+        },
+        "reason": "Lift unconfirmed",
+        "verdict": "review"
+      },
+      "side": {
+        "features": {
+          "desk_delta": 898,
+          "interval_s": 6.680552005767822,
+          "lift_mm": 50.688766445806266,
+          "over_tray": true,
+          "post_approved": true,
+          "post_valid": true,
+          "side_delta": 0
+        },
+        "reason": "Side movement unconfirmed",
+        "verdict": "review"
+      }
+    }
+  }
+]
